@@ -11,10 +11,10 @@
     ],
     "dates": {
       "createdAt": "2025-06-18",
-      "lastVerifiedAt": "2026-10-08",
-      "updatedAt": "2026-10-08"
+      "lastVerifiedAt": "2026-12-01",
+      "updatedAt": "2026-12-01"
     },
-    "description": "Ausgangspunkt waren wiederholte Verschmutzungen an der Alten Heerstraße.\nDer Rat beschloss im Juni 2025, den Vertrag für die dortigen\nAltkleidercontainer 2026 nicht zu verlängern und die rechtlichen\nVoraussetzungen einer Videoüberwachung klären zu lassen.\n\nDer Rat beauftragte die Verwaltung im Dezember 2025, mehrere mögliche\nStandorte gemeinsam mit dem Entsorgungsunternehmen zu prüfen. Bei einer\nBefahrung am 1. April 2026 wurden Zufahrt, Erreichbarkeit und Eignung der\nStandorte bewertet.\n\nDer Umwelt-, Bau- und Wegeausschuss sprach sich am 1. Juni 2026 für den\nFestplatz aus. Der Rat vertagte die Entscheidung am 25. Juni, weil der\nStandort dort als ungeeignet angesehen wurde. Daraufhin prüfte die\nVerwaltung zwei Alternativen an der K48 mit dem Landkreis Gifhorn.\n\nDer Landkreis lehnte beide Alternativen außerhalb der Ortsdurchfahrt aus\nGründen der Verkehrssicherheit ab. Genannt werden die zulässigen 100 km/h,\nfehlende Wendemöglichkeiten und mögliche Behinderungen im Kurven- und\nEinmündungsbereich. Die Verwaltung schlug deshalb erneut vor, die Container\nhinter den Zaun auf dem Grundstück Hauptstraße 13 zu versetzen und die\nStandfläche zu pflastern. Für den 27. August 2026 war eine Vorberatung im\nAusschuss angekündigt; ihr Ergebnis ist durch die verlinkten Quellen nicht\nbestätigt. Die Standortentscheidung stand am 22. September 2026 unter TOP 4\nauf der Ratstagesordnung.\n\nDer inzwischen veröffentlichte Beschlussauszug dokumentiert einen\ngeänderten Beschluss: Die Container sollen übergangsweise auf die\nParkfläche an der Nordostseite der Bürgerhalle versetzt werden.\nDafür stimmten acht Ratsmitglieder, zwei enthielten sich; Gegenstimmen\ngab es nicht. Im Protokoll ist ausdrücklich der Vorbehalt nach Abstimmung\nmit der Entsorgungsfirma festgehalten.\n\nDer frühere Vorschlag am Festplatz ist damit nicht der beschlossene\nÜbergangsstandort. Eine tatsächliche Versetzung ist durch die geprüften\nQuellen nicht belegt.\n",
+    "description": "Ausgangspunkt waren wiederholte Verschmutzungen an der Alten Heerstraße.\nDer Rat beschloss im Juni 2025, den Vertrag für die dortigen\nAltkleidercontainer 2026 nicht zu verlängern und die rechtlichen\nVoraussetzungen einer Videoüberwachung klären zu lassen.\n\nDer Rat beauftragte die Verwaltung im Dezember 2025, mehrere mögliche\nStandorte gemeinsam mit dem Entsorgungsunternehmen zu prüfen. Bei einer\nBefahrung am 1. April 2026 wurden Zufahrt, Erreichbarkeit und Eignung der\nStandorte bewertet.\n\nDer Umwelt-, Bau- und Wegeausschuss sprach sich am 1. Juni 2026 für den\nFestplatz aus. Der Rat vertagte die Entscheidung am 25. Juni, weil der\nStandort dort als ungeeignet angesehen wurde. Daraufhin prüfte die\nVerwaltung zwei Alternativen an der K48 mit dem Landkreis Gifhorn.\n\nDer Landkreis lehnte beide Alternativen außerhalb der Ortsdurchfahrt aus\nGründen der Verkehrssicherheit ab. Genannt werden die zulässigen 100 km/h,\nfehlende Wendemöglichkeiten und mögliche Behinderungen im Kurven- und\nEinmündungsbereich. Die Verwaltung schlug deshalb erneut vor, die Container\nhinter den Zaun auf dem Grundstück Hauptstraße 13 zu versetzen und die\nStandfläche zu pflastern. Für den 27. August 2026 war eine Vorberatung im\nAusschuss angekündigt; ihr Ergebnis ist durch die verlinkten Quellen nicht\nbestätigt. Die Standortentscheidung stand am 22. September 2026 unter TOP 4\nauf der Ratstagesordnung.\n\nDer inzwischen veröffentlichte Beschlussauszug dokumentiert einen\ngeänderten Beschluss: Die Container sollen übergangsweise auf die\nParkfläche an der Nordostseite der Bürgerhalle versetzt werden.\nDafür stimmten acht Ratsmitglieder, zwei enthielten sich; Gegenstimmen\ngab es nicht. Im Protokoll ist ausdrücklich der Vorbehalt nach Abstimmung\nmit der Entsorgungsfirma festgehalten.\n\nDer frühere Vorschlag am Festplatz ist damit nicht der beschlossene\nÜbergangsstandort. Eine tatsächliche Versetzung ist durch die geprüften\nQuellen nicht belegt.\n\nLaut Gemeindevorlage vom 20. November hält das Entsorgungsunternehmen\ndie Parkfläche an der Bürgerhalle für ungeeignet. Es begründet dies damit,\ndass sein Sammelfahrzeug nicht sicher auf die Hauptstraße auffahren und\nvon ihr zurück zum Stellplatz gelangen könne. Die Vorlage schlägt vor,\ndass die Verwaltung Remondis um weitere Standortvorschläge bittet, über\ndie der Rat anschließend beraten soll.\n\nDie Vorlage stand am 30. November unter TOP 4 auf der Tagesordnung\ndes Umwelt-, Bau- und Wegeausschusses. Laut Beratungsfolge ist die\nEntscheidung des Rates für den 14. Dezember 2026 vorgesehen.\n",
     "id": "glass-container-relocation",
     "latestActivity": {
       "date": "2026-09-22",
@@ -33,7 +33,7 @@
         "geoJsonFile": "content/locations/glass-container-interim-site.geojson",
         "id": "approved-interim-site",
         "impactType": "direct",
-        "label": "Beschlossener Übergangsstandort an der Nordostseite der Bürgerhalle, unter Vorbehalt"
+        "label": "Übergangsstandort an der Bürgerhalle (laut Vorlage für den Entsorger ungeeignet)"
       }
     ],
     "milestones": [
@@ -130,15 +130,21 @@
         "sourceType": "resolution",
         "title": "Öffentlicher Beschlussauszug vom 22. September 2026, TOP 4",
         "url": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008666&SILFDNR=1000417"
+      },
+      {
+        "accessedAt": "2026-12-01",
+        "sourceType": "proposal",
+        "title": "Vorlage Rötg/2026/0016 vom 20. November 2026 (Umwelt-, Bau- und Wegeausschuss, 30. November, TOP 4)",
+        "url": "https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001401&refresh=false&TOLFDNR=1010026"
       }
     ],
-    "status": "decided",
+    "status": "committee",
     "statusBasis": {
       "scope": "topic",
-      "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008666&SILFDNR=1000417",
-      "summary": "Der öffentliche Beschlussauszug zu TOP 4 vom 22. September bestätigt einen geänderten Beschluss über den Übergangsstandort an der Bürgerhalle. Das Protokoll hält den Vorbehalt der Abstimmung mit der Entsorgungsfirma fest; eine tatsächliche Versetzung folgt daraus nicht.\n"
+      "sourceUrl": "https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001401&refresh=false&TOLFDNR=1010026",
+      "summary": "Nach dem Standortbeschluss unter Vorbehalt vom September stand die Standortsuche am 30. November erneut zur Vorberatung im Umwelt-, Bau- und Wegeausschuss an. Laut Vorlage hält das Entsorgungsunternehmen die Fläche an der Bürgerhalle für ungeeignet. Eine Ausschussempfehlung oder ein neuer Ratsbeschluss ist bislang nicht belegt.\n"
     },
-    "summary": "Der Rat hat die Parkfläche auf der Nordostseite der Bürgerhalle als Übergangsstandort beschlossen. Die Versetzung steht unter dem Vorbehalt der Abstimmung mit dem Entsorgungsunternehmen; eine Umsetzung ist nicht belegt.\n",
+    "summary": "Laut Gemeindevorlage hält das Entsorgungsunternehmen den unter Vorbehalt beschlossenen Übergangsstandort an der Bürgerhalle für ungeeignet. Die Vorlage schlägt vor, das Unternehmen um weitere Standortvorschläge zu bitten.\n",
     "title": "Neuer Standort für die Glascontainer",
     "visibility": "published"
   }

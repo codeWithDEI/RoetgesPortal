@@ -65,6 +65,77 @@
         "municipality-roetgesbuettel"
       ],
       "categories": [
+        "sports",
+        "public-space",
+        "community"
+      ],
+      "dates": {
+        "createdAt": "2026-10-10",
+        "lastVerifiedAt": "2026-12-01",
+        "updatedAt": "2026-12-01"
+      },
+      "detail": "../../topics/calisthenics-boules-area.json",
+      "id": "calisthenics-boules-area",
+      "latestActivity": {
+        "date": "2026-10-26",
+        "sourceUrl": "https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001400&refresh=false&TOLFDNR=1010025",
+        "summary": "Laut Gemeindevorlage wurde die Projektidee am 26. Oktober bei einer Sitzung der Lokalen Aktionsgruppe für die LEADER-Förderung vorgestellt.\n"
+      },
+      "organizations": [
+        "municipality-roetgesbuettel"
+      ],
+      "relevantAreaIds": [
+        "joint-municipality-papenteich",
+        "municipality-roetgesbuettel"
+      ],
+      "status": "committee",
+      "summary": "Die Gemeindevorlage sieht zwischen Tennisanlage und öffentlichem Spielplatz eine Calisthenics-Anlage, eine Boulebahn und einen Pavillon vor. Laut Vorlage wurde ein Zuschuss mündlich zugesagt. Die schriftliche Zusage stand zum Zeitpunkt der Vorlage noch aus.",
+      "title": "Geplante Calisthenics-Anlage, Boulebahn und Pavillon"
+    },
+    {
+      "areas": [
+        "municipality-roetgesbuettel"
+      ],
+      "categories": [
+        "waste",
+        "public-space",
+        "mobility"
+      ],
+      "dates": {
+        "createdAt": "2025-06-18",
+        "lastVerifiedAt": "2026-12-01",
+        "updatedAt": "2026-12-01"
+      },
+      "detail": "../../topics/glass-container-relocation.json",
+      "id": "glass-container-relocation",
+      "latestActivity": {
+        "date": "2026-09-22",
+        "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008666&SILFDNR=1000417",
+        "summary": "Der Rat beschloss die Parkfläche an der Nordostseite der Bürgerhalle als Übergangsstandort für die Glascontainer, unter Vorbehalt nach Abstimmung mit der Entsorgungsfirma. Eine erfolgte Versetzung ist nicht belegt.\n"
+      },
+      "latestDecision": {
+        "body": "Rat der Gemeinde Rötgesbüttel",
+        "date": "2026-09-22",
+        "outcome": "adopted",
+        "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008666&SILFDNR=1000417",
+        "summary": "Der Rat beschloss den Übergangsstandort auf der Parkfläche an der Nordostseite der Bürgerhalle mit acht Ja-Stimmen, keiner Nein-Stimme und zwei Enthaltungen. Laut Protokoll erfolgt dies unter Vorbehalt nach Abstimmung mit der Entsorgungsfirma.\n"
+      },
+      "organizations": [
+        "municipality-roetgesbuettel"
+      ],
+      "relevantAreaIds": [
+        "joint-municipality-papenteich",
+        "municipality-roetgesbuettel"
+      ],
+      "status": "committee",
+      "summary": "Laut Gemeindevorlage hält das Entsorgungsunternehmen den unter Vorbehalt beschlossenen Übergangsstandort an der Bürgerhalle für ungeeignet. Die Vorlage schlägt vor, das Unternehmen um weitere Standortvorschläge zu bitten.",
+      "title": "Neuer Standort für die Glascontainer"
+    },
+    {
+      "areas": [
+        "municipality-roetgesbuettel"
+      ],
+      "categories": [
         "water-management",
         "construction",
         "mobility"
@@ -130,38 +201,6 @@
       "status": "implementation",
       "summary": "Laut Bürgermeisterbericht vom 22. September 2026 ist der Umbau erneut ausgeschrieben, nachdem die erste Ausschreibung aufgehoben wurde. Eine Baugenehmigung lag laut diesem Bericht noch nicht vor.",
       "title": "Gemeinschafts- und Bürgerservicezentrum an der alten Feuerwehr"
-    },
-    {
-      "areas": [
-        "municipality-roetgesbuettel"
-      ],
-      "categories": [
-        "sports",
-        "public-space",
-        "community"
-      ],
-      "dates": {
-        "createdAt": "2026-10-10",
-        "lastVerifiedAt": "2026-10-10",
-        "updatedAt": "2026-10-10"
-      },
-      "detail": "../../topics/calisthenics-boules-area.json",
-      "id": "calisthenics-boules-area",
-      "latestActivity": {
-        "date": "2026-09-22",
-        "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008665&SILFDNR=1000417",
-        "summary": "Der Bürgermeisterbericht meldet ein mit Cultura erarbeitetes Konzept und einen gestellten Förderantrag für die Calisthenics-Anlage und die Boulebahn. Das Antragsdatum wird nicht genannt.\n"
-      },
-      "organizations": [
-        "municipality-roetgesbuettel"
-      ],
-      "relevantAreaIds": [
-        "joint-municipality-papenteich",
-        "municipality-roetgesbuettel"
-      ],
-      "status": "announced",
-      "summary": "Laut Bürgermeisterbericht vom 22. September 2026 liegt ein Förderantrag für eine Calisthenics-Anlage und die Boulebahn vor. Eine Förderzusage oder ein Beschluss über die Umsetzung ist nicht belegt.",
-      "title": "Geplante Calisthenics-Anlage und Erneuerung der Boulebahn"
     },
     {
       "areas": [
@@ -627,45 +666,6 @@
       "status": "decided",
       "summary": "Der Rat hat am 22. September 2026 die neue Gebührensatzung für öffentliche Gebäude und den Festplatz beschlossen. Der Beschlussauszug bestätigt die Zustimmung, belegt aber noch kein Inkrafttreten der neuen Gebühren.",
       "title": "Gebühren für Bürgerhalle und Gemeinschaftsräume"
-    },
-    {
-      "areas": [
-        "municipality-roetgesbuettel"
-      ],
-      "categories": [
-        "waste",
-        "public-space",
-        "mobility"
-      ],
-      "dates": {
-        "createdAt": "2025-06-18",
-        "lastVerifiedAt": "2026-10-08",
-        "updatedAt": "2026-10-08"
-      },
-      "detail": "../../topics/glass-container-relocation.json",
-      "id": "glass-container-relocation",
-      "latestActivity": {
-        "date": "2026-09-22",
-        "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008666&SILFDNR=1000417",
-        "summary": "Der Rat beschloss die Parkfläche an der Nordostseite der Bürgerhalle als Übergangsstandort für die Glascontainer, unter Vorbehalt nach Abstimmung mit der Entsorgungsfirma. Eine erfolgte Versetzung ist nicht belegt.\n"
-      },
-      "latestDecision": {
-        "body": "Rat der Gemeinde Rötgesbüttel",
-        "date": "2026-09-22",
-        "outcome": "adopted",
-        "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008666&SILFDNR=1000417",
-        "summary": "Der Rat beschloss den Übergangsstandort auf der Parkfläche an der Nordostseite der Bürgerhalle mit acht Ja-Stimmen, keiner Nein-Stimme und zwei Enthaltungen. Laut Protokoll erfolgt dies unter Vorbehalt nach Abstimmung mit der Entsorgungsfirma.\n"
-      },
-      "organizations": [
-        "municipality-roetgesbuettel"
-      ],
-      "relevantAreaIds": [
-        "joint-municipality-papenteich",
-        "municipality-roetgesbuettel"
-      ],
-      "status": "decided",
-      "summary": "Der Rat hat die Parkfläche auf der Nordostseite der Bürgerhalle als Übergangsstandort beschlossen. Die Versetzung steht unter dem Vorbehalt der Abstimmung mit dem Entsorgungsunternehmen; eine Umsetzung ist nicht belegt.",
-      "title": "Neuer Standort für die Glascontainer"
     },
     {
       "areas": [
