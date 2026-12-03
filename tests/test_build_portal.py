@@ -289,8 +289,8 @@ class BuildPortalTests(unittest.TestCase):
             ]
             self.assertEqual(
                 [
-                    "aukenroth-residential-development",
                     "calisthenics-boules-area",
+                    "aukenroth-residential-development",
                     "childcare-community-hall-cooling",
                 ],
                 [item["id"] for item in local_items[:3]],

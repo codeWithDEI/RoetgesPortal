@@ -11,15 +11,15 @@
     ],
     "dates": {
       "createdAt": "2026-10-10",
-      "lastVerifiedAt": "2026-10-10",
-      "updatedAt": "2026-10-10"
+      "lastVerifiedAt": "2026-12-01",
+      "updatedAt": "2026-12-01"
     },
-    "description": "Laut Bürgermeisterbericht vom 25. Juni 2026 wollen Jugendliche,\nCultura und die Gemeinde gemeinsam eine Calisthenics-Anlage schaffen.\nCalisthenics bezeichnet Training mit dem eigenen Körpergewicht.\nAuch die Boulebahn soll erneuert werden; ein Förderantrag für das\nLEADER-Programm werde vorbereitet.\n\nDer Bürgermeisterbericht vom 22. September 2026 meldet ein Gespräch\nmit dem Landkreis und dem Beauftragten für die LEADER-Förderung,\nein gemeinsam mit Cultura erarbeitetes Konzept und einen inzwischen\ngestellten Förderantrag. Das Konzept umfasse auch die Boulebahn und\ngegebenenfalls Sitzgelegenheiten.\n\nDiese Angaben stammen ausdrücklich aus den Bürgermeisterberichten.\nEine mögliche Förderung ist keine Förderzusage. Der Septemberbericht\nbeschreibt Ratsbefassung und Berücksichtigung im Haushalt als noch\nerforderliche Schritte. Ein Baubeginn, Kosten oder ein genauer\nStandort werden hier nicht behauptet.\n",
+    "description": "Laut Bürgermeisterbericht vom 25. Juni 2026 wollen Jugendliche,\nCultura und die Gemeinde gemeinsam eine Calisthenics-Anlage schaffen.\nCalisthenics bezeichnet Training mit dem eigenen Körpergewicht.\nAuch die Boulebahn soll erneuert werden; ein Förderantrag für das\nLEADER-Programm werde vorbereitet.\n\nDer Bürgermeisterbericht vom 22. September 2026 meldet ein Gespräch\nmit dem Landkreis und dem Beauftragten für die LEADER-Förderung,\nein gemeinsam mit Cultura erarbeitetes Konzept und einen inzwischen\ngestellten Förderantrag. Das Konzept umfasse auch die Boulebahn und\ngegebenenfalls Sitzgelegenheiten.\n\nDie Gemeindevorlage vom 20. November konkretisiert das Vorhaben:\nZwischen Tennisanlage und öffentlichem Spielplatz sollen die\nCalisthenics-Anlage, eine Boulebahn und ein überdachter Pavillon\nmit Sitzgelegenheiten entstehen.\n\nLaut Vorlage rechnet der Förderantrag mit 82.300 Euro Gesamtkosten\neinschließlich Mehrwertsteuer, davon 61.725 Euro aus der LEADER-Förderung\nund 20.575 Euro Eigenanteil in Geld. Die Vorlage berichtet von einer\nmündlichen Zusage für einen Zuschuss. Eine schriftliche Zusage lag\nzum Zeitpunkt der Vorlage noch nicht vor.\n\nDie Vorlage schlägt vor, den Bau unter dem Vorbehalt der Zuschusszahlung\nzu beschließen und Haushaltsmittel für 2027 vorzusehen. Sie stand am\n30. November unter TOP 5 auf der Tagesordnung des Umwelt-, Bau- und\nWegeausschusses. Laut Beratungsfolge ist die Entscheidung des Rates\nfür den 14. Dezember 2026 vorgesehen.\n",
     "id": "calisthenics-boules-area",
     "latestActivity": {
-      "date": "2026-09-22",
-      "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008665&SILFDNR=1000417",
-      "summary": "Der Bürgermeisterbericht meldet ein mit Cultura erarbeitetes Konzept und einen gestellten Förderantrag für die Calisthenics-Anlage und die Boulebahn. Das Antragsdatum wird nicht genannt.\n"
+      "date": "2026-10-26",
+      "sourceUrl": "https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001400&refresh=false&TOLFDNR=1010025",
+      "summary": "Laut Gemeindevorlage wurde die Projektidee am 26. Oktober bei einer Sitzung der Lokalen Aktionsgruppe für die LEADER-Förderung vorgestellt.\n"
     },
     "locations": [],
     "milestones": [
@@ -32,6 +32,11 @@
         "date": "2026-09-22",
         "status": "reached",
         "title": "Bürgermeisterbericht meldet Konzept und gestellten Förderantrag"
+      },
+      {
+        "date": "2026-10-26",
+        "status": "reached",
+        "title": "Projektidee laut Gemeindevorlage bei der Lokalen Aktionsgruppe vorgestellt"
       }
     ],
     "organizations": [
@@ -54,16 +59,22 @@
         "sourceType": "minutes",
         "title": "Bürgermeisterbericht vom 22. September 2026 (Rat, TOP 3), Abschnitt Calisthenics-Anlage",
         "url": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008665&SILFDNR=1000417"
+      },
+      {
+        "accessedAt": "2026-12-01",
+        "sourceType": "proposal",
+        "title": "Vorlage Rötg/2026/0015 vom 20. November 2026 (Umwelt-, Bau- und Wegeausschuss, 30. November, TOP 5)",
+        "url": "https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001400&refresh=false&TOLFDNR=1010025"
       }
     ],
-    "status": "announced",
+    "status": "committee",
     "statusBasis": {
       "scope": "topic",
-      "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008665&SILFDNR=1000417",
-      "summary": "Der Bürgermeisterbericht vom 22. September 2026 meldet ein Konzept und einen gestellten Förderantrag. Ratsbefassung und Berücksichtigung im Haushalt werden als weitere Schritte beschrieben. Eine bewilligte Förderung oder begonnene Ausführung wird nicht bestätigt.\n"
+      "sourceUrl": "https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001400&refresh=false&TOLFDNR=1010025",
+      "summary": "Die Vorlage stand am 30. November zur Vorberatung im Umwelt-, Bau- und Wegeausschuss an. Sie schlägt vor, das Projekt unter dem Vorbehalt eines Zuschusses zu beschließen. Eine Ausschussempfehlung oder ein Ratsbeschluss über die Umsetzung ist bislang nicht belegt.\n"
     },
-    "summary": "Laut Bürgermeisterbericht vom 22. September 2026 liegt ein Förderantrag für eine Calisthenics-Anlage und die Boulebahn vor. Eine Förderzusage oder ein Beschluss über die Umsetzung ist nicht belegt.\n",
-    "title": "Geplante Calisthenics-Anlage und Erneuerung der Boulebahn",
+    "summary": "Die Gemeindevorlage sieht zwischen Tennisanlage und öffentlichem Spielplatz eine Calisthenics-Anlage, eine Boulebahn und einen Pavillon vor. Laut Vorlage wurde ein Zuschuss mündlich zugesagt. Die schriftliche Zusage stand zum Zeitpunkt der Vorlage noch aus.\n",
+    "title": "Geplante Calisthenics-Anlage, Boulebahn und Pavillon",
     "visibility": "published"
   }
 }

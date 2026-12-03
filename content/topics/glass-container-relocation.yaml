@@ -1,18 +1,19 @@
 id: glass-container-relocation
 title: Neuer Standort für die Glascontainer
 summary: >
-  Der Rat hat die Parkfläche auf der Nordostseite der Bürgerhalle als
-  Übergangsstandort beschlossen. Die Versetzung steht unter dem Vorbehalt
-  der Abstimmung mit dem Entsorgungsunternehmen; eine Umsetzung ist nicht belegt.
-status: decided
+  Laut Gemeindevorlage hält das Entsorgungsunternehmen den unter Vorbehalt
+  beschlossenen Übergangsstandort an der Bürgerhalle für ungeeignet.
+  Die Vorlage schlägt vor, das Unternehmen um weitere Standortvorschläge zu bitten.
+status: committee
 statusBasis:
   scope: topic
   summary: >
-    Der öffentliche Beschlussauszug zu TOP 4 vom 22. September bestätigt
-    einen geänderten Beschluss über den Übergangsstandort an der Bürgerhalle.
-    Das Protokoll hält den Vorbehalt der Abstimmung mit der Entsorgungsfirma
-    fest; eine tatsächliche Versetzung folgt daraus nicht.
-  sourceUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008666&SILFDNR=1000417
+    Nach dem Standortbeschluss unter Vorbehalt vom September stand die
+    Standortsuche am 30. November erneut zur Vorberatung im Umwelt-, Bau-
+    und Wegeausschuss an. Laut Vorlage hält das Entsorgungsunternehmen die
+    Fläche an der Bürgerhalle für ungeeignet. Eine Ausschussempfehlung oder
+    ein neuer Ratsbeschluss ist bislang nicht belegt.
+  sourceUrl: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001401&refresh=false&TOLFDNR=1010026
 latestDecision:
   date: "2026-09-22"
   body: Rat der Gemeinde Rötgesbüttel
@@ -45,8 +46,8 @@ organizations:
 
 dates:
   createdAt: "2025-06-18"
-  updatedAt: "2026-10-08"
-  lastVerifiedAt: "2026-10-08"
+  updatedAt: "2026-12-01"
+  lastVerifiedAt: "2026-12-01"
 
 description: |
   Ausgangspunkt waren wiederholte Verschmutzungen an der Alten Heerstraße.
@@ -85,9 +86,20 @@ description: |
   Übergangsstandort. Eine tatsächliche Versetzung ist durch die geprüften
   Quellen nicht belegt.
 
+  Laut Gemeindevorlage vom 20. November hält das Entsorgungsunternehmen
+  die Parkfläche an der Bürgerhalle für ungeeignet. Es begründet dies damit,
+  dass sein Sammelfahrzeug nicht sicher auf die Hauptstraße auffahren und
+  von ihr zurück zum Stellplatz gelangen könne. Die Vorlage schlägt vor,
+  dass die Verwaltung Remondis um weitere Standortvorschläge bittet, über
+  die der Rat anschließend beraten soll.
+
+  Die Vorlage stand am 30. November unter TOP 4 auf der Tagesordnung
+  des Umwelt-, Bau- und Wegeausschusses. Laut Beratungsfolge ist die
+  Entscheidung des Rates für den 14. Dezember 2026 vorgesehen.
+
 locations:
   - id: approved-interim-site
-    label: Beschlossener Übergangsstandort an der Nordostseite der Bürgerhalle, unter Vorbehalt
+    label: Übergangsstandort an der Bürgerhalle (laut Vorlage für den Entsorger ungeeignet)
     impactType: direct
     geoJsonFile: content/locations/glass-container-interim-site.geojson
 
@@ -151,5 +163,9 @@ sources:
     sourceType: resolution
     url: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008666&SILFDNR=1000417
     accessedAt: "2026-10-08"
+  - title: Vorlage Rötg/2026/0016 vom 20. November 2026 (Umwelt-, Bau- und Wegeausschuss, 30. November, TOP 4)
+    sourceType: proposal
+    url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001401&refresh=false&TOLFDNR=1010026
+    accessedAt: "2026-12-01"
 
 positions: []

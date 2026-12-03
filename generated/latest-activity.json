@@ -6,6 +6,39 @@
   "items": [
     {
       "areas": [
+        "municipality-roetgesbuettel"
+      ],
+      "categories": [
+        "sports",
+        "public-space",
+        "community"
+      ],
+      "dates": {
+        "createdAt": "2026-10-10",
+        "lastVerifiedAt": "2026-12-01",
+        "updatedAt": "2026-12-01"
+      },
+      "detail": "topics/calisthenics-boules-area.json",
+      "id": "calisthenics-boules-area",
+      "latestActivity": {
+        "date": "2026-10-26",
+        "sourceUrl": "https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001400&refresh=false&TOLFDNR=1010025",
+        "summary": "Laut Gemeindevorlage wurde die Projektidee am 26. Oktober bei einer Sitzung der Lokalen Aktionsgruppe für die LEADER-Förderung vorgestellt.\n"
+      },
+      "organizations": [
+        "municipality-roetgesbuettel"
+      ],
+      "path": "/themen/calisthenics-boules-area",
+      "relevantAreaIds": [
+        "joint-municipality-papenteich",
+        "municipality-roetgesbuettel"
+      ],
+      "status": "committee",
+      "summary": "Die Gemeindevorlage sieht zwischen Tennisanlage und öffentlichem Spielplatz eine Calisthenics-Anlage, eine Boulebahn und einen Pavillon vor. Laut Vorlage wurde ein Zuschuss mündlich zugesagt. Die schriftliche Zusage stand zum Zeitpunkt der Vorlage noch aus.",
+      "title": "Geplante Calisthenics-Anlage, Boulebahn und Pavillon"
+    },
+    {
+      "areas": [
         "joint-municipality-papenteich"
       ],
       "categories": [
@@ -80,39 +113,6 @@
       "status": "council",
       "summary": "Der Rat hat am 22. September die weitere Beteiligung zu Aukenroth beschlossen. Der Entwurf soll auch Mehrfamilienhäuser mit bis zu vier Mietparteien ermöglichen. Ein Auslegungszeitraum ist noch nicht belegt.",
       "title": "Wohngebiet Aukenroth"
-    },
-    {
-      "areas": [
-        "municipality-roetgesbuettel"
-      ],
-      "categories": [
-        "sports",
-        "public-space",
-        "community"
-      ],
-      "dates": {
-        "createdAt": "2026-10-10",
-        "lastVerifiedAt": "2026-10-10",
-        "updatedAt": "2026-10-10"
-      },
-      "detail": "topics/calisthenics-boules-area.json",
-      "id": "calisthenics-boules-area",
-      "latestActivity": {
-        "date": "2026-09-22",
-        "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008665&SILFDNR=1000417",
-        "summary": "Der Bürgermeisterbericht meldet ein mit Cultura erarbeitetes Konzept und einen gestellten Förderantrag für die Calisthenics-Anlage und die Boulebahn. Das Antragsdatum wird nicht genannt.\n"
-      },
-      "organizations": [
-        "municipality-roetgesbuettel"
-      ],
-      "path": "/themen/calisthenics-boules-area",
-      "relevantAreaIds": [
-        "joint-municipality-papenteich",
-        "municipality-roetgesbuettel"
-      ],
-      "status": "announced",
-      "summary": "Laut Bürgermeisterbericht vom 22. September 2026 liegt ein Förderantrag für eine Calisthenics-Anlage und die Boulebahn vor. Eine Förderzusage oder ein Beschluss über die Umsetzung ist nicht belegt.",
-      "title": "Geplante Calisthenics-Anlage und Erneuerung der Boulebahn"
     },
     {
       "areas": [
@@ -310,8 +310,8 @@
       ],
       "dates": {
         "createdAt": "2025-06-18",
-        "lastVerifiedAt": "2026-10-08",
-        "updatedAt": "2026-10-08"
+        "lastVerifiedAt": "2026-12-01",
+        "updatedAt": "2026-12-01"
       },
       "detail": "topics/glass-container-relocation.json",
       "id": "glass-container-relocation",
@@ -335,8 +335,8 @@
         "joint-municipality-papenteich",
         "municipality-roetgesbuettel"
       ],
-      "status": "decided",
-      "summary": "Der Rat hat die Parkfläche auf der Nordostseite der Bürgerhalle als Übergangsstandort beschlossen. Die Versetzung steht unter dem Vorbehalt der Abstimmung mit dem Entsorgungsunternehmen; eine Umsetzung ist nicht belegt.",
+      "status": "committee",
+      "summary": "Laut Gemeindevorlage hält das Entsorgungsunternehmen den unter Vorbehalt beschlossenen Übergangsstandort an der Bürgerhalle für ungeeignet. Die Vorlage schlägt vor, das Unternehmen um weitere Standortvorschläge zu bitten.",
       "title": "Neuer Standort für die Glascontainer"
     },
     {
