@@ -1,35 +1,33 @@
 id: aukenroth-residential-development
 title: Wohngebiet Aukenroth
 summary: >
-  Der Rat hat am 22. September die weitere Beteiligung zu Aukenroth
-  beschlossen. Der Entwurf soll auch Mehrfamilienhäuser mit bis zu vier
-  Mietparteien ermöglichen. Ein Auslegungszeitraum ist noch nicht belegt.
-status: council
+  Die Samtgemeinde hat die Unterlagen zur Änderung des Flächennutzungsplans
+  für Aukenroth veröffentlicht. Die Bekanntmachung nennt den 22. Oktober
+  bis 22. November 2026 für die frühzeitige Öffentlichkeitsbeteiligung.
+status: consultation
 statusBasis:
   scope: topic
   summary: >
-    Der Rat hat die weitere Beteiligung und eine Änderung des Entwurfs
-    beschlossen. Das Bebauungsplanverfahren bleibt in der Ratsbefassung;
-    ein abschließender Satzungsbeschluss, ein rechtskräftiger Plan oder
-    der tatsächliche Beginn der Beteiligung sind damit nicht belegt.
-  sourceUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008668&SILFDNR=1000417
+    Für die Flächennutzungsplanänderung sind die Unterlagen und die
+    Bekanntmachung zur frühzeitigen Beteiligung veröffentlicht.
+    Der darin genannte Zeitraum ist abgelaufen. Ein anschließender
+    Verfahrensschritt ist in den verlinkten Quellen bisher nicht belegt.
+  sourceUrl: https://www.papenteich.de/loadDocument.phtml?FID=3716.2019.1&Ext=PDF
 latestDecision:
-  date: "2026-09-22"
-  body: Rat der Gemeinde Rötgesbüttel
+  date: "2026-09-29"
+  body: Samtgemeindeausschuss Papenteich
   outcome: adopted
   summary: >
-    Der Rat beschloss die Behandlung der Anregungen, die gleichzeitige
-    Beteiligung von Öffentlichkeit und Behörden sowie die Möglichkeit
-    von Mehrfamilienhäusern mit bis zu vier Mietparteien. Der Gesamtbeschluss
-    wurde mit fünf Ja-Stimmen, drei Nein-Stimmen und zwei Enthaltungen angenommen.
-  sourceUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008668&SILFDNR=1000417
+    Laut öffentlicher Bekanntmachung beschloss der Samtgemeindeausschuss
+    die Aufstellung der 13. Änderung des Flächennutzungsplans für das
+    Wohngebiet.
+  sourceUrl: https://www.papenteich.de/loadDocument.phtml?FID=3716.2019.1&Ext=PDF
 latestActivity:
-  date: "2026-09-22"
+  date: "2026-10-14"
   summary: >
-    Der Rat beschloss den nächsten Beteiligungsschritt und ergänzte den
-    Entwurf um die Möglichkeit von Mehrfamilienhäusern mit bis zu vier
-    Mietparteien. Ein rechtskräftiger Bebauungsplan ist damit nicht belegt.
-  sourceUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008668&SILFDNR=1000417
+    Die Samtgemeinde machte per Aushang den Zeitraum für die frühzeitige
+    Beteiligung zur 13. Änderung des Flächennutzungsplans bekannt.
+  sourceUrl: https://www.papenteich.de/loadDocument.phtml?FID=3716.2019.1&Ext=PDF
 visibility: published
 
 areas:
@@ -46,8 +44,8 @@ organizations:
 
 dates:
   createdAt: "2026-06-01"
-  updatedAt: "2026-10-10"
-  lastVerifiedAt: "2026-10-10"
+  updatedAt: "2026-12-09"
+  lastVerifiedAt: "2026-12-09"
 
 description: |
   Die Gemeinde plant das Wohngebiet Aukenroth. Der bisherige Entwurf
@@ -55,8 +53,8 @@ description: |
   22. September die Möglichkeit von Mehrfamilienhäusern mit bis zu vier
   Mietparteien. Als Projektentwickler ist die CGW mbH & Co. KG vorgesehen.
 
-  Die frühzeitige Beteiligung von Öffentlichkeit und Behörden ist inzwischen
-  abgeschlossen. Laut neuer Vorlage wurden keine wesentlichen Stellungnahmen
+  Die frühzeitige Beteiligung zum Bebauungsplan ist abgeschlossen.
+  Laut damaliger Vorlage wurden keine wesentlichen Stellungnahmen
   vorgetragen, die der Umsetzung entgegenstehen. Planzeichnung und Begründung
   wurden anhand der Rückmeldungen angepasst.
 
@@ -92,9 +90,13 @@ description: |
   fünf Nein-Stimmen und zwei Enthaltungen abgelehnt. Diese Ablehnung betrifft
   den Änderungsantrag, nicht das gesamte Wohngebiet.
 
-  Ein tatsächlicher Auslegungszeitraum und ein abschließender Satzungsbeschluss
-  sind durch die geprüften Quellen nicht belegt. Der Beteiligungsbeschluss
-  bedeutet daher noch keinen rechtskräftigen Bebauungsplan oder Baubeginn.
+  Die Samtgemeinde dokumentiert in der Bekanntmachung einen
+  Aufstellungsbeschluss vom 29. September zur 13. Änderung des
+  Flächennutzungsplans. Der Aushang vom 14. Oktober nennt den
+  22. Oktober bis 22. November 2026 für die frühzeitige Beteiligung
+  zu dieser Planänderung. Die Bekanntmachung betrifft den
+  Flächennutzungsplan. Für die spätere Beteiligung zum Bebauungsplan
+  und dessen Satzungsbeschluss fehlt weiterhin ein eigener Nachweis.
 
   Zusätzlich meldet der Bürgermeisterbericht vom 22. September 2026
   einen unterzeichneten Kaufvertrag zum Baugebiet; im Bericht wird
@@ -122,6 +124,12 @@ milestones:
     status: reached
   - date: "2026-09-22"
     title: Rat beschließt weitere Beteiligung und ergänzt den Entwurf
+    status: reached
+  - date: "2026-09-29"
+    title: Samtgemeindeausschuss beschließt laut Bekanntmachung die Aufstellung der Flächennutzungsplanänderung
+    status: reached
+  - date: "2026-10-14"
+    title: Samtgemeinde macht Zeitraum der frühzeitigen Beteiligung zur Flächennutzungsplanänderung bekannt
     status: reached
 
 sources:
@@ -168,5 +176,14 @@ sources:
     sourceType: minutes
     url: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008665&SILFDNR=1000417
     accessedAt: "2026-10-10"
+  - title: Vorlage SGP/2026/1088 zur 13. Änderung des Flächennutzungsplans
+    sourceType: proposal
+    url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001298&refresh=false&TOLFDNR=1008576
+    accessedAt: "2026-12-09"
+  - title: Bekanntmachung zur 13. Änderung des Flächennutzungsplans (Aukenroth), Aushang vom 14. Oktober 2026
+    sourceType: planningDocument
+    url: https://www.papenteich.de/loadDocument.phtml?FID=3716.2019.1&Ext=PDF
+    publishedAt: "2026-10-14"
+    accessedAt: "2026-12-09"
 
 positions: []

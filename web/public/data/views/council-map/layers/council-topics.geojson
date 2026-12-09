@@ -3,6 +3,66 @@
     {
       "geometry": {
         "coordinates": [
+          [
+            [
+              10.523529,
+              52.42234
+            ],
+            [
+              10.526243,
+              52.42232
+            ],
+            [
+              10.525889,
+              52.421685
+            ],
+            [
+              10.52384,
+              52.42164
+            ],
+            [
+              10.523529,
+              52.42234
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": "aukenroth-residential-development:planning-area:0",
+      "properties": {
+        "areas": [
+          "municipality-roetgesbuettel"
+        ],
+        "categories": [
+          "urban-planning",
+          "housing",
+          "environment"
+        ],
+        "detailPath": "/themen/aukenroth-residential-development",
+        "impactType": "direct",
+        "latestDecisionOutcome": "adopted",
+        "locationId": "planning-area",
+        "locationLabel": "Plangebiet Aukenroth",
+        "organizations": [
+          "municipality-roetgesbuettel",
+          "joint-municipality-papenteich"
+        ],
+        "precision": "approximate",
+        "relevantAreaIds": [
+          "joint-municipality-papenteich",
+          "municipality-roetgesbuettel"
+        ],
+        "sourceNote": "Location manually assigned from the public topic record",
+        "topicId": "aukenroth-residential-development",
+        "topicStatus": "consultation",
+        "topicSummary": "Die Samtgemeinde hat die Unterlagen zur Änderung des Flächennutzungsplans für Aukenroth veröffentlicht. Die Bekanntmachung nennt den 22. Oktober bis 22. November 2026 für die frühzeitige Öffentlichkeitsbeteiligung.",
+        "topicTitle": "Wohngebiet Aukenroth"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
           10.529897,
           52.415044
         ],
@@ -202,66 +262,6 @@
         "topicStatus": "decided",
         "topicSummary": "Laut Bürgermeisterbericht vom 1. Juni 2026 hat der Landkreis der Versetzung des nördlichen Ortsschildes nach der B4-Baumaßnahme zugestimmt. Eine bereits erfolgte Versetzung des Ortsschildes wird nicht berichtet.",
         "topicTitle": "Versetzung des Ortsschildes am nördlichen Ortseingang"
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              10.523529,
-              52.42234
-            ],
-            [
-              10.526243,
-              52.42232
-            ],
-            [
-              10.525889,
-              52.421685
-            ],
-            [
-              10.52384,
-              52.42164
-            ],
-            [
-              10.523529,
-              52.42234
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": "aukenroth-residential-development:planning-area:0",
-      "properties": {
-        "areas": [
-          "municipality-roetgesbuettel"
-        ],
-        "categories": [
-          "urban-planning",
-          "housing",
-          "environment"
-        ],
-        "detailPath": "/themen/aukenroth-residential-development",
-        "impactType": "direct",
-        "latestDecisionOutcome": "adopted",
-        "locationId": "planning-area",
-        "locationLabel": "Plangebiet Aukenroth",
-        "organizations": [
-          "municipality-roetgesbuettel",
-          "joint-municipality-papenteich"
-        ],
-        "precision": "approximate",
-        "relevantAreaIds": [
-          "joint-municipality-papenteich",
-          "municipality-roetgesbuettel"
-        ],
-        "sourceNote": "Location manually assigned from the public topic record",
-        "topicId": "aukenroth-residential-development",
-        "topicStatus": "council",
-        "topicSummary": "Der Rat hat am 22. September die weitere Beteiligung zu Aukenroth beschlossen. Der Entwurf soll auch Mehrfamilienhäuser mit bis zu vier Mietparteien ermöglichen. Ein Auslegungszeitraum ist noch nicht belegt.",
-        "topicTitle": "Wohngebiet Aukenroth"
       },
       "type": "Feature"
     },

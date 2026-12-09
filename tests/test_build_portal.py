@@ -276,22 +276,22 @@ class BuildPortalTests(unittest.TestCase):
 
             self.assertEqual(first_build, second_build)
             self.assertEqual(7, counts["areas"])
-            self.assertEqual(49, counts["topics"])
+            self.assertEqual(52, counts["topics"])
             self.assertEqual(1, counts["datasets"])
             self.assertEqual(2, counts["views"])
             self.assertFalse((output / "topics/example-topic.json").exists())
             activity_index = json.loads((output / "latest-activity.json").read_text())
-            self.assertEqual(49, activity_index["coverage"]["publishedTopics"])
-            self.assertEqual(21, activity_index["coverage"]["topicsWithLatestActivity"])
+            self.assertEqual(52, activity_index["coverage"]["publishedTopics"])
+            self.assertEqual(27, activity_index["coverage"]["topicsWithLatestActivity"])
             local_items = [
                 item for item in activity_index["items"]
                 if "municipality-roetgesbuettel" in item["organizations"]
             ]
             self.assertEqual(
                 [
+                    "roetgesbuettel-citizens-budget-proposal",
                     "calisthenics-boules-area",
                     "aukenroth-residential-development",
-                    "childcare-community-hall-cooling",
                 ],
                 [item["id"] for item in local_items[:3]],
             )

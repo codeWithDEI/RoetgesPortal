@@ -4,111 +4,843 @@ version: 1
 
 items:
   - candidateId: 1000427/1008064
-    decision: create-topic
+    decision: update-topic
     topicId: papenteich-town-hall-feasibility-study
-    reason: The feasibility study concerns a durable joint-municipality infrastructure project.
-    reviewedFingerprint: sha256:0359465dc42da4ceac146b371ea1fd318bd162921eb886899f9427c51a00cc40
-    reviewedAt: "2026-09-04"
+    reason: TOP 5 public minutes and the study establish the presentation and acknowledgment of the August study. The architect's recommendation is not a construction decision.
+    reviewedFingerprint: sha256:f3327c36ccddb8d77ef56474882bcfe54a96017dda39420dd3816c909c71c1cd
+    reviewedAt: "2026-12-09"
 
   - candidateId: 1000417/1008666
-    decision: update-topic
-    topicId: glass-container-relocation
-    reason: The public resolution at council TOP 4 on 22 September adopts the northeastern community-hall parking area as an interim site, subject to coordination with the waste company. It does not establish relocation; replace the superseded fairground map reference with an unlocated placeholder.
-    reviewedFingerprint: sha256:6a10c74493c512688f9b6903194deacf8efa10da0dbbe664fc18d1646e1d6fe5
-    reviewedAt: "2026-10-08"
+    decision: no-topic
+    reason: TOP 4 confirms the conditional choice of the northeastern hall car park. The existing topic already includes the later November proposal.
+    reviewedFingerprint: sha256:f82b90eaac7e110ff877d0d7104193abf3b12055a263f3fb5ce85f7a2e6df403
+    reviewedAt: "2026-12-09"
 
   - candidateId: 1000417/1008667
-    decision: update-topic
+    decision: defer
     topicId: community-hall-fees
-    reason: The public resolution at council TOP 5 on 22 September confirms adoption without amendment, with six votes for, two against, and two abstentions. Entry into force and currently applicable individual fees remain unverified.
-    reviewedFingerprint: sha256:d0caf706dace322d176f3b45c3b2a36bf882d801973120e3d79304baff62697d
-    reviewedAt: "2026-10-08"
+    reason: TOP 5 confirms adoption without amendment. The municipality's statutes page still links the 2022 PDF. Check promulgation of the 2026 text.
+    reviewedFingerprint: sha256:bff65119bb307a4bda85b7f3387324634d47f084564e2bdf4e05e3c89bc95e97
+    reviewedAt: "2026-12-09"
 
   - candidateId: 1000417/1008668
-    decision: update-topic
-    topicId: aukenroth-residential-development
-    reason: The public resolution at council TOP 6 on 22 September adopts the next participation step and allows apartment buildings with up to four tenant parties. The overall vote is five for, three against, and two abstentions; the rejected flat-roof amendment does not reject the project. No actual consultation period, final plan, or construction start is established.
-    reviewedFingerprint: sha256:dea325225e67d171fb1c1c3f17cd9f36b76b9de8cc29320fbf66b14caa8706f0
-    reviewedAt: "2026-10-08"
+    decision: no-topic
+    reason: TOP 6 confirms the previous development-plan decision and vote. The new consultation evidence relates to the parallel land-use plan amendment.
+    reviewedFingerprint: sha256:739a7044ee7f61b7bf9931a563e73f56bcb730584536b9eb352e07fcddc26100
+    reviewedAt: "2026-12-09"
 
   - candidateId: 1000130/1008976
     decision: update-topic
     topicId: public-library-development
-    reason: The public minutes, TOP 5, record adoption of the development framework and a mandate to investigate a site.
-    reviewedFingerprint: sha256:9cfe231a7061c5adc0eaaf0ae215284ffce3cc7932b4bd1b944d62ad61089f43
+    reason: The public minutes, TOP 5, record adoption of the development framework and a mandate to investigate a site. This was incorporated in the earlier same-day review.
+    reviewedFingerprint: sha256:dd6390b357ca46d7c880ca10f68bc72a2a5dd95db25c2a80a2d8ac11af176088
     reviewedAt: "2026-12-09"
 
   - candidateId: 1000130/1008977
     decision: update-topic
     topicId: adenbuettel-primary-school-extension
-    reason: The public minutes, TOP 6, record approval of the modified design and correct the explanation for the cost estimate.
-    reviewedFingerprint: sha256:b55ccaa6cc8a92c9bfd764cb51a426d4bb96d69147dd992bb9359d6e9b06d1c2
+    reason: TOP 6 public minutes record approval of the modified design and correct the explanation for the cost estimate. This was incorporated in the earlier same-day review.
+    reviewedFingerprint: sha256:e42c192b3381bf3245a4a4d6e015a4de05db1a84bb958228beb47cb65ca2549e
     reviewedAt: "2026-12-09"
 
   - candidateId: 1000128/1008842
-    decision: update-topic
-    topicId: adenbuettel-primary-school-extension
-    reason: The amended proposal removes the differentiation room, explains the funding gap, and assigns the final decision to the Samtgemeinderat. No final vote is established.
-    reviewedFingerprint: sha256:ee0ac302f7f6b800e09f8d9c56fed8f598238981e88a58b9edf96002e2cd3732
-    reviewedAt: "2026-09-25"
+    decision: no-topic
+    reason: The finance-committee proposal is historical evidence. The 7 October resolution and oral correction are reflected in the Adenbüttel topic.
+    reviewedFingerprint: sha256:384ddd7ea2e93bc0e5b67da62844ba2057ce032f03dcf33199f83647ef69f1c1
+    reviewedAt: "2026-12-09"
 
   - candidateId: 1000327/1008231
-    decision: no-topic
-    reason: The agenda item is an informational youth-centre report without a published decision or durable project update.
-    reviewedFingerprint: sha256:ab8bc420630ee7de5a1b3dccf0e0365ef2bed7efc1230f47bc376ac5d2f17be4
-    reviewedAt: "2026-09-04"
+    decision: defer
+    reason: The public agenda identifies the reports, but no public text or annex was accessible for substantive comparison.
+    reviewedFingerprint: sha256:f26db0ef0ca4500772a7d45554fa3a696f178ee9825874ef38579460b4d6abf9
+    reviewedAt: "2026-12-09"
 
   - candidateId: 1000327/1008232
-    decision: no-topic
-    reason: The agenda item is an informational senior-group report without a published decision or durable project update.
-    reviewedFingerprint: sha256:ec560795c413b15384a88d86b8fc70de40ffa6564a30bc8b2fc330b707c2714f
-    reviewedAt: "2026-09-04"
+    decision: defer
+    reason: The public agenda identifies the reports, but no public text or annex was accessible for substantive comparison.
+    reviewedFingerprint: sha256:42bfa7204735155ef17c489f26ed6ac660770464301db5c54260aefc82d6266c
+    reviewedAt: "2026-12-09"
 
   - candidateId: 1000120/1007923
-    decision: no-topic
-    reason: No public proposal, decision, or sourceable substantive update is linked to the integration report.
+    decision: defer
+    reason: The public agenda identifies an integration report. Its text and any annex were unavailable.
     reviewedFingerprint: sha256:ffb4f87d4798a66f9d0a692790f7532da367481486639f16340f13ddbec4b790
-    reviewedAt: "2026-09-04"
+    reviewedAt: "2026-12-09"
 
   - candidateId: 1000125/1008546
-    decision: no-topic
-    reason: The public report only announces an oral update and contains no sourceable facts or decision.
-    reviewedFingerprint: sha256:7e370f592c909e7af0db7c07bbca37a9bc456850f0ff080d7f78d585018d87bf
-    reviewedAt: "2026-09-04"
+    decision: defer
+    reason: SGP/2026/1085 announces an oral update. Check a public record establishing the remaining dining hall works.
+    reviewedFingerprint: sha256:3f28c5882999b9f3db44e7adeb86e522a6ee9efb88ee84b25debd39308e859f6
+    reviewedAt: "2026-12-09"
 
   - candidateId: 1000125/1008500
-    decision: create-topic
-    topicId: adenbuettel-primary-school-extension
-    reason: The proposal advances a concrete school extension from concept to approval planning.
-    reviewedFingerprint: sha256:70540a7a2a4070cfeb80e996140d499b9df1b688184a7a398b09c88db8087d77
-    reviewedAt: "2026-09-04"
+    decision: no-topic
+    reason: The early Adenbüttel design proposal was superseded by the amended design approved on 7 October.
+    reviewedFingerprint: sha256:ac7b51d445828f29976002265d71a4504cad8a70a5c4d4514625b3a8b2ae816b
+    reviewedAt: "2026-12-09"
 
   - candidateId: 1000130/1008973
     decision: defer
-    reason: TOP 4 and its public attachment were read. The attachment lists earlier reports and subjects without substantive details for the relevant sections. Check the underlying public committee reports.
-    reviewedFingerprint: sha256:d07b7e602b8f9c7de2adde34e822595ec580cfd1c69c9c2cfcd2a0e317861183
+    reason: TOP 4 and its public annex were inspected. The August building committee report was located. The September fire and building committee narratives remain unavailable.
+    reviewedFingerprint: sha256:f4370fddd68e0a41ae20a16e3df79444673521afce39a9faead563718a3eaaef
     reviewedAt: "2026-12-09"
 
   - candidateId: 1000131/1008827
     decision: no-topic
-    reason: The public agenda records ceremonial recognition of council members, outside the portal scope.
+    reason: The inaugural agenda and supplements concern internal council organization, appointments, or ceremonies. The proposals do not establish an outcome for an existing policy topic.
     reviewedFingerprint: sha256:e1a6391f170d6abecf5d3d4fe186ec9c09c7a0db9d59d5edc915ddc69f951c71
     reviewedAt: "2026-12-09"
 
   - candidateId: 1000331/1009479
     decision: no-topic
-    reason: The public agenda records ceremonial recognition of council members, outside the portal scope.
+    reason: The inaugural agenda concerns internal council organization, offices, or ceremonies. The agenda does not establish a change to the election results.
     reviewedFingerprint: sha256:0b4b4de1d3a796ac36af6ea8b53b3c3ff9a65890310d41d9e55633537d5c9ad9
     reviewedAt: "2026-12-09"
 
   - candidateId: 1000334/1010126
-    decision: defer
-    reason: The public proposal refers to a motion and an attachment. Check the public annex, the committee recommendation and any later council decision.
-    reviewedFingerprint: sha256:2a6d8a8fbc82305385ce5f290d98f05517aca81948bd04d97a3d30b864f20df1
+    decision: create-topic
+    topicId: roetgesbuettel-citizens-budget-proposal
+    reason: TOP 7 and the public signed annex establish the EUR 7,500 citizens' budget motion. No public committee recommendation was shown.
+    reviewedFingerprint: sha256:02b9e426ad1875b14f6a86427f429234a6fd277b87f0b97d55789c5cc3692f92
     reviewedAt: "2026-12-09"
 
   - candidateId: 1000336/1010426
+    decision: create-topic
+    topicId: roetgesbuettel-citizens-budget-proposal
+    reason: TOP 16 of the published 14 December agenda establishes the council stage of the same motion. The council meeting is still upcoming.
+    reviewedFingerprint: sha256:ea15d646ab5e8a86ebc5198e19a828a4e476698ef38553b5006c3b601125b061
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000427/1008020
+    decision: no-topic
+    reason: The public TOP 4 report and annexes describe earlier fire-station financing, school planning, procurement and separate Rathaus maintenance. Later primary evidence covers the tracked subjects.
+    reviewedFingerprint: sha256:53e7aef0fe255767f25ba21c11876ee32561127fa7d2e113f56ebc19ba2b76d2
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000326/1008086
     decision: defer
-    reason: The public agenda lists the citizens’ budget motion for 14 December. The meeting was still upcoming on the review date.
-    reviewedFingerprint: sha256:a1644266b8b58c08d4fe8da18978e60d5ab756f50728ac9520a62b255d1c236c
+    reason: The public agenda lists the mayor's report without accessible text or annex.
+    reviewedFingerprint: sha256:edefe7ed9886d10c86a681f013ed910700911446a16973059a8d8eb7cc8188c4
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000326/1008087
+    decision: no-topic
+    reason: The August draft was superseded by the version adopted at council TOP 5 in September. The 2026 promulgation still needs its own source.
+    reviewedFingerprint: sha256:6946c5e6af3c0c52a4e8bb85ba8f5ff9376e3c2d7ab802d36eb1cb9aadd3f24c
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000327/1008230
+    decision: defer
+    reason: The public agenda identifies the reports, but no public text or annex was accessible for substantive comparison.
+    reviewedFingerprint: sha256:9a7f2fc18a7bf76b8f59f7ac951e4b7dd251b57a67cf899462b30ad008606468
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000328/1008254
+    decision: defer
+    reason: The public TOP 4 item exposes neither report text nor an annex.
+    reviewedFingerprint: sha256:b051a10571aa1699a4bfa88b18a1270639b5c1ff4daee6cf8d71420e068b6370
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000328/1008255
+    decision: no-topic
+    reason: The August proposals are historical stages already covered by the topics and the later September council decisions.
+    reviewedFingerprint: sha256:2e0c5c3fe3cc3e3bb817f03589ac0af7a29ee67ed94ca7d155f0bd902f27e813
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000328/1008256
+    decision: no-topic
+    reason: The August proposals are historical stages already covered by the topics and the later September council decisions.
+    reviewedFingerprint: sha256:1040ddcd1cc1699c80329c0913fb536c6156ca71d12dcbce4066ad7bd7bc5192
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000120/1007920
+    decision: no-topic
+    reason: Section 3 of the 7 October public report annex states that there was no report for this meeting.
+    reviewedFingerprint: sha256:24c0683757a6ac7b3d32756ef7b32f4e68bdd65904d632d3dd64311d88d9ebfb
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000120/1008247
+    decision: no-topic
+    reason: This reproduces the library proposal already covered with the later 7 October resolution.
+    reviewedFingerprint: sha256:58f6d00a3c0976e978f2f9e90f810061bca8e1d5502de7af21f6a62c0a91d6e4
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000124/1008294
+    decision: defer
+    reason: Section 4 of the 7 October public report annex indexes substantive fire-service matters. The underlying public report text was unavailable.
+    reviewedFingerprint: sha256:ff8b91e3ed4af58097ebecc900cdc4035dddf23223e7f3dbacbbb7a9cfc6b7d1
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000124/1008477
+    decision: defer
+    topicId: fire-service-procurements-2026
+    reason: The September procurement or vehicle-use proposal is already covered. Committee and final outcomes remain unverified.
+    reviewedFingerprint: sha256:e60228311fe280bcf7d80dd706093da70f73813978e273a053439b28ba914b77
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000124/1008478
+    decision: defer
+    topicId: fire-service-procurements-2026
+    reason: The September procurement or vehicle-use proposal is already covered. Committee and final outcomes remain unverified.
+    reviewedFingerprint: sha256:0ed54a6dbae23d3d37af2e77bd7a90ff750a81c6d94cb3d8b65bd5fdee5eb4e9
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000124/1008479
+    decision: defer
+    topicId: fire-service-procurements-2026
+    reason: The September procurement or vehicle-use proposal is already covered. Committee and final outcomes remain unverified.
+    reviewedFingerprint: sha256:94eca276168ed882b5e9e9fb32dd96e0208dd6f7a8c5cc93c2d651ede3615dcf
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000124/1008480
+    decision: defer
+    topicId: fire-service-procurements-2026
+    reason: The September procurement or vehicle-use proposal is already covered. Committee and final outcomes remain unverified.
+    reviewedFingerprint: sha256:efc2cc43a2d2afab76e7102e72eba2839e39e292e6e99ecb41910a6461b1ccc7
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000125/1008404
+    decision: no-topic
+    reason: Section 5 of the 7 October public report annex states that there was no report for this meeting.
+    reviewedFingerprint: sha256:b20f07b0dfec0766e21846b91f0cb6b1290fceab1304214ef96f6da3dcba9dc1
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000126/1008542
+    decision: defer
+    reason: Section 6 of the 7 October public report annex names projects. The underlying report was unavailable from the public agenda.
+    reviewedFingerprint: sha256:68dcd75c5394de284ca2cc189d4c0f953288cbe938a58ca1a42c05c1cc6c3293
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000126/1008561
+    decision: no-topic
+    reason: The Building Committee proposal is already carried forward in the later revised proposal and the 7 October design approval.
+    reviewedFingerprint: sha256:25fe25b21a01d1186cfa700390f71d70d0b9cffcb4d9532a2aadc8edb859dff6
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000127/1008552
+    decision: no-topic
+    reason: Section 7 of the 7 October public report annex states that there was no report for this meeting.
+    reviewedFingerprint: sha256:0afcc9fc1f83b607a967cf207f6e5398c99a0aa9c57d3eb623271e162c661dfe
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000127/1008576
+    decision: update-topic
+    topicId: aukenroth-residential-development
+    reason: The subsequent official notice for the same Aukenroth amendment records the 29 September decision and the early-participation dates. The municipal development-plan procedure is separate.
+    reviewedFingerprint: sha256:e6adc0b47545b6cbd4ce4f39c6ba05e57b5468823ecf973bfe4ef19ffc79d14e
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000127/1008575
+    decision: defer
+    reason: The official 14th land-use amendment notice gives 17 November to 18 December for Lagesbüttel agrivoltaics. Assess separate coverage.
+    reviewedFingerprint: sha256:4327b5b2a2218fdde0ada142f069d8ab8fe5d69300d3c70d23fa1325eb66e2f8
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000127/1008577
+    decision: defer
+    reason: The official 16th land-use amendment notice gives 1 December to 15 January for the Rothemühle fire-station site. Assess separate coverage.
+    reviewedFingerprint: sha256:f9f56f87fe4b2b4fa93104403f6aa8a78db467535986119334b970821c932bfc
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000417/1008665
+    decision: no-topic
+    reason: The public mayor's report was reread against the existing report-derived topics. Later claims about the eligible subjects use separate evidence.
+    reviewedFingerprint: sha256:6f2382f4050efc9a112843e3bba0756c3c96b096dc40f1596a5e299a0a6202fe
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000128/1008444
+    decision: no-topic
+    reason: Section 8 of the 7 October public report annex states that there was no report for this meeting.
+    reviewedFingerprint: sha256:075c5eceb20c2b8f2b82fa9537c29a4910b43f6ef6ba3017eb62e23c2fa190be
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000128/1008861
+    decision: no-topic
+    reason: The draft funding action is superseded by the 7 October Samtgemeinderat resolution recorded in the additional-funding topic.
+    reviewedFingerprint: sha256:65e03f8ba829920ae04dfbcc9036311e9678d6fc9c175f0074eac2dced4004dc
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000128/1008445
+    decision: no-topic
+    reason: This is the earlier finance snapshot later acknowledged in 7 October TOP 8, without an inference about construction.
+    reviewedFingerprint: sha256:620f04555c0ad2775892f33bad34208806ab983759da7390c54c8ae0b66582ec
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000130/1008978
+    decision: create-topic
+    topicId: abbesbuettel-fire-station-additional-funding
+    reason: TOP 7, points 1–3, adopts EUR 142,700 in additional funding and directs a EUR 175,000 reduction in the Rötgesbüttel carry-forward.
+    reviewedFingerprint: sha256:0847c600fd16edc2aae54ae9d2818de36d3245c35f5bc00e1c30e0129e8e7526
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000130/1008974
+    decision: no-topic
+    reason: TOP 8 records acknowledgment of the finance snapshot without a vote. The earlier reservation discrepancy remains unresolved.
+    reviewedFingerprint: sha256:092d03d4181d9cd7722b55cd8eca432f329595cd813576afdc0636478d65c6c3
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000130/1008975
+    decision: no-topic
+    reason: TOP 9 concerns acceptance of donations, including one for the Schwülper school, without a new durable project.
+    reviewedFingerprint: sha256:4a54d4f5f6df37a6671d7bcff6120b0a97e37577a501f2113f53ab38741c3627
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000131/1008810
+    decision: no-topic
+    reason: The inaugural agenda and supplements concern internal council organization, appointments, or ceremonies. The proposals do not establish an outcome for an existing policy topic.
+    reviewedFingerprint: sha256:44bf0e21c441c003ec2566237674967a48f7cf7a8b4b468dd6064297a1efb565
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000131/1008811
+    decision: no-topic
+    reason: The inaugural agenda and supplements concern internal council organization, appointments, or ceremonies. The proposals do not establish an outcome for an existing policy topic.
+    reviewedFingerprint: sha256:d1089e9ec896458dae928647c05da2322ce4974045c3161c2911d022f74f52cb
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000131/1008812
+    decision: no-topic
+    reason: The inaugural agenda and supplements concern internal council organization, appointments, or ceremonies. The proposals do not establish an outcome for an existing policy topic.
+    reviewedFingerprint: sha256:df2a775fe2ae8adc5aed1afe5665337c21a449c6bc9a50b189005b291806933f
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000131/1009298
+    decision: no-topic
+    reason: The inaugural agenda and supplements concern internal council organization, appointments, or ceremonies. The proposals do not establish an outcome for an existing policy topic.
+    reviewedFingerprint: sha256:7c46997553931f3de1bc33e35d16b02b825f31ae4c75309a61505b7b721643b4
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000131/1009299
+    decision: no-topic
+    reason: The inaugural agenda and supplements concern internal council organization, appointments, or ceremonies. The proposals do not establish an outcome for an existing policy topic.
+    reviewedFingerprint: sha256:6698e1fd00e576ed9c152ee4e5a8e5990c134db7a7c6177642e3528b5e78e230
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000131/1009559
+    decision: no-topic
+    reason: The inaugural agenda and supplements concern internal council organization, appointments, or ceremonies. The proposals do not establish an outcome for an existing policy topic.
+    reviewedFingerprint: sha256:8c18c0783212a1a64d446cbbc33637d254a82f92ee3e0f803ec7cee05a0819df
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000131/1008816
+    decision: no-topic
+    reason: The inaugural agenda and supplements concern internal council organization, appointments, or ceremonies. The proposals do not establish an outcome for an existing policy topic.
+    reviewedFingerprint: sha256:81021aea8bd2e98d9ba41bb6e4208fe362c2da6619bb22553378bd7417ac6612
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000131/1008817
+    decision: no-topic
+    reason: The inaugural agenda and supplements concern internal council organization, appointments, or ceremonies. The proposals do not establish an outcome for an existing policy topic.
+    reviewedFingerprint: sha256:685cfdd754d348031c0e6dc2e5e362e2437e4e94010501961e969751a574d800
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000131/1009383
+    decision: no-topic
+    reason: The inaugural agenda and supplements concern internal council organization, appointments, or ceremonies. The proposals do not establish an outcome for an existing policy topic.
+    reviewedFingerprint: sha256:222ce99c808ff565b016cc297fdf16eaf83731d2c740a6a43e59594810d16f8a
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000131/1008819
+    decision: no-topic
+    reason: The inaugural agenda and supplements concern internal council organization, appointments, or ceremonies. The proposals do not establish an outcome for an existing policy topic.
+    reviewedFingerprint: sha256:5907d1fbd3c1b0721a25659d99281c5a97ff961d81d52ac38aeb8913ec2ec115
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000131/1009558
+    decision: no-topic
+    reason: The inaugural agenda and supplements concern internal council organization, appointments, or ceremonies. The proposals do not establish an outcome for an existing policy topic.
+    reviewedFingerprint: sha256:124a3097811118504c55f5df6364f2d75edcef9a9e82127ee4fde664ddcc8c13
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000131/1008821
+    decision: no-topic
+    reason: The inaugural agenda and supplements concern internal council organization, appointments, or ceremonies. The proposals do not establish an outcome for an existing policy topic.
+    reviewedFingerprint: sha256:7bd1d0355dd42d3896802bf376a7ee7f526b2e10f53d41c4fed63fb25ffcc0da
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000131/1009382
+    decision: no-topic
+    reason: The inaugural agenda and supplements concern internal council organization, appointments, or ceremonies. The proposals do not establish an outcome for an existing policy topic.
+    reviewedFingerprint: sha256:2ffc81542c7f978361028bfe284e626f59b0a8b137fd500bd1483d4f7a94a42a
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000131/1008822
+    decision: no-topic
+    reason: The inaugural agenda and supplements concern internal council organization, appointments, or ceremonies. The proposals do not establish an outcome for an existing policy topic.
+    reviewedFingerprint: sha256:2f73755ac4b80b852827c4ddad6f87d7efbee37bcc2f42d1f4c4d5bfd2f327c9
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000131/1008823
+    decision: no-topic
+    reason: The inaugural agenda and supplements concern internal council organization, appointments, or ceremonies. The proposals do not establish an outcome for an existing policy topic.
+    reviewedFingerprint: sha256:bcee8183aab261dce8af7d27d9ceba435e3ee56bfabc28513f309a744b7a6d6e
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000131/1008824
+    decision: no-topic
+    reason: The inaugural agenda and supplements concern internal council organization, appointments, or ceremonies. The proposals do not establish an outcome for an existing policy topic.
+    reviewedFingerprint: sha256:ec4eac601b482d4847320a68d239f650d4771c1fa599694cabdb508b75159359
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000131/1008825
+    decision: no-topic
+    reason: The inaugural agenda and supplements concern internal council organization, appointments, or ceremonies. The proposals do not establish an outcome for an existing policy topic.
+    reviewedFingerprint: sha256:a13ebc4a538b11a2f5b78a6208efb7cd46938c1f3a65e089261e330310fd0c1d
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000131/1008826
+    decision: no-topic
+    reason: The inaugural agenda and supplements concern internal council organization, appointments, or ceremonies. The proposals do not establish an outcome for an existing policy topic.
+    reviewedFingerprint: sha256:085ba113809b1ea6bab8fe6996708b71e8e4aad315b3ea4f87a018738057a8ed
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000331/1009443
+    decision: no-topic
+    reason: The inaugural agenda concerns internal council organization, offices, or ceremonies. The agenda does not establish a change to the election results.
+    reviewedFingerprint: sha256:93a31af72cfd1ea24c3da1615c9f14cb41737091f54e3676d85aa8f53581e638
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000331/1009444
+    decision: no-topic
+    reason: The inaugural agenda concerns internal council organization, offices, or ceremonies. The agenda does not establish a change to the election results.
+    reviewedFingerprint: sha256:4b318a2aff89b6784183427b9b5f48ae3cd8707c748ad94e74adcf56122d676e
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000331/1009445
+    decision: no-topic
+    reason: The inaugural agenda concerns internal council organization, offices, or ceremonies. The agenda does not establish a change to the election results.
+    reviewedFingerprint: sha256:0cf8de8a8b1948612c75ca166e7c8b6fddea53709ee8a16be5e233dccc97c92b
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000331/1009446
+    decision: no-topic
+    reason: The inaugural agenda concerns internal council organization, offices, or ceremonies. The agenda does not establish a change to the election results.
+    reviewedFingerprint: sha256:fdd590ce6edc9afe95cf7ba506a295fa9807da45e22d7a2c3f3c2f3fd6d0322f
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000331/1009447
+    decision: no-topic
+    reason: The inaugural agenda concerns internal council organization, offices, or ceremonies. The agenda does not establish a change to the election results.
+    reviewedFingerprint: sha256:3e7db44a7ca0b4fdffd2d50bae5752a9cb87e9f2dc7f2dc9944391c562c8c136
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000331/1009448
+    decision: no-topic
+    reason: The inaugural agenda concerns internal council organization, offices, or ceremonies. The agenda does not establish a change to the election results.
+    reviewedFingerprint: sha256:2ea5daaab4a5295aa6a155aa3b222d51ee6ef494be4cdbc77b1e1afb9e595cad
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000331/1009449
+    decision: no-topic
+    reason: The inaugural agenda concerns internal council organization, offices, or ceremonies. The agenda does not establish a change to the election results.
+    reviewedFingerprint: sha256:c0f5fac339c5fbaf13745e0dead9a71927ce6a87f3fa54ab6d4d3925b86b799a
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000331/1009450
+    decision: no-topic
+    reason: The inaugural agenda concerns internal council organization, offices, or ceremonies. The agenda does not establish a change to the election results.
+    reviewedFingerprint: sha256:bd944d23423aa5c1b56e50755ccb87ffbe950f03332ac974e6812707526a1ea1
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000331/1009451
+    decision: no-topic
+    reason: The inaugural agenda concerns internal council organization, offices, or ceremonies. The agenda does not establish a change to the election results.
+    reviewedFingerprint: sha256:db2701b9239d730743d06581df196089814e70d9e414bf282003db7bdce957fd
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000331/1009452
+    decision: no-topic
+    reason: The inaugural agenda concerns internal council organization, offices, or ceremonies. The agenda does not establish a change to the election results.
+    reviewedFingerprint: sha256:e1da67f7db072dbf7539bd689829b66ea2823831e5fbdab8db7ef97f291feb71
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000132/1009557
+    decision: defer
+    reason: SGP/2026/0020 proposes referral of the draft budget. Follow the published drafts and subsequent committee and council outcomes.
+    reviewedFingerprint: sha256:8014128463550218c35b635d8f0977e5ee4e5f72901cd774edd152b6a21f634b
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000332/1009770
+    decision: defer
+    reason: The proposals cover the sports club's operating or irrigation subsidies. Compare the 14 December council outcome before incorporating funding.
+    reviewedFingerprint: sha256:22f23f457309366d260f0542e89bb7319b4a9448e0e25b0cd5c07c28fdd2545a
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000332/1009771
+    decision: defer
+    reason: The proposals cover the sports club's operating or irrigation subsidies. Compare the 14 December council outcome before incorporating funding.
+    reviewedFingerprint: sha256:1158d56c11e6a8854107cfc1065736820cce6854dc5d4619ed208441d6190169
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000332/1009772
+    decision: defer
+    reason: The proposal concerns commercial banner use. Revisit the final council outcome and standalone relevance.
+    reviewedFingerprint: sha256:7015293ef5e5b798ea5e18438cde21a6a7ca92f6ef58b2e87f7339f540df1733
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000332/1009773
+    decision: defer
+    reason: The local Orange Days proposal mentions a temporary flag and a later budget item. Any adoption or implementation still needs evidence.
+    reviewedFingerprint: sha256:5351f26a921416f04ca0526abb61591f914574c892f4491851c233d8d78df91f
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000333/1010026
+    decision: defer
+    topicId: glass-container-relocation
+    reason: The existing topic reflects Rötg/2026/0016. The public 30 November committee outcome was unavailable.
+    reviewedFingerprint: sha256:b2c34ef5712985e8c7eab1d5d4fdd4f1d33ace90e964653f3d83ac165f1c23f8
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000333/1010025
+    decision: defer
+    topicId: calisthenics-boules-area
+    reason: The existing topic reflects Rötg/2026/0015. The public 30 November committee outcome and a written grant confirmation were unavailable.
+    reviewedFingerprint: sha256:035c42b855a8b558ec13513abba8fd8ce2e08595613816148e89c55b252bb9d1
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000333/1010027
+    decision: defer
+    reason: Rötg/2026/0017 says the fence replacement costs will follow. Check the subsequent council outcome.
+    reviewedFingerprint: sha256:75b22f5216358e452025995221b81328b321d04e5d33b797f3ccda7c4d2e1774
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000137/1009722
+    decision: update-topic
+    topicId: school-development-plan-2025-2031
+    reason: TOP 4, SGP/2026/0025 and the public planning annex, document the revised forecast for 2026–2032. The public committee result is unavailable.
+    reviewedFingerprint: sha256:90c0d036d22b4d9c16b378f926b4b52e2b3b69e87cd291defa923d6b81cda3e1
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000137/1009989
+    decision: update-topic
+    topicId: digital-pact-2-planning
+    reason: TOP 5, SGP/2026/0065 page 2, records that external technical assessment work has been carried out. The public committee result is unavailable.
+    reviewedFingerprint: sha256:ce146ee1af23c876651c005b4c19dfd933d005e62e759e7289ccc5105c4d779c
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000137/1009723
+    decision: defer
+    reason: The public school infrastructure proposals describe budget requests, existing works or other possible measures. Compare later recommendations, appropriations and project-level evidence.
+    reviewedFingerprint: sha256:0d7864c851f76bff93521ee466601995f5824852652c30cdd7364b1ccc11b24e
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000137/1009724
+    decision: defer
+    reason: The public school infrastructure proposals describe budget requests, existing works or other possible measures. Compare later recommendations, appropriations and project-level evidence.
+    reviewedFingerprint: sha256:c3bee149c19d285b0f109bc801952780930d92f94e7539af29a51ec96acd49c1
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000137/1009725
+    decision: defer
+    reason: The public school infrastructure proposals describe budget requests, existing works or other possible measures. Compare later recommendations, appropriations and project-level evidence.
+    reviewedFingerprint: sha256:ec419da0f202f77c805616b9d4e8936fc11876dfeffc9cf5e7af522d019c50b9
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000137/1010096
+    decision: defer
+    reason: The public school infrastructure proposals describe budget requests, existing works or other possible measures. Compare later recommendations, appropriations and project-level evidence.
+    reviewedFingerprint: sha256:6d5028d6731b33a62936af066ba463a7539e00a452de818c7ec599f041d3abed
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000137/1009726
+    decision: defer
+    reason: The public school infrastructure proposals describe budget requests, existing works or other possible measures. Compare later recommendations, appropriations and project-level evidence.
+    reviewedFingerprint: sha256:9d9df6112e39ce0992418499b7fcded27af3bfee510aecb0e02db2edf2e1e6c5
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000137/1010095
+    decision: no-topic
+    reason: The public proposal concerns appointment of a chair for the existing advisory school-route commission.
+    reviewedFingerprint: sha256:d52be0474f2b4c04b8eef88d7cbb16f3c7f1b8cf2673f5c4ae97074e27bf50a3
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000137/1009721
+    decision: defer
+    reason: The December proposal carries the draft and annexes forward. A committee or council outcome is still needed.
+    reviewedFingerprint: sha256:320c691e549adb20f54fcb90b81362f5f045efe4f5bce5f71e9b78df27b4093d
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000138/1009735
+    decision: defer
+    topicId: public-library-development
+    reason: TOP 4, SGP/2026/0050, develops the October staffing target. A published committee result or budget decision is still needed.
+    reviewedFingerprint: sha256:49adbcf3c151336c50834a86ea499778bded3c95e1465eb296a9af1bbd69f535
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000138/1009736
+    decision: defer
+    reason: The published proposal concerns a one-off riding club grant. Verify the budget and committee outcome before assessing coverage.
+    reviewedFingerprint: sha256:070abec8a4af69e304323b2fcb29dcd51a0f5f386d8aef9a3d5c6aaed054da90
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000138/1010046
+    decision: create-topic
+    topicId: day-care-provider-subsidy-2027
+    reason: TOP 6, SGP/2026/0069 and its annex, establish the separate 2027 subsidy proposal. The January rejection applies to the 2026 proposal.
+    reviewedFingerprint: sha256:d53f642bff6dd60c018c764ae9b4538c27d80c4eb63e317ebecb93a132e9476a
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000138/1009734
+    decision: defer
+    reason: The agenda and budget materials still describe a draft.
+    reviewedFingerprint: sha256:d962ea1d4357847e9d6b90a05a6bcfec89a162e42f8a645bc72772d99c3f186c
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000138/1009739
+    decision: defer
+    reason: The public agenda lists an integration report. Check the public report and any annex when available.
+    reviewedFingerprint: sha256:aed551d632a084f89d32520674eb2fd582ef16bb4c8e972d2251cd9bbb0073dc
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000139/1009909
+    decision: defer
+    reason: TOPs 5–7 present civil-protection or backup-power proposals. Check public outcomes, implementation and any confirmed local sites.
+    reviewedFingerprint: sha256:b4f1b1a9398e19df9dfa67dce3adc802917a35a2bfffba5d79817365a59167e5
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000139/1009910
+    decision: defer
+    reason: TOPs 5–7 present civil-protection or backup-power proposals. Check public outcomes, implementation and any confirmed local sites.
+    reviewedFingerprint: sha256:2c54d1459c82ca3e53915cf9c6448ecb9437186785d2715eb61a1bb07a61bbbf
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000139/1010063
+    decision: defer
+    reason: TOPs 5–7 present civil-protection or backup-power proposals. Check public outcomes, implementation and any confirmed local sites.
+    reviewedFingerprint: sha256:87a1b827fdd64ae11f4fd3d3b42cc3319d252bd2b609a6d515476b6295ac9735
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000139/1010030
+    decision: defer
+    reason: The December fire-service proposal is a staffing, equipment, grant or facility budget item. Review the public outcomes before folding it into any topic.
+    reviewedFingerprint: sha256:47a516b58afe27f0dad93f2516c867764e41580b5a22aa49d19c8fb2723fca17
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000139/1010065
+    decision: defer
+    reason: The December fire-service proposal is a staffing, equipment, grant or facility budget item. Review the public outcomes before folding it into any topic.
+    reviewedFingerprint: sha256:8b4b88ddcb77ef8fcf3fb0e43dc847e35a5a36015aa45d045bc32bb0b632f25e
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000139/1010031
+    decision: defer
+    reason: The December fire-service proposal is a staffing, equipment, grant or facility budget item. Review the public outcomes before folding it into any topic.
+    reviewedFingerprint: sha256:8608adbdf45a4bb4c0c236ecc14882dac3bab534ba913956a8e3a56879b90857
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000139/1009916
+    decision: defer
+    reason: The December fire-service proposal is a staffing, equipment, grant or facility budget item. Review the public outcomes before folding it into any topic.
+    reviewedFingerprint: sha256:ff0afee172b5a1d59d04088f3600b3509427e1880f4cb38bcd4879049c4d093a
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000139/1009908
+    decision: defer
+    reason: The December fire-service proposal is a staffing, equipment, grant or facility budget item. Review the public outcomes before folding it into any topic.
+    reviewedFingerprint: sha256:029b9f163e8ebcfc4ed194fcbea97af0652a91cc2c373eff4fa126a781be88ee
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000139/1009879
+    decision: defer
+    reason: The December fire-service proposal is a staffing, equipment, grant or facility budget item. Review the public outcomes before folding it into any topic.
+    reviewedFingerprint: sha256:db22e8b3d88e1d95860e64f9be12ed7019d84d541517004a34442d12df7743c3
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000139/1009912
+    decision: defer
+    reason: The December fire-service proposal is a staffing, equipment, grant or facility budget item. Review the public outcomes before folding it into any topic.
+    reviewedFingerprint: sha256:c853b8dfd28f51777a8b3168792705eead7dd13c7766912c1fbb660040301853
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000139/1009913
+    decision: defer
+    reason: The December fire-service proposal is a staffing, equipment, grant or facility budget item. Review the public outcomes before folding it into any topic.
+    reviewedFingerprint: sha256:fd087b211ed62a128051fb80e35329623f5dc8af839aa065ec1b3e06dd4c74a2
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000139/1009914
+    decision: defer
+    reason: The December fire-service proposal is a staffing, equipment, grant or facility budget item. Review the public outcomes before folding it into any topic.
+    reviewedFingerprint: sha256:ffdeec67957c8e85d5ec28619674307cda9e63d0c68c1a169cc045649806da63
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000139/1009915
+    decision: defer
+    reason: The December fire-service proposal is a staffing, equipment, grant or facility budget item. Review the public outcomes before folding it into any topic.
+    reviewedFingerprint: sha256:35f6a899712cea22a996bd440163d7910036f1ec7d7defdfe26beef48a95ddbc
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000139/1009878
+    decision: defer
+    reason: The December fire-service proposal is a staffing, equipment, grant or facility budget item. Review the public outcomes before folding it into any topic.
+    reviewedFingerprint: sha256:4bb15ca80f74589d150859d95adf31a0bec6e2df028c6654f8d761b5e6b48e74
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000139/1009864
+    decision: defer
+    reason: The December fire-service proposal is a staffing, equipment, grant or facility budget item. Review the public outcomes before folding it into any topic.
+    reviewedFingerprint: sha256:971aba46cc856a59285e157255164b2c52aaf36b01258acb1bb10df9c630e014
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000139/1009911
+    decision: defer
+    reason: The December fire-service proposal is a staffing, equipment, grant or facility budget item. Review the public outcomes before folding it into any topic.
+    reviewedFingerprint: sha256:ae43966cf8ece98217273038bece6f89161c0220098b966fd19e58c2ea6ef6df
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000139/1009863
+    decision: defer
+    reason: The December fire-service proposal is a staffing, equipment, grant or facility budget item. Review the public outcomes before folding it into any topic.
+    reviewedFingerprint: sha256:4aa3f33eccfdfb8c0584f4796819e34a68f29d72fe1347287ce61c8bd0a306ba
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000139/1010064
+    decision: defer
+    reason: TOP 13 concerns proposed authority to award a vehicle contract. The proposal does not establish a contract award.
+    reviewedFingerprint: sha256:20a2fbe0123b9376b97eec5e0e5e30a8e927e4cf3410aa74083f5a35aa1c1273
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000139/1009862
+    decision: defer
+    reason: TOP 23 concerns the draft budget. Follow the public budget procedure.
+    reviewedFingerprint: sha256:7a654064c413023f9df753cbb05ed8c5bbb8b895a6093d97cc17ae9e92ed934f
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000334/1010123
+    decision: defer
+    reason: The agenda lists the youth centre and senior group reports. Their public text was not available.
+    reviewedFingerprint: sha256:41f3264c890d7aebcbc71f8fec33991c91f8b01009987728270da72ab2294fbe
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000334/1010124
+    decision: defer
+    reason: The agenda lists the youth centre and senior group reports. Their public text was not available.
+    reviewedFingerprint: sha256:ae322469a77bc41472baf73a1b6c4a134b5756837ca0ad54f856aed3b720a6d1
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000336/1010435
+    decision: no-topic
+    reason: The forthcoming agenda items concern honors and committee membership.
+    reviewedFingerprint: sha256:67f513bf8676291613e3bb7959c85ad6c3686d594c23ed9e82926217f3b3bfd2
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000336/1010432
+    decision: no-topic
+    reason: The forthcoming agenda items concern honors and committee membership.
+    reviewedFingerprint: sha256:4d98efab2539a89f7b1ae8d9b064cd6c3387b57e4087bd27ab57e7c13fac6060
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000336/1010424
+    decision: defer
+    topicId: glass-container-relocation
+    reason: TOP 7 lists the tracked glass-container proposal for the future council meeting. Revisit the public outcome.
+    reviewedFingerprint: sha256:3314fc8360ea0c535ab89fe4e2835782c7e7ebcba389fb465d6cc749dbb5d3ad
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000336/1010427
+    decision: no-topic
+    reason: The advance materials concern acceptance of specific donations. Revisit only if the public minutes add an independent topic development.
+    reviewedFingerprint: sha256:808ae580a8dd122fd6a84fbe9882d002842259df837ce5599a54c048b201ff35
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000336/1010428
+    decision: defer
+    reason: TOP 9 proposes a financial report about the separate Bauhof conversion. The advance proposal supplies no acceptance record.
+    reviewedFingerprint: sha256:121e847d72001cd3ff654c973278c6b15f6450fb48482265bcd5cabb153a0828
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000336/1010429
+    decision: defer
+    reason: TOP 10 concerns the 2025 accounts and discharge. The 14 December meeting is still upcoming.
+    reviewedFingerprint: sha256:999093d762fcce70b0667d9727bb431d0352af39ca4fc18e0b95b708f37607d5
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000336/1010422
+    decision: defer
+    reason: The public agenda lists these sports-club or sports-ground proposals for 14 December. Revisit the council outcomes.
+    reviewedFingerprint: sha256:26b0880b2f60218e923ce77abf9b9bff8abc5e4ae6dd4690812bf681cc44aa1e
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000336/1010420
+    decision: defer
+    reason: The public agenda lists these sports-club or sports-ground proposals for 14 December. Revisit the council outcomes.
+    reviewedFingerprint: sha256:e6f28d965d808d50bc66744753f4a5b6cd1f6a6a67cb7d95e0dfda09a903e56b
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000336/1010421
+    decision: defer
+    reason: The public agenda lists these sports-club or sports-ground proposals for 14 December. Revisit the council outcomes.
+    reviewedFingerprint: sha256:876615c73e4e57a1ff72ae94b23ef4fb172a25c71e8cc2c9f59d36ab635e3647
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000336/1010425
+    decision: defer
+    reason: The public agenda lists these sports-club or sports-ground proposals for 14 December. Revisit the council outcomes.
+    reviewedFingerprint: sha256:eb8621b4cdbc527e0f88d1f16f49b062ade84dc82f601bd48ed7196f54dcd1fd
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000336/1010423
+    decision: defer
+    topicId: calisthenics-boules-area
+    reason: TOP 15 lists the existing recreation project for the future council meeting. Revisit the public outcome and the written grant evidence.
+    reviewedFingerprint: sha256:2b6bb19ed37594e3fd097b715f18ec2824630dcc373774ba1176f5a623cf0d15
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000336/1010430
+    decision: defer
+    reason: The motions concern B4 street lighting or playground safety. The 14 December meeting is still upcoming. Revisit coverage with the public outcomes.
+    reviewedFingerprint: sha256:5e5477a857eed17c6989186c8ad6bb0ce302305001bb23a4103ee6e0a8e9ae7d
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000336/1010431
+    decision: defer
+    reason: The motions concern B4 street lighting or playground safety. The 14 December meeting is still upcoming. Revisit coverage with the public outcomes.
+    reviewedFingerprint: sha256:12edaca04eff1e94c7e30b94796b4cbb25680159013532f34c2f33f1dc92ab51
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000132/1009554
+    decision: defer
+    reason: The public agenda lists the mayor's report. No public minutes or report annex was linked, and the item page returned no information.
+    reviewedFingerprint: sha256:2be262364bd0fbd63e5ac881785da146573b5a24909722352e224c418e62c454
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000332/1009769
+    decision: defer
+    reason: The public agenda lists the mayor's report. No public minutes or report annex was linked, and the item page returned no information.
+    reviewedFingerprint: sha256:824e8b4c39d0973548f60481a630c62fe32710aeceef0b378d14a737afee5fbc
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000333/1010024
+    decision: defer
+    reason: The public agenda lists the mayor's report. No public minutes or report annex was linked, and the item page returned no information.
+    reviewedFingerprint: sha256:263a2f0420728c634fd7b888a36b9f7d03cedb812a3a21ae4cd2781054951c3a
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000137/1009719
+    decision: defer
+    reason: The public agenda lists the mayor's report. No public minutes or report annex was linked, and the item page returned no information.
+    reviewedFingerprint: sha256:87764ddf93569268363bed775c34263ed7c61903821f46d81748e61ee169cb21
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000138/1009732
+    decision: defer
+    reason: The public agenda lists the mayor's report. No public minutes or report annex was linked, and the item page returned no information.
+    reviewedFingerprint: sha256:d9eeff09442a27ce1c553ae8da612f15a27f240027d42d8bed0b4a1b93c45b36
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000139/1009859
+    decision: defer
+    reason: The public agenda lists the mayor's report. No public minutes or report annex was linked, and the item page returned no information.
+    reviewedFingerprint: sha256:72ffd039c51aa80cf94c4b4d99d9a8537ccd1c9a4c60f4ec5ecdd9973c354e3c
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000334/1010122
+    decision: defer
+    reason: The public agenda lists the mayor's report. No public minutes or report annex was linked, and the item page returned no information.
+    reviewedFingerprint: sha256:16f4ea538e2df2d3ad84d4859a8e57beb96156a86055f2e1c032abbdcb1a5f8a
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000336/1010419
+    decision: defer
+    reason: The mayor's report is listed for the future 14 December meeting. Inspect the public minutes and annexes after the meeting.
+    reviewedFingerprint: sha256:c4f5032ac042ea924b9a23df5ea960446bb70db19cd30d0286d0f93494446075
     reviewedAt: "2026-12-09"

@@ -1,15 +1,17 @@
 id: digital-pact-2-planning
 title: Vorbereitung auf den Digitalpakt 2.0
 summary: >
-  Für die Vorbereitung von Digitalisierungsprojekten an den Schulen wurden
-  30.000 Euro Planungskosten in den Haushalt 2026 aufgenommen.
-status: decided
+  Laut Verwaltungsvorlage wurde die digitale Ausstattung aller sechs Schulen
+  der Samtgemeinde mit einem externen Beratungsunternehmen erfasst.
+  Die Bestandsaufnahme soll als Grundlage für Vorschläge zum Digitalpakt 2.0 dienen.
+status: implementation
 statusBasis:
   scope: topic
   summary: >
-    Beschlossen ist ein Planungsbudget von 30.000 Euro. Eine bereits begonnene externe
-    Planung geht aus den verlinkten Quellen nicht hervor.
-  sourceUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1003864&SILFDNR=1954
+    Die Vorlage vom 19. November dokumentiert die durchgeführte
+    technische Bestandsaufnahme mit externer Beteiligung. Damit läuft
+    die Vorbereitung konkreter Maßnahmen.
+  sourceUrl: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001627&refresh=false&TOLFDNR=1009989
 latestDecision:
   date: "2026-01-13"
   body: Samtgemeinderat Papenteich
@@ -18,6 +20,12 @@ latestDecision:
     Der Samtgemeinderat beschloss 30.000 Euro Planungskosten für den Digitalpakt 2.0 im
     Haushalt 2026.
   sourceUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1003864&SILFDNR=1954
+latestActivity:
+  date: "2026-11-19"
+  summary: >
+    Die Verwaltung dokumentierte in ihrer Vorlage die technische
+    Bestandsaufnahme an den sechs Schulen der Samtgemeinde.
+  sourceUrl: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001627&refresh=false&TOLFDNR=1009989
 visibility: published
 
 areas:
@@ -33,8 +41,8 @@ organizations:
 
 dates:
   createdAt: "2025-11-25"
-  updatedAt: "2026-09-17"
-  lastVerifiedAt: "2026-09-17"
+  updatedAt: "2026-12-09"
+  lastVerifiedAt: "2026-12-09"
 
 description: |
   Die Samtgemeinde will Projekte für den Digitalpakt 2.0 vorbereiten und sich
@@ -45,6 +53,13 @@ description: |
   30.000 Euro Planungskosten in den Haushalt 2026 aufzunehmen. Konkrete
   Förderprojekte und Bewilligungen sind damit noch nicht festgelegt.
 
+  Die Vorlage vom 19. November berichtet von der Bestandsaufnahme und
+  nennt Tablets, Präsentationstechnik sowie ergänzende Ausstattung,
+  Software und Fortbildung als mögliche Schwerpunkte. Sie schlägt vor,
+  das Gutachten zur Kenntnis zu nehmen. Die Vorlage stand am 1. Dezember
+  unter TOP 5 auf der Tagesordnung des Schulausschusses. Ein Ergebnis
+  dieser Beratung ist durch die verlinkten Unterlagen noch nicht belegt.
+
 locations: []
 
 milestones:
@@ -53,6 +68,9 @@ milestones:
     status: reached
   - date: "2026-01-13"
     title: Samtgemeinderat stellt Planungskosten bereit
+    status: reached
+  - date: "2026-11-19"
+    title: Verwaltung dokumentiert die technische Bestandsaufnahme
     status: reached
 
 sources:
@@ -66,5 +84,9 @@ sources:
     url: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1003864&SILFDNR=1954
     publishedAt: "2026-01-13"
     accessedAt: "2026-09-17"
+  - title: Vorlage SGP/2026/0065 vom 19. November 2026 (Schulausschuss, 1. Dezember, TOP 5)
+    sourceType: proposal
+    url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001627&refresh=false&TOLFDNR=1009989
+    accessedAt: "2026-12-09"
 
 positions: []
