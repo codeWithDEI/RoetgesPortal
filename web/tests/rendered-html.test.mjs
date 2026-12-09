@@ -11,6 +11,17 @@ const { items: publishedTopics } = JSON.parse(
 const { latestComplete: sourceReview } = JSON.parse(
   readFileSync(new URL("../public/data/source-review.json", import.meta.url), "utf8"),
 );
+const { items: councilTopics } = JSON.parse(
+  readFileSync(
+    new URL("../public/data/views/council/items.json", import.meta.url),
+    "utf8",
+  ),
+);
+const localCouncilTopicCount = councilTopics.filter(
+  (topic) =>
+    topic.organizations.includes("municipality-roetgesbuettel") &&
+    topic.relevantAreaIds.includes("municipality-roetgesbuettel"),
+).length;
 
 // Derive the expected order from data, independently of the application helper.
 const topicsByExpectedUpdate = [...publishedTopics].sort((left, right) => {
@@ -70,7 +81,10 @@ test("server-renders the public topic overview", async () => {
   assert.match(html, /<html lang="de">/i);
   assert.match(html, /Kommunale Themen im Überblick · RötgesPortal/);
   assert.match(html, /Was bewegt/);
-  assert.match(html, /19(?:<!-- -->)* Themen aus dem Gemeinderat/);
+  assert.match(
+    html,
+    new RegExp(`\\b${localCouncilTopicCount}(?:<!-- -->)* Themen aus dem Gemeinderat`),
+  );
   assert.match(html, /Wohngebiet Aukenroth/);
   assert.match(html, /Themen durchsuchen/);
   assert.match(html, /Politische Ebene/);

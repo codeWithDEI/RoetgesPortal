@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 3,
+  "topic": {
+    "areas": [
+      "municipality-roetgesbuettel"
+    ],
+    "categories": [
+      "participation",
+      "finance"
+    ],
+    "dates": {
+      "createdAt": "2026-12-09",
+      "lastVerifiedAt": "2026-12-09",
+      "updatedAt": "2026-12-09"
+    },
+    "description": "Nach dem Antrag sollen Wahlberechtigte aus Rötgesbüttel Vorschläge\neinreichen und bei einer Versammlung über die Verwendung des Geldes\nabstimmen können. Festzulegen wären unter anderem eine Obergrenze für\neinzelne Vorhaben, eine Antragsfrist und die genauen Anforderungen in\neiner Satzung.\n\nDer Antrag stand am 7. Dezember unter TOP 7 auf der öffentlichen\nTagesordnung des Jugend-, Senioren- und Sozialausschusses. Dessen\nEmpfehlung ist in den verlinkten Unterlagen bisher nicht belegt.\nDie Vorlage enthält noch keinen ausformulierten Beschlussvorschlag.\n",
+    "id": "roetgesbuettel-citizens-budget-proposal",
+    "latestActivity": {
+      "date": "2026-12-03",
+      "sourceUrl": "https://www.roetgesbuettel.de/Service/Bekanntmachung-Sitzung-Rat-am-14-12-2026.php?object=tx,3985.224.1",
+      "summary": "Die Gemeinde kündigte den Antrag auf ein Bürgerbudget als Tagesordnungspunkt für die Ratssitzung am 14. Dezember an.\n"
+    },
+    "locations": [],
+    "milestones": [
+      {
+        "date": "2026-12-14",
+        "status": "planned",
+        "title": "Beratung des Antrags im Gemeinderat angekündigt"
+      }
+    ],
+    "organizations": [
+      "municipality-roetgesbuettel"
+    ],
+    "positions": [],
+    "relevantAreaIds": [
+      "joint-municipality-papenteich",
+      "municipality-roetgesbuettel"
+    ],
+    "sources": [
+      {
+        "accessedAt": "2026-12-09",
+        "sourceType": "proposal",
+        "title": "Vorlage Rötg/2026/0019 mit Antrag der W.i.R.-Fraktion vom 19. November 2026",
+        "url": "https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001404&refresh=false&TOLFDNR=1010126"
+      },
+      {
+        "accessedAt": "2026-12-09",
+        "sourceType": "agenda",
+        "title": "Öffentliche Tagesordnung des Jugend-, Senioren- und Sozialausschusses am 7. Dezember 2026, TOP 7",
+        "url": "https://www.papenteich.sitzung-online.de/public/to010?SILFDNR=1000334"
+      },
+      {
+        "accessedAt": "2026-12-09",
+        "publishedAt": "2026-12-03",
+        "sourceType": "website",
+        "title": "Bekanntmachung der Ratssitzung vom 14. Dezember 2026",
+        "url": "https://www.roetgesbuettel.de/Service/Bekanntmachung-Sitzung-Rat-am-14-12-2026.php?object=tx,3985.224.1"
+      },
+      {
+        "accessedAt": "2026-12-09",
+        "sourceType": "agenda",
+        "title": "Öffentliche Tagesordnung der Ratssitzung am 14. Dezember 2026, TOP 16",
+        "url": "https://www.papenteich.sitzung-online.de/public/to010?SILFDNR=1000336"
+      }
+    ],
+    "status": "council",
+    "statusBasis": {
+      "scope": "proposal",
+      "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to010?SILFDNR=1000336",
+      "summary": "Die veröffentlichte Tagesordnung führt den Antrag unter TOP 16. Die Ratssitzung ist für den 14. Dezember 2026 angekündigt.\n"
+    },
+    "summary": "Die W.i.R.-Fraktion beantragt ein Bürgerbudget von 7.500 Euro für das Haushaltsjahr 2026. Der Antrag steht am 14. Dezember auf der Tagesordnung des Gemeinderats.\n",
+    "title": "Antrag auf ein Bürgerbudget für Rötgesbüttel",
+    "visibility": "published"
+  }
+}

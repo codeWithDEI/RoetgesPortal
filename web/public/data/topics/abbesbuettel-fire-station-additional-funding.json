@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 3,
+  "topic": {
+    "areas": [
+      "municipality-meine",
+      "municipality-roetgesbuettel",
+      "municipality-schwuelper"
+    ],
+    "categories": [
+      "finance",
+      "fire-protection"
+    ],
+    "dates": {
+      "createdAt": "2026-12-09",
+      "lastVerifiedAt": "2026-12-09",
+      "updatedAt": "2026-12-09"
+    },
+    "description": "Die Deckung soll aus Mitteln für die Neubauten in Rötgesbüttel und\nRothemühle/Walle sowie für die Planung der Erweiterung oder des Umbaus\nin Meine erfolgen. Für den Haushaltsentwurf 2027 sieht der Beschluss\nweitere 142.700 Euro für Abbesbüttel vor, damit die Mittel für\nRothemühle/Walle und Meine ab 2027 wieder vollständig zur Verfügung stehen.\nDer Haushaltsentwurf vom 16. Oktober führt den Betrag beim Neubau in\nAbbesbüttel auf.\n\nDie Reduzierung um 175.000 Euro betrifft laut Beschluss den Haushaltsrest\nfür Rötgesbüttel im Jahresabschluss 2026. Über den Stand der Bauarbeiten\noder die tatsächliche Abrechnung des Haushaltsrests gibt der Beschluss\nkeine Auskunft.\n",
+    "id": "abbesbuettel-fire-station-additional-funding",
+    "latestActivity": {
+      "date": "2026-10-07",
+      "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008978&SILFDNR=1000130",
+      "summary": "Der Samtgemeinderat beschloss die Finanzierung der Mehrkosten unter Einbeziehung von Haushaltsmitteln für das Feuerwehrhaus Rötgesbüttel.\n"
+    },
+    "latestDecision": {
+      "body": "Samtgemeinderat Papenteich",
+      "date": "2026-10-07",
+      "outcome": "adopted",
+      "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008978&SILFDNR=1000130",
+      "summary": "Der Rat stimmte der Deckung von 142.700 Euro und der Reduzierung des Rötgesbütteler Haushaltsrests um 175.000 Euro einstimmig zu.\n"
+    },
+    "locations": [],
+    "milestones": [
+      {
+        "date": "2026-10-07",
+        "status": "reached",
+        "title": "Samtgemeinderat beschließt die Deckung der Mehrkosten"
+      }
+    ],
+    "organizations": [
+      "joint-municipality-papenteich"
+    ],
+    "positions": [],
+    "relevantAreaIds": [
+      "joint-municipality-papenteich",
+      "municipality-meine",
+      "municipality-roetgesbuettel",
+      "municipality-schwuelper"
+    ],
+    "sources": [
+      {
+        "accessedAt": "2026-12-09",
+        "sourceType": "proposal",
+        "title": "Vorlage SGP/2026/1095 zur Kostensteigerung",
+        "url": "https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001477&refresh=false&TOLFDNR=1008978"
+      },
+      {
+        "accessedAt": "2026-12-09",
+        "sourceType": "resolution",
+        "title": "Öffentlicher Beschlussauszug des Samtgemeinderats vom 7. Oktober 2026, TOP 7",
+        "url": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008978&SILFDNR=1000130"
+      },
+      {
+        "accessedAt": "2026-12-09",
+        "sourceType": "budget",
+        "title": "Haushaltsentwurf 2027 vom 16. Oktober 2026, Investition 010632 auf Seite 349",
+        "url": "https://www.papenteich.de/loadDocument.phtml?FID=3716.2038.1&Ext=PDF#page=349"
+      }
+    ],
+    "status": "decided",
+    "statusBasis": {
+      "scope": "topic",
+      "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008978&SILFDNR=1000130",
+      "summary": "Der Samtgemeinderat hat die Deckung der Mehrkosten und die Verringerung des Haushaltsrests für das Feuerwehrhaus Rötgesbüttel beschlossen.\n"
+    },
+    "summary": "Der Samtgemeinderat hat am 7. Oktober 2026 beschlossen, Mehrkosten von 142.700 Euro für den Neubau aus Haushaltsmitteln anderer Feuerwehrprojekte zu decken. Für den Neubau in Rötgesbüttel sollen übertragene Haushaltsmittel im Jahresabschluss 2026 um 175.000 Euro reduziert werden.\n",
+    "title": "Finanzierung der Mehrkosten für das Feuerwehrhaus Abbesbüttel",
+    "visibility": "published"
+  }
+}

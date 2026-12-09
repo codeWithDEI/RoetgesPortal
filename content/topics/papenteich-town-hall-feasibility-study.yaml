@@ -1,17 +1,26 @@
 id: papenteich-town-hall-feasibility-study
-title: Machbarkeitsstudie zum Rathaus der Samtgemeinde
+title: Machbarkeitsstudie vom August 2026 zum Rathaus der Samtgemeinde
 summary: >
-  Für den Bauausschuss war eine Machbarkeitsstudie zum Rathaus angekündigt.
-  Die verlinkten Unterlagen bestätigen weder deren Vorstellung noch ein
-  Beratungsergebnis und nennen keine Varianten oder Kosten.
-status: open
+  Der Bauausschuss hat die Machbarkeitsstudie zum Rathaus am 17. August
+  2026 zur Kenntnis genommen. Das Architekturbüro empfahl den Umbau
+  und die Erweiterung des bestehenden Rathauses.
+status: completed
 statusBasis:
   scope: topic
   summary: >
-    Belegt ist die Ankündigung einer Tischvorlage. Ein öffentliches Ergebnis
-    oder die abgeschlossene Vorstellung der Studie lässt sich aus den
-    verlinkten Unterlagen nicht bestätigen.
-  sourceUrl: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001169&refresh=false&TOLFDNR=1008064
+    Die Studie vom August wurde vorgelegt und zur Kenntnis genommen.
+    Eine Auswahl der Bauvariante geht aus dem Protokoll nicht hervor.
+  sourceUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008064&SILFDNR=1000427
+latestDecision:
+  date: "2026-08-17"
+  body: Bauausschuss der Samtgemeinde Papenteich
+  outcome: noted
+  summary: Der Bauausschuss nahm die vorgelegte Machbarkeitsstudie zur Kenntnis.
+  sourceUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008064&SILFDNR=1000427
+latestActivity:
+  date: "2026-08-17"
+  summary: Das Architekturbüro stellte seine Variantenstudie im Bauausschuss vor.
+  sourceUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008064&SILFDNR=1000427
 visibility: published
 
 areas:
@@ -27,25 +36,19 @@ organizations:
 
 dates:
   createdAt: "2026-08-17"
-  updatedAt: "2026-09-17"
-  lastVerifiedAt: "2026-09-17"
+  updatedAt: "2026-12-09"
+  lastVerifiedAt: "2026-12-09"
 
 description: |
-  Das Architekturbüro Jensen Gronau sollte dem Bauausschuss am 17. August
-  2026 eine Machbarkeitsstudie mit Varianten für das Rathaus der
-  Samtgemeinde Papenteich vorstellen. Die Tagesordnung bestätigt die
-  Ankündigung, dokumentiert aber keine tatsächlich erfolgte Vorstellung
-  oder Kenntnisnahme.
+  Das Architekturbüro Jensen Gronau verglich in der Studie fünf Varianten,
+  darunter Neubauten und Lösungen am bestehenden Standort. Im Bauausschuss
+  empfahl das Büro laut Protokoll die Sanierung und Erweiterung am
+  bestehenden Standort (Variante 3). Der Ausschuss nahm die Studie zur
+  Kenntnis. Ein Beschluss für eine Bauvariante ist dort nicht dokumentiert.
 
-  Die veröffentlichte Beschlussvorlage kündigt die Studie als Tischvorlage
-  an, enthält aber keine Beschreibung der untersuchten Varianten und keine
-  Kostenangaben. Auch eine bevorzugte Variante oder eine Entscheidung über
-  die weitere Umsetzung ist darin nicht dokumentiert.
-
-  Der Status bleibt deshalb offen. Weder ein Abschluss der Studie noch
-  eine Entscheidung über das Rathaus wird aus dem Sitzungstermin oder den
-  technischen Verfahrensmarkierungen abgeleitet. Das bedeutet nicht, dass
-  keine Vorstellung stattfand, sondern dass hierfür ein Beleg fehlt.
+  Der Samtgemeinderat beauftragte die Verwaltung am 7. Oktober im Rahmen
+  der Büchereientwicklung, auch einen Anbau am Rathaus als möglichen
+  Büchereistandort zu untersuchen.
 
 locations:
   - id: town-hall
@@ -53,7 +56,10 @@ locations:
     impactType: direct
     geoJsonFile: content/locations/papenteich-town-hall-feasibility-study.geojson
 
-milestones: []
+milestones:
+  - date: "2026-08-17"
+    title: Bauausschuss nimmt die vorgestellte Studie zur Kenntnis
+    status: reached
 
 sources:
   - title: Vorlage SGP/2026/1060 zur Machbarkeitsstudie Rathaus
@@ -66,5 +72,13 @@ sources:
     url: https://www.papenteich.sitzung-online.de/public/to010?SILFDNR=1000427&refresh=false
     publishedAt: "2026-08-17"
     accessedAt: "2026-09-17"
+  - title: Protokollauszug mit Machbarkeitsstudie, Bauausschuss vom 17. August 2026, TOP 5
+    sourceType: minutes
+    url: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008064&SILFDNR=1000427
+    accessedAt: "2026-12-09"
+  - title: Öffentlicher Beschlussauszug zur Büchereientwicklung, Samtgemeinderat vom 7. Oktober 2026, TOP 5
+    sourceType: resolution
+    url: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008976&SILFDNR=1000130
+    accessedAt: "2026-12-09"
 
 positions: []

@@ -1,0 +1,66 @@
+id: roetgesbuettel-citizens-budget-proposal
+title: Antrag auf ein Bürgerbudget für Rötgesbüttel
+summary: >
+  Die W.i.R.-Fraktion beantragt ein Bürgerbudget von 7.500 Euro für das
+  Haushaltsjahr 2026. Der Antrag steht am 14. Dezember auf der Tagesordnung
+  des Gemeinderats.
+status: council
+statusBasis:
+  scope: proposal
+  summary: >
+    Die veröffentlichte Tagesordnung führt den Antrag unter TOP 16.
+    Die Ratssitzung ist für den 14. Dezember 2026 angekündigt.
+  sourceUrl: https://www.papenteich.sitzung-online.de/public/to010?SILFDNR=1000336
+latestActivity:
+  date: "2026-12-03"
+  summary: >
+    Die Gemeinde kündigte den Antrag auf ein Bürgerbudget als
+    Tagesordnungspunkt für die Ratssitzung am 14. Dezember an.
+  sourceUrl: https://www.roetgesbuettel.de/Service/Bekanntmachung-Sitzung-Rat-am-14-12-2026.php?object=tx,3985.224.1
+visibility: published
+areas:
+  - municipality-roetgesbuettel
+categories:
+  - participation
+  - finance
+organizations:
+  - municipality-roetgesbuettel
+dates:
+  createdAt: "2026-12-09"
+  updatedAt: "2026-12-09"
+  lastVerifiedAt: "2026-12-09"
+description: |
+  Nach dem Antrag sollen Wahlberechtigte aus Rötgesbüttel Vorschläge
+  einreichen und bei einer Versammlung über die Verwendung des Geldes
+  abstimmen können. Festzulegen wären unter anderem eine Obergrenze für
+  einzelne Vorhaben, eine Antragsfrist und die genauen Anforderungen in
+  einer Satzung.
+
+  Der Antrag stand am 7. Dezember unter TOP 7 auf der öffentlichen
+  Tagesordnung des Jugend-, Senioren- und Sozialausschusses. Dessen
+  Empfehlung ist in den verlinkten Unterlagen bisher nicht belegt.
+  Die Vorlage enthält noch keinen ausformulierten Beschlussvorschlag.
+locations: []
+milestones:
+  - date: "2026-12-14"
+    title: Beratung des Antrags im Gemeinderat angekündigt
+    status: planned
+sources:
+  - title: Vorlage Rötg/2026/0019 mit Antrag der W.i.R.-Fraktion vom 19. November 2026
+    sourceType: proposal
+    url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001404&refresh=false&TOLFDNR=1010126
+    accessedAt: "2026-12-09"
+  - title: Öffentliche Tagesordnung des Jugend-, Senioren- und Sozialausschusses am 7. Dezember 2026, TOP 7
+    sourceType: agenda
+    url: https://www.papenteich.sitzung-online.de/public/to010?SILFDNR=1000334
+    accessedAt: "2026-12-09"
+  - title: Bekanntmachung der Ratssitzung vom 14. Dezember 2026
+    sourceType: website
+    url: https://www.roetgesbuettel.de/Service/Bekanntmachung-Sitzung-Rat-am-14-12-2026.php?object=tx,3985.224.1
+    publishedAt: "2026-12-03"
+    accessedAt: "2026-12-09"
+  - title: Öffentliche Tagesordnung der Ratssitzung am 14. Dezember 2026, TOP 16
+    sourceType: agenda
+    url: https://www.papenteich.sitzung-online.de/public/to010?SILFDNR=1000336
+    accessedAt: "2026-12-09"
+positions: []

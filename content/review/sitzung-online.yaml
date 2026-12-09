@@ -16,7 +16,35 @@ meetings:
     name: Bauausschuss
     level: joint-municipality
   area: joint-municipality-papenteich
+  documents:
+  - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1124496.pdf
+    title: Bekanntmachung
+  - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1136512.pdf
+    title: Protokoll öffentlich
   agendaItems:
+  - id: '1008020'
+    number: '4'
+    title: Bericht der Samtgemeindebürgermeisterin
+    detailUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008020&SILFDNR=1000427
+    documents:
+    - url: https://www.papenteich.sitzung-online.de/public/to020?14--anlagenHeaderPanel-attachmentsList-0-attachment-link&TOLFDNR=1008020&SILFDNR=1000427
+      title: 2026-08-17 Bericht BauA
+    - url: https://www.papenteich.sitzung-online.de/public/to020?14--anlagenHeaderPanel-attachmentsList-1-attachment-link&TOLFDNR=1008020&SILFDNR=1000427
+      title: 26-06-11 BV Mensa Meine_Aufstockung DIN276 mit Ansatz
+    - url: https://www.papenteich.sitzung-online.de/public/to020?14--anlagenHeaderPanel-attachmentsList-2-attachment-link&TOLFDNR=1008020&SILFDNR=1000427
+      title: 26-06-11 KoVer FW Abb
+    - url: https://www.papenteich.sitzung-online.de/public/to020?14--anlagenHeaderPanel-attachmentsList-3-attachment-link&TOLFDNR=1008020&SILFDNR=1000427
+      title: 26-06-12_KostenVer_RH_ELT
+    - url: https://www.papenteich.sitzung-online.de/public/to020?14--anlagenHeaderPanel-attachmentsList-4-attachment-link&TOLFDNR=1008020&SILFDNR=1000427
+      title: 26-06-16_KostenVer_RH_Brandschutz
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1123689.pdf
+      title: Sammeldokument
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1127263.pdf
+      title: Protokollauszug
+    mayorReport: true
+    matchedTopicIds: []
+    reviewStatus: new
+    fingerprint: sha256:53e7aef0fe255767f25ba21c11876ee32561127fa7d2e113f56ebc19ba2b76d2
   - id: '1008064'
     number: '5'
     title: Vorstellung der Machbarkeitsstudie "Rathaus"
@@ -25,10 +53,21 @@ meetings:
       id: '1001169'
       reference: SGP/2026/1060
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001169&refresh=false&TOLFDNR=1008064
+    documents:
+    - url: https://www.papenteich.sitzung-online.de/public/to020?15--anlagenHeaderPanel-attachmentsList-0-attachment-link&TOLFDNR=1008064&SILFDNR=1000427
+      title: Machbarkeitsstudie
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1123868.pdf
+      title: Sammeldokument
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1123871.pdf
+      title: Vorlage
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1124358.pdf
+      title: Sammeldokument
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1127264.pdf
+      title: Protokollauszug
     matchedTopicIds:
     - papenteich-town-hall-feasibility-study
     reviewStatus: tracked
-    fingerprint: sha256:0359465dc42da4ceac146b371ea1fd318bd162921eb886899f9427c51a00cc40
+    fingerprint: sha256:f3327c36ccddb8d77ef56474882bcfe54a96017dda39420dd3816c909c71c1cd
 - id: '1000326'
   title: Sitzung des Kultur- und Sportausschusses der Gemeinde Rötgesbüttel
   date: '2026-08-17'
@@ -39,7 +78,18 @@ meetings:
     name: Kultur- und Sportausschuss der Gemeinde Rötgesbüttel
     level: municipality
   area: municipality-roetgesbuettel
+  documents:
+  - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1124664.pdf
+    title: Bekanntmachung
   agendaItems:
+  - id: '1008086'
+    number: '4'
+    title: Bericht des Bürgermeisters
+    detailUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008086&SILFDNR=1000326
+    mayorReport: true
+    matchedTopicIds: []
+    reviewStatus: new
+    fingerprint: sha256:edefe7ed9886d10c86a681f013ed910700911446a16973059a8d8eb7cc8188c4
   - id: '1008087'
     number: '5'
     title: Gebührensatzung der Gemeinde Rötgesbüttel für die Nutzung der öffentlichen Gebäude und des Festplatzes
@@ -48,10 +98,23 @@ meetings:
       id: '1001198'
       reference: Rötg/2026/0303
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001198&refresh=false&TOLFDNR=1008087
+    documents:
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?19--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001198&refresh=false&TOLFDNR=1008087
+      title: Anlage 1 zur Vorlage-Nr. Rötg 2026 0303 (Neufassung Gebührensatzung für die Nutzung öffentlicher Gebäude und Festplatz)
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?19--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001198&refresh=false&TOLFDNR=1008087
+      title: Anlage 2 zur Vorlage-Nr. Rötg 2026 0303 (aktuelle Gebührensatzung)
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?19--anlagenHeaderPanel-attachmentsList-2-attachment-link&VOLFDNR=1001198&refresh=false&TOLFDNR=1008087
+      title: Anlage 3 zur Vorlage-Nr. Rötg 2026 0303 (Auslastung Bürgerhalle Rötgesbüttel)
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?19--anlagenHeaderPanel-attachmentsList-3-attachment-link&VOLFDNR=1001198&refresh=false&TOLFDNR=1008087
+      title: Anlage 4 zur Vorlage-Nr. Rötg 2026 0303 (Gebührensätze im Vergleich)
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1124606.pdf
+      title: Sammeldokument
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1124610.pdf
+      title: Vorlage
     matchedTopicIds:
     - community-hall-fees
     reviewStatus: tracked
-    fingerprint: sha256:225929a6fcec0b99e334c0e34e3378edad92788a21fab28c95961c616ec41489
+    fingerprint: sha256:6946c5e6af3c0c52a4e8bb85ba8f5ff9376e3c2d7ab802d36eb1cb9aadd3f24c
 - id: '1000327'
   title: Sitzung des Jugend-, Senioren- und Sozialausschusses der Gemeinde Rötgesbüttel
   date: '2026-08-24'
@@ -62,21 +125,32 @@ meetings:
     name: Jugend-, Senioren- und Sozialausschuss der Gemeinde Rötgesbüttel
     level: municipality
   area: municipality-roetgesbuettel
+  documents:
+  - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1125858.pdf
+    title: Bekanntmachung
   agendaItems:
-  - id: '1008231'
-    number: '5'
-    title: Bericht vom Jugendtreff
-    detailUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008231&SILFDNR=1000327
-    matchedTopicIds: []
-    reviewStatus: new
-    fingerprint: sha256:ab8bc420630ee7de5a1b3dccf0e0365ef2bed7efc1230f47bc376ac5d2f17be4
   - id: '1008232'
-    number: '6'
+    number: '2'
     title: Bericht vom Seniorenkreis
     detailUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008232&SILFDNR=1000327
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:ec560795c413b15384a88d86b8fc70de40ffa6564a30bc8b2fc330b707c2714f
+    fingerprint: sha256:42bfa7204735155ef17c489f26ed6ac660770464301db5c54260aefc82d6266c
+  - id: '1008230'
+    number: '5'
+    title: Bericht des Bürgermeisters
+    detailUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008230&SILFDNR=1000327
+    mayorReport: true
+    matchedTopicIds: []
+    reviewStatus: new
+    fingerprint: sha256:9a7f2fc18a7bf76b8f59f7ac951e4b7dd251b57a67cf899462b30ad008606468
+  - id: '1008231'
+    number: '6'
+    title: Bericht vom Jugendtreff
+    detailUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008231&SILFDNR=1000327
+    matchedTopicIds: []
+    reviewStatus: new
+    fingerprint: sha256:f26db0ef0ca4500772a7d45554fa3a696f178ee9825874ef38579460b4d6abf9
 - id: '1000328'
   title: Sitzung des Umwelt-, Bau - und Wegeausschusses der Gemeinde Rötgesbüttel
   date: '2026-08-27'
@@ -87,7 +161,18 @@ meetings:
     name: Umwelt-, Bau- und Wegeausschuss der Gemeinde Rötgesbüttel
     level: municipality
   area: municipality-roetgesbuettel
+  documents:
+  - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1126451.pdf
+    title: Bekanntmachung
   agendaItems:
+  - id: '1008254'
+    number: '4'
+    title: Bericht des Bürgermeisters
+    detailUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008254&SILFDNR=1000328
+    mayorReport: true
+    matchedTopicIds: []
+    reviewStatus: new
+    fingerprint: sha256:b051a10571aa1699a4bfa88b18a1270639b5c1ff4daee6cf8d71420e068b6370
   - id: '1008256'
     number: '5'
     title: 'Bebauungsplan "Aukenroth" der Gemeinde Rötgesbüttel hier: Auslegungsbeschluss gemäß § 3 Abs. 2 BauGB und Beteiligung der Behörden und sonstigen Träger öffentlicher Belange gem. § 4 Abs. 2 BauGB'
@@ -96,10 +181,19 @@ meetings:
       id: '1001227'
       reference: Rötg/2026/0304
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001227&refresh=false&TOLFDNR=1008256
+    documents:
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?25--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001227&refresh=false&TOLFDNR=1008256
+      title: Anlage 1 zur Vorlage-Nr. Rötg 2026 0304 (Behandlung von Anregungen)
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?25--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001227&refresh=false&TOLFDNR=1008256
+      title: Anlage 2 zur Vorlage-Nr. Rötg 2026 0304 (Entwurf der Planzeichnung)
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1125862.pdf
+      title: Sammeldokument
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1125865.pdf
+      title: Vorlage
     matchedTopicIds:
     - aukenroth-residential-development
     reviewStatus: tracked
-    fingerprint: sha256:67adf08f09fa3512ecd1e4658946e6c806cff09c86351810fd45a25bca5ad37a
+    fingerprint: sha256:1040ddcd1cc1699c80329c0913fb536c6156ca71d12dcbce4066ad7bd7bc5192
   - id: '1008255'
     number: '6'
     title: Versetzung der Glascontainer "Alte Heerstraße", Rötgesbüttel und Pflasterung des neuen Standortes
@@ -108,10 +202,15 @@ meetings:
       id: '1001228'
       reference: Rötg/2025/0282-03
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001228&refresh=false&TOLFDNR=1008255
+    documents:
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1125872.pdf
+      title: Sammeldokument
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1125875.pdf
+      title: Vorlage
     matchedTopicIds:
     - glass-container-relocation
     reviewStatus: tracked
-    fingerprint: sha256:fc5adfcf1eae9c92a6fb28ff9918fe68f79ea7d6a7a95135b9959d7c4636d45d
+    fingerprint: sha256:2e0c5c3fe3cc3e3bb817f03589ac0af7a29ee67ed94ca7d155f0bd902f27e813
 - id: '1000120'
   title: Sitzung des Ausschusses für Jugend, Senioren und Integration
   date: '2026-09-02'
@@ -122,7 +221,18 @@ meetings:
     name: Ausschuss für Jugend, Senioren und Integration
     level: joint-municipality
   area: joint-municipality-papenteich
+  documents:
+  - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1128181.pdf
+    title: Bekanntmachung
   agendaItems:
+  - id: '1007920'
+    number: '4'
+    title: Bericht der Samtgemeindebürgermeisterin
+    detailUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1007920&SILFDNR=1000120
+    mayorReport: true
+    matchedTopicIds: []
+    reviewStatus: new
+    fingerprint: sha256:24c0683757a6ac7b3d32756ef7b32f4e68bdd65904d632d3dd64311d88d9ebfb
   - id: '1008247'
     number: '5'
     title: Bücherei - Vorstellung des Ergebnisses der Bürgerbefragung und weiteres Vorgehen
@@ -131,10 +241,19 @@ meetings:
       id: '1001221'
       reference: SGP/2026/1074
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001221&refresh=false&TOLFDNR=1008247
+    documents:
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?30--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001221&refresh=false&TOLFDNR=1008247
+      title: Auswertung in Diagrammen
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?30--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001221&refresh=false&TOLFDNR=1008247
+      title: Fragebogen_Buecherei_Papenteich-1
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1125714.pdf
+      title: Sammeldokument
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1125876.pdf
+      title: Vorlage
     matchedTopicIds:
     - public-library-development
     reviewStatus: tracked
-    fingerprint: sha256:fcb31cb7d7712fb5e328b876ad0bfcda64e8638345ba5bcb7209df62e41e91db
+    fingerprint: sha256:58f6d00a3c0976e978f2f9e90f810061bca8e1d5502de7af21f6a62c0a91d6e4
   - id: '1007923'
     number: '8'
     title: Integrationsbericht
@@ -152,7 +271,18 @@ meetings:
     name: Feuerschutzausschuss
     level: joint-municipality
   area: joint-municipality-papenteich
+  documents:
+  - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1128549.pdf
+    title: Bekanntmachung
   agendaItems:
+  - id: '1008294'
+    number: '4'
+    title: Bericht der Samtgemeindebürgermeisterin
+    detailUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008294&SILFDNR=1000124
+    mayorReport: true
+    matchedTopicIds: []
+    reviewStatus: new
+    fingerprint: sha256:ff8b91e3ed4af58097ebecc900cdc4035dddf23223e7f3dbacbbb7a9cfc6b7d1
   - id: '1008478'
     number: '6'
     title: Kauf eines MTW für die Feuerwehr Rothemühle-Walle
@@ -161,10 +291,15 @@ meetings:
       id: '1001223'
       reference: SGP/2026/1076
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001223&refresh=false&TOLFDNR=1008478
+    documents:
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1125720.pdf
+      title: Sammeldokument
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1127319.pdf
+      title: Vorlage
     matchedTopicIds:
     - fire-service-procurements-2026
     reviewStatus: tracked
-    fingerprint: sha256:519df7bb48dea141c4e474b530ad109164795f6b899f686e58e999f3fd987ec8
+    fingerprint: sha256:0ed54a6dbae23d3d37af2e77bd7a90ff750a81c6d94cb3d8b65bd5fdee5eb4e9
   - id: '1008479'
     number: '7'
     title: Kauf eines Rettungsbootes für den Zug 4
@@ -173,10 +308,15 @@ meetings:
       id: '1001225'
       reference: SGP/2026/1077
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001225&refresh=false&TOLFDNR=1008479
+    documents:
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1125723.pdf
+      title: Sammeldokument
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1127323.pdf
+      title: Vorlage
     matchedTopicIds:
     - fire-service-procurements-2026
     reviewStatus: tracked
-    fingerprint: sha256:b060e5e656e6719178b9c3375e95178492d06e729c2e962691b69efa7472a0fe
+    fingerprint: sha256:94eca276168ed882b5e9e9fb32dd96e0208dd6f7a8c5cc93c2d651ede3615dcf
   - id: '1008477'
     number: '8'
     title: Kauf eines KdoW für die Gemeindefeuerwehr
@@ -185,10 +325,15 @@ meetings:
       id: '1001222'
       reference: SGP/2026/1075
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001222&refresh=false&TOLFDNR=1008477
+    documents:
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1125717.pdf
+      title: Sammeldokument
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1127315.pdf
+      title: Vorlage
     matchedTopicIds:
     - fire-service-procurements-2026
     reviewStatus: tracked
-    fingerprint: sha256:329252289ac3a6b6efebdd08f7c3f29cfcf940f5e4bc536ccee81ac309522df5
+    fingerprint: sha256:e60228311fe280bcf7d80dd706093da70f73813978e273a053439b28ba914b77
   - id: '1008480'
     number: '9'
     title: Weiterverwendung des VW Caddy im Bereich der Feuerwehr
@@ -197,10 +342,15 @@ meetings:
       id: '1001265'
       reference: SGP/2026/1083
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001265&refresh=false&TOLFDNR=1008480
+    documents:
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1128186.pdf
+      title: Sammeldokument
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1128189.pdf
+      title: Vorlage
     matchedTopicIds:
     - fire-service-procurements-2026
     reviewStatus: tracked
-    fingerprint: sha256:e3225c95c2c582ea61392a45635bf9b6e28531deab949bdbd61f251d6499990c
+    fingerprint: sha256:efc2cc43a2d2afab76e7102e72eba2839e39e292e6e99ecb41910a6461b1ccc7
 - id: '1000125'
   title: Sitzung des Schulausschusses
   date: '2026-09-08'
@@ -211,7 +361,20 @@ meetings:
     name: Schulausschuss
     level: joint-municipality
   area: joint-municipality-papenteich
+  documents:
+  - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1128828.pdf
+    title: Bekanntmachung
+  - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1129352.pdf
+    title: Nachtragsbekanntmachung
   agendaItems:
+  - id: '1008404'
+    number: '4'
+    title: Bericht der Samtgemeindebürgermeisterin
+    detailUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008404&SILFDNR=1000125
+    mayorReport: true
+    matchedTopicIds: []
+    reviewStatus: new
+    fingerprint: sha256:b20f07b0dfec0766e21846b91f0cb6b1290fceab1304214ef96f6da3dcba9dc1
   - id: '1008546'
     number: '5'
     title: Sachstand zu den Restarbeiten im Mensagebäude der Grundschule Meine
@@ -220,9 +383,14 @@ meetings:
       id: '1001285'
       reference: SGP/2026/1085
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001285&refresh=false&TOLFDNR=1008546
+    documents:
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1129268.pdf
+      title: Sammeldokument
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1129271.pdf
+      title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:7e370f592c909e7af0db7c07bbca37a9bc456850f0ff080d7f78d585018d87bf
+    fingerprint: sha256:3f28c5882999b9f3db44e7adeb86e522a6ee9efb88ee84b25debd39308e859f6
   - id: '1008500'
     number: '6'
     title: 'Grundschule Adenbüttel: Anbau eines AUR / Erweiterung der Bestandmensa - Planungsentwurf für die Genehmigungsplanung'
@@ -231,10 +399,400 @@ meetings:
       id: '1001273'
       reference: SGP/2026/1084
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001273&refresh=false&TOLFDNR=1008500
+    documents:
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?38--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001273&refresh=false&TOLFDNR=1008500
+      title: 26-08-31 Kostenverfolgung nach DIN 276
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?38--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001273&refresh=false&TOLFDNR=1008500
+      title: A-2.1 Lageplan
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?38--anlagenHeaderPanel-attachmentsList-2-attachment-link&VOLFDNR=1001273&refresh=false&TOLFDNR=1008500
+      title: A-2.4 Ansichten
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?38--anlagenHeaderPanel-attachmentsList-3-attachment-link&VOLFDNR=1001273&refresh=false&TOLFDNR=1008500
+      title: A-2.5 Schnitte
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?38--anlagenHeaderPanel-attachmentsList-4-attachment-link&VOLFDNR=1001273&refresh=false&TOLFDNR=1008500
+      title: A-2.6 Umbau Mensa Grundriss, Deckenspiegel, Schnitte
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1128802.pdf
+      title: Sammeldokument
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1128805.pdf
+      title: Vorlage
     matchedTopicIds:
     - adenbuettel-primary-school-extension
     reviewStatus: tracked
-    fingerprint: sha256:70540a7a2a4070cfeb80e996140d499b9df1b688184a7a398b09c88db8087d77
+    fingerprint: sha256:ac7b51d445828f29976002265d71a4504cad8a70a5c4d4514625b3a8b2ae816b
+- id: '1000126'
+  title: Sitzung des Bauausschusses
+  date: '2026-09-16'
+  time: '18:00'
+  url: https://www.papenteich.sitzung-online.de/public/to010?SILFDNR=1000126&refresh=false
+  body:
+    id: '11'
+    name: Bauausschuss
+    level: joint-municipality
+  area: joint-municipality-papenteich
+  documents:
+  - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1130358.pdf
+    title: Bekanntmachung
+  agendaItems:
+  - id: '1008542'
+    number: '4'
+    title: Bericht der Samtgemeindebürgermeisterin
+    detailUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008542&SILFDNR=1000126
+    mayorReport: true
+    matchedTopicIds: []
+    reviewStatus: new
+    fingerprint: sha256:68dcd75c5394de284ca2cc189d4c0f953288cbe938a58ca1a42c05c1cc6c3293
+  - id: '1008561'
+    number: '5'
+    title: 'Grundschule Adenbüttel: Anbau eines AUR / Erweiterung der Bestandsmensa - Planungsentwurf für die Genehmigungsplanung'
+    detailUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008561&SILFDNR=1000126
+    proposal:
+      id: '1001273'
+      reference: SGP/2026/1084
+      url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001273&refresh=false&TOLFDNR=1008561
+    documents:
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?41--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001273&refresh=false&TOLFDNR=1008561
+      title: 26-08-31 Kostenverfolgung nach DIN 276
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?41--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001273&refresh=false&TOLFDNR=1008561
+      title: A-2.1 Lageplan
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?41--anlagenHeaderPanel-attachmentsList-2-attachment-link&VOLFDNR=1001273&refresh=false&TOLFDNR=1008561
+      title: A-2.4 Ansichten
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?41--anlagenHeaderPanel-attachmentsList-3-attachment-link&VOLFDNR=1001273&refresh=false&TOLFDNR=1008561
+      title: A-2.5 Schnitte
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?41--anlagenHeaderPanel-attachmentsList-4-attachment-link&VOLFDNR=1001273&refresh=false&TOLFDNR=1008561
+      title: A-2.6 Umbau Mensa Grundriss, Deckenspiegel, Schnitte
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1128802.pdf
+      title: Sammeldokument
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1128805.pdf
+      title: Vorlage
+    matchedTopicIds:
+    - adenbuettel-primary-school-extension
+    reviewStatus: tracked
+    fingerprint: sha256:25fe25b21a01d1186cfa700390f71d70d0b9cffcb4d9532a2aadc8edb859dff6
+- id: '1000127'
+  title: Sitzung des Ausschusses für Umwelt und Planung
+  date: '2026-09-17'
+  time: '18:00'
+  url: https://www.papenteich.sitzung-online.de/public/to010?SILFDNR=1000127&refresh=false
+  body:
+    id: '14'
+    name: Ausschuss für Umwelt und Planung
+    level: joint-municipality
+  area: joint-municipality-papenteich
+  documents:
+  - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1130419.pdf
+    title: Bekanntmachung
+  - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1130610.pdf
+    title: Nachtragsbekanntmachung
+  agendaItems:
+  - id: '1008552'
+    number: '4'
+    title: Bericht der Samtgemeindebürgermeisterin
+    detailUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008552&SILFDNR=1000127
+    mayorReport: true
+    matchedTopicIds: []
+    reviewStatus: new
+    fingerprint: sha256:0afcc9fc1f83b607a967cf207f6e5398c99a0aa9c57d3eb623271e162c661dfe
+  - id: '1008576'
+    number: '5'
+    title: 13. Änderung der Neufassung des Flächennutzungsplanes der Samtgemeinde Papenteich (Gemeinde Rötgesbüttel) - Aufstellungsbeschluss
+    detailUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008576&SILFDNR=1000127
+    proposal:
+      id: '1001298'
+      reference: SGP/2026/1088
+      url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001298&refresh=false&TOLFDNR=1008576
+    documents:
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?43--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001298&refresh=false&TOLFDNR=1008576
+      title: Antrag auf Änderung des Flächennutzungsplanes - Gemeinde Rötgesbüttel
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?43--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001298&refresh=false&TOLFDNR=1008576
+      title: Anlage (Lageplan)
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?43--anlagenHeaderPanel-attachmentsList-2-attachment-link&VOLFDNR=1001298&refresh=false&TOLFDNR=1008576
+      title: Übersichtskarte
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?43--anlagenHeaderPanel-attachmentsList-3-attachment-link&VOLFDNR=1001298&refresh=false&TOLFDNR=1008576
+      title: Protokollauszug Rat am 25.06.2026
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?43--anlagenHeaderPanel-attachmentsList-4-attachment-link&VOLFDNR=1001298&refresh=false&TOLFDNR=1008576
+      title: Vorentwurf Plan
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1129506.pdf
+      title: Sammeldokument
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1129509.pdf
+      title: Vorlage
+    matchedTopicIds:
+    - aukenroth-residential-development
+    reviewStatus: tracked
+    fingerprint: sha256:e6adc0b47545b6cbd4ce4f39c6ba05e57b5468823ecf973bfe4ef19ffc79d14e
+  - id: '1008575'
+    number: '6'
+    title: 14. Änderung der Neufassung des Flächennutzungsplanes der Samtgemeinde Papenteich, (Gemeinde Schwülper – Freiflächen-Photovoltaik Melzkamp) - Beschluss zur Planauslegung gem. § 3 Abs. 2 Baugesetzbuch (BauGB)
+    detailUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008575&SILFDNR=1000127
+    proposal:
+      id: '1001295'
+      reference: SGP/2026/1087
+      url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001295&refresh=false&TOLFDNR=1008575
+    documents:
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?44--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001295&refresh=false&TOLFDNR=1008575
+      title: Begr_3-2_4-2_14Änd_FNP_Neuf_Papenteich_ÄND_KÖ
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?44--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001295&refresh=false&TOLFDNR=1008575
+      title: FNP-14Änd_3-2_4-2 Abgrenzung
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?44--anlagenHeaderPanel-attachmentsList-2-attachment-link&VOLFDNR=1001295&refresh=false&TOLFDNR=1008575
+      title: FNP-14Änd_3-2_4-2_Lagesbüttel
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?44--anlagenHeaderPanel-attachmentsList-3-attachment-link&VOLFDNR=1001295&refresh=false&TOLFDNR=1008575
+      title: Tab_3-1_14ÄndNeufassungFNP-Papenteich_FF-PV,Schwülper_ANO
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?44--anlagenHeaderPanel-attachmentsList-4-attachment-link&VOLFDNR=1001295&refresh=false&TOLFDNR=1008575
+      title: Tab_4-1_14ÄndNeufassungFNP-Papenteich_FF-PV,Schwülper
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1129484.pdf
+      title: Sammeldokument
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1129487.pdf
+      title: Vorlage
+    matchedTopicIds: []
+    reviewStatus: new
+    fingerprint: sha256:4327b5b2a2218fdde0ada142f069d8ab8fe5d69300d3c70d23fa1325eb66e2f8
+  - id: '1008577'
+    number: '7'
+    title: 16. Änderung der Neufassung des Flächennutzungsplanes der Samtgemeinde Papenteich, (Gemeinde Schwülper – Feuerwehr Rothemühle) - Beschluss zur Planauslegung gem. § 3 Abs. 2 Baugesetzbuch (BauGB)
+    detailUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008577&SILFDNR=1000127
+    proposal:
+      id: '1001300'
+      reference: SGP/2026/1090
+      url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001300&refresh=false&TOLFDNR=1008577
+    documents:
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?45--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001300&refresh=false&TOLFDNR=1008577
+      title: Gebietsabgrenzung
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?45--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001300&refresh=false&TOLFDNR=1008577
+      title: Planzeichnung
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?45--anlagenHeaderPanel-attachmentsList-2-attachment-link&VOLFDNR=1001300&refresh=false&TOLFDNR=1008577
+      title: Tabellarische Übersicht
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?45--anlagenHeaderPanel-attachmentsList-3-attachment-link&VOLFDNR=1001300&refresh=false&TOLFDNR=1008577
+      title: Begründung
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1129530.pdf
+      title: Sammeldokument
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1129533.pdf
+      title: Vorlage
+    matchedTopicIds: []
+    reviewStatus: new
+    fingerprint: sha256:f9f56f87fe4b2b4fa93104403f6aa8a78db467535986119334b970821c932bfc
+- id: '1000417'
+  title: Sitzung des Rates der Gemeinde Rötgesbüttel
+  date: '2026-09-22'
+  time: '19:00'
+  url: https://www.papenteich.sitzung-online.de/public/to010?SILFDNR=1000417&refresh=false
+  body:
+    id: '44'
+    name: Rat der Gemeinde Rötgesbüttel
+    level: municipality
+  area: municipality-roetgesbuettel
+  documents:
+  - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1131313.pdf
+    title: Bekanntmachung
+  - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1137552.pdf
+    title: Protokoll öffentlich
+  agendaItems:
+  - id: '1008665'
+    number: '3'
+    title: Bericht des Bürgermeisters
+    detailUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008665&SILFDNR=1000417
+    documents:
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1131085.pdf
+      title: Sammeldokument
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1136876.pdf
+      title: Protokollauszug
+    mayorReport: true
+    matchedTopicIds:
+    - aukenroth-residential-development
+    - b4-sidewalk-renewal
+    - calisthenics-boules-area
+    - childcare-community-hall-cooling
+    - childcare-sanitary-facilities
+    - community-centre-old-fire-station
+    - dorfstrasse-water-main-renewal
+    - flood-retention-basin-roetgesbuettel
+    - municipal-heat-planning
+    - roetgesbuettel-cemetery-upgrades
+    - sandkamp-water-main-renewal
+    reviewStatus: tracked
+    fingerprint: sha256:6f2382f4050efc9a112843e3bba0756c3c96b096dc40f1596a5e299a0a6202fe
+  - id: '1008666'
+    number: '4'
+    title: Versetzung der Glascontainer "Alte Heerstraße", Rötgesbüttel und Pflasterung des neuen Standortes
+    detailUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008666&SILFDNR=1000417
+    proposal:
+      id: '1001228'
+      reference: Rötg/2025/0282-03
+      url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001228&refresh=false&TOLFDNR=1008666
+    documents:
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1125872.pdf
+      title: Sammeldokument
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1125875.pdf
+      title: Vorlage
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1131078.pdf
+      title: Sammeldokument
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1136877.pdf
+      title: Protokollauszug
+    matchedTopicIds:
+    - glass-container-relocation
+    reviewStatus: tracked
+    fingerprint: sha256:f82b90eaac7e110ff877d0d7104193abf3b12055a263f3fb5ce85f7a2e6df403
+  - id: '1008667'
+    number: '5'
+    title: Gebührensatzung der Gemeinde Rötgesbüttel für die Nutzung der öffentlichen Gebäude und des Festplatzes
+    detailUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008667&SILFDNR=1000417
+    proposal:
+      id: '1001246'
+      reference: Rötg/2026/0303-01
+      url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001246&refresh=false&TOLFDNR=1008667
+    documents:
+    - url: https://www.papenteich.sitzung-online.de/public/to020?52--anlagenVoHeaderPanel-attachmentsList-0-attachment-link&TOLFDNR=1008667&SILFDNR=1000417
+      title: Anlage 1 zur Vorlage-Nr. Rötg 2026 0303-01 (Neufassung Gebührensatzung für die Nutzung öffentlicher Gebäude und Festplatz)
+    - url: https://www.papenteich.sitzung-online.de/public/to020?52--anlagenVoHeaderPanel-attachmentsList-1-attachment-link&TOLFDNR=1008667&SILFDNR=1000417
+      title: Anlage 2 zur Vorlage-Nr. Rötg 2026 0303-01 (aktuelle Gebührensatzung)
+    - url: https://www.papenteich.sitzung-online.de/public/to020?52--anlagenVoHeaderPanel-attachmentsList-2-attachment-link&TOLFDNR=1008667&SILFDNR=1000417
+      title: Anlage 3 zur Vorlage-Nr. Rötg 2026 0303-01 (Auslastung Bürgerhalle Rötgesbüttel)
+    - url: https://www.papenteich.sitzung-online.de/public/to020?52--anlagenVoHeaderPanel-attachmentsList-3-attachment-link&TOLFDNR=1008667&SILFDNR=1000417
+      title: Anlage 4 zur Vorlage-Nr. Rötg 2026 0303-01 (Gebührensätze im Vergleich)
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?53--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001246&refresh=false&TOLFDNR=1008667
+      title: Anlage 1 zur Vorlage-Nr. Rötg 2026 0303-01 (Neufassung Gebührensatzung für die Nutzung öffentlicher Gebäude und Festplatz)
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?53--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001246&refresh=false&TOLFDNR=1008667
+      title: Anlage 2 zur Vorlage-Nr. Rötg 2026 0303-01 (aktuelle Gebührensatzung)
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?53--anlagenHeaderPanel-attachmentsList-2-attachment-link&VOLFDNR=1001246&refresh=false&TOLFDNR=1008667
+      title: Anlage 3 zur Vorlage-Nr. Rötg 2026 0303-01 (Auslastung Bürgerhalle Rötgesbüttel)
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?53--anlagenHeaderPanel-attachmentsList-3-attachment-link&VOLFDNR=1001246&refresh=false&TOLFDNR=1008667
+      title: Anlage 4 zur Vorlage-Nr. Rötg 2026 0303-01 (Gebührensätze im Vergleich)
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1126848.pdf
+      title: Sammeldokument
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1126851.pdf
+      title: Vorlage
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1131071.pdf
+      title: Sammeldokument
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1136878.pdf
+      title: Protokollauszug
+    matchedTopicIds:
+    - community-hall-fees
+    reviewStatus: tracked
+    fingerprint: sha256:bff65119bb307a4bda85b7f3387324634d47f084564e2bdf4e05e3c89bc95e97
+  - id: '1008668'
+    number: '6'
+    title: 'Bebauungsplan "Aukenroth" der Gemeinde Rötgesbüttel hier: Auslegungsbeschluss gemäß § 3 Abs. 2 BauGB und Beteiligung der Behörden und sonstigen Träger öffentlicher Belange gem. § 4 Abs. 2 BauGB'
+    detailUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008668&SILFDNR=1000417
+    proposal:
+      id: '1001460'
+      reference: Rötg/2026/0304-01
+      url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001460&refresh=false&TOLFDNR=1008668
+    documents:
+    - url: https://www.papenteich.sitzung-online.de/public/to020?54--anlagenVoHeaderPanel-attachmentsList-0-attachment-link&TOLFDNR=1008668&SILFDNR=1000417
+      title: Anlage 1 zur Vorlage-Nr. Rötg 2026 0304-01 (Behandlung von Anregungen)
+    - url: https://www.papenteich.sitzung-online.de/public/to020?54--anlagenVoHeaderPanel-attachmentsList-1-attachment-link&TOLFDNR=1008668&SILFDNR=1000417
+      title: Anlage 2 zur Vorlage-Nr. Rötg 2026 0304-01 (Entwurf B-Plan Aukenroth mit ÖBV)
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?55--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001460&refresh=false&TOLFDNR=1008668
+      title: Anlage 1 zur Vorlage-Nr. Rötg 2026 0304-01 (Behandlung von Anregungen)
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?55--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001460&refresh=false&TOLFDNR=1008668
+      title: Anlage 2 zur Vorlage-Nr. Rötg 2026 0304-01 (Entwurf B-Plan Aukenroth mit ÖBV)
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1130961.pdf
+      title: Sammeldokument
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1130964.pdf
+      title: Vorlage
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1131064.pdf
+      title: Sammeldokument
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1136879.pdf
+      title: Protokollauszug
+    matchedTopicIds:
+    - aukenroth-residential-development
+    reviewStatus: tracked
+    fingerprint: sha256:739a7044ee7f61b7bf9931a563e73f56bcb730584536b9eb352e07fcddc26100
+- id: '1000128'
+  title: Sitzung des Ausschusses für Haushalt und Finanzen
+  date: '2026-09-24'
+  time: '18:00'
+  url: https://www.papenteich.sitzung-online.de/public/to010?SILFDNR=1000128&refresh=false
+  body:
+    id: '9'
+    name: Ausschuss für Haushalt und Finanzen
+    level: joint-municipality
+  area: joint-municipality-papenteich
+  documents:
+  - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1132290.pdf
+    title: Bekanntmachung
+  - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1133827.pdf
+    title: Nachtragsbekanntmachung
+  agendaItems:
+  - id: '1008444'
+    number: '4'
+    title: Bericht der Samtgemeindebürgermeisterin
+    detailUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008444&SILFDNR=1000128
+    mayorReport: true
+    matchedTopicIds: []
+    reviewStatus: new
+    fingerprint: sha256:075c5eceb20c2b8f2b82fa9537c29a4910b43f6ef6ba3017eb62e23c2fa190be
+  - id: '1008861'
+    number: '5'
+    title: 'Neubau Feuerwehrhaus Abbesbüttel: Erwartete Kostensteigerung'
+    detailUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008861&SILFDNR=1000128
+    proposal:
+      id: '1001477'
+      reference: SGP/2026/1095
+      url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001477&refresh=false&TOLFDNR=1008861
+    documents:
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?60--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001477&refresh=false&TOLFDNR=1008861
+      title: 26-09-09_Entwicklung Mehrkosten
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?60--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001477&refresh=false&TOLFDNR=1008861
+      title: 26-09-09_Aktennotiz Kostenprognose
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?60--anlagenHeaderPanel-attachmentsList-2-attachment-link&VOLFDNR=1001477&refresh=false&TOLFDNR=1008861
+      title: 26-09-18_KoVer FW Abb
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?60--anlagenHeaderPanel-attachmentsList-3-attachment-link&VOLFDNR=1001477&refresh=false&TOLFDNR=1008861
+      title: 26-09-18_KoVer FW Rötgesb
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1132545.pdf
+      title: Sammeldokument
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1132883.pdf
+      title: Vorlage
+    matchedTopicIds:
+    - abbesbuettel-fire-station-additional-funding
+    reviewStatus: tracked
+    fingerprint: sha256:65e03f8ba829920ae04dfbcc9036311e9678d6fc9c175f0074eac2dced4004dc
+  - id: '1008842'
+    number: '6'
+    title: 'Grundschule Adenbüttel: Anbau eines AUR / Erweiterung der Bestandsmensa - Planungsentwurf für die Genehmigungsplanung'
+    detailUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008842&SILFDNR=1000128
+    proposal:
+      id: '1001481'
+      reference: SGP/2026/1084-01
+      url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001481&refresh=false&TOLFDNR=1008842
+    documents:
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?61--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001481&refresh=false&TOLFDNR=1008842
+      title: 26-08-31 Kostenverfolgung nach DIN 276
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?61--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001481&refresh=false&TOLFDNR=1008842
+      title: A-2.1 Lageplan
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?61--anlagenHeaderPanel-attachmentsList-2-attachment-link&VOLFDNR=1001481&refresh=false&TOLFDNR=1008842
+      title: A-2.4 Ansichten
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?61--anlagenHeaderPanel-attachmentsList-3-attachment-link&VOLFDNR=1001481&refresh=false&TOLFDNR=1008842
+      title: A-2.5 Schnitte
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?61--anlagenHeaderPanel-attachmentsList-4-attachment-link&VOLFDNR=1001481&refresh=false&TOLFDNR=1008842
+      title: A-2.6 Umbau Mensa Grundriss, Deckenspiegel, Schnitte
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?61--anlagenHeaderPanel-attachmentsList-5-attachment-link&VOLFDNR=1001481&refresh=false&TOLFDNR=1008842
+      title: GS Adenbüttel_ KoVer SGP_2026_1084-01
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?61--anlagenHeaderPanel-attachmentsList-6-attachment-link&VOLFDNR=1001481&refresh=false&TOLFDNR=1008842
+      title: 26-08-17_Kostenschätzung Gebäude
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?61--anlagenHeaderPanel-attachmentsList-7-attachment-link&VOLFDNR=1001481&refresh=false&TOLFDNR=1008842
+      title: 26-08-25_Kostenschätzung TGA
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1132570.pdf
+      title: Sammeldokument
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1132597.pdf
+      title: Vorlage
+    matchedTopicIds:
+    - adenbuettel-primary-school-extension
+    reviewStatus: tracked
+    fingerprint: sha256:384ddd7ea2e93bc0e5b67da62844ba2057ce032f03dcf33199f83647ef69f1c1
+  - id: '1008445'
+    number: '7'
+    title: Investitionen 2026 (ab 1.000.000 €) - Sachstand Finanzen
+    detailUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008445&SILFDNR=1000128
+    proposal:
+      id: '1001145'
+      reference: SGP/2026/1059
+      url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001145&refresh=false&TOLFDNR=1008445
+    documents:
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1120867.pdf
+      title: Sammeldokument
+    - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1120870.pdf
+      title: Vorlage
+    matchedTopicIds: []
+    reviewStatus: new
+    fingerprint: sha256:620f04555c0ad2775892f33bad34208806ab983759da7390c54c8ae0b66582ec
 - id: '1000130'
   title: Sitzung des Samtgemeinderates
   date: '2026-10-07'
@@ -256,7 +814,7 @@ meetings:
     title: Bericht der Samtgemeindebürgermeisterin
     detailUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008973&SILFDNR=1000130
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/to020?8--anlagenHeaderPanel-attachmentsList-0-attachment-link&TOLFDNR=1008973&SILFDNR=1000130
+    - url: https://www.papenteich.sitzung-online.de/public/to020?67--anlagenHeaderPanel-attachmentsList-0-attachment-link&TOLFDNR=1008973&SILFDNR=1000130
       title: Bericht SGR 07.10.26 - öffentlich
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1133761.pdf
       title: Sammeldokument
@@ -265,7 +823,7 @@ meetings:
     mayorReport: true
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:d07b7e602b8f9c7de2adde34e822595ec580cfd1c69c9c2cfcd2a0e317861183
+    fingerprint: sha256:f4370fddd68e0a41ae20a16e3df79444673521afce39a9faead563718a3eaaef
   - id: '1008976'
     number: '5'
     title: Bücherei - Vorstellung des Ergebnisses der Bürgerbefragung und weiteres Vorgehen
@@ -275,13 +833,13 @@ meetings:
       reference: SGP/2026/1074
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001221&refresh=false&TOLFDNR=1008976
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/to020?9--anlagenVoHeaderPanel-attachmentsList-0-attachment-link&TOLFDNR=1008976&SILFDNR=1000130
+    - url: https://www.papenteich.sitzung-online.de/public/to020?68--anlagenVoHeaderPanel-attachmentsList-0-attachment-link&TOLFDNR=1008976&SILFDNR=1000130
       title: Auswertung in Diagrammen
-    - url: https://www.papenteich.sitzung-online.de/public/to020?9--anlagenVoHeaderPanel-attachmentsList-1-attachment-link&TOLFDNR=1008976&SILFDNR=1000130
+    - url: https://www.papenteich.sitzung-online.de/public/to020?68--anlagenVoHeaderPanel-attachmentsList-1-attachment-link&TOLFDNR=1008976&SILFDNR=1000130
       title: Fragebogen_Buecherei_Papenteich-1
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?10--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001221&refresh=false&TOLFDNR=1008976
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?69--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001221&refresh=false&TOLFDNR=1008976
       title: Auswertung in Diagrammen
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?10--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001221&refresh=false&TOLFDNR=1008976
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?69--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001221&refresh=false&TOLFDNR=1008976
       title: Fragebogen_Buecherei_Papenteich-1
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1125714.pdf
       title: Sammeldokument
@@ -292,9 +850,10 @@ meetings:
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1137908.pdf
       title: Protokollauszug
     matchedTopicIds:
+    - papenteich-town-hall-feasibility-study
     - public-library-development
     reviewStatus: tracked
-    fingerprint: sha256:9cfe231a7061c5adc0eaaf0ae215284ffce3cc7932b4bd1b944d62ad61089f43
+    fingerprint: sha256:dd6390b357ca46d7c880ca10f68bc72a2a5dd95db25c2a80a2d8ac11af176088
   - id: '1008977'
     number: '6'
     title: 'Grundschule Adenbüttel: Anbau eines AUR / Erweiterung der Bestandsmensa - Planungsentwurf für die Genehmigungsplanung'
@@ -304,37 +863,37 @@ meetings:
       reference: SGP/2026/1084-01
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001481&refresh=false&TOLFDNR=1008977
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/to020?11--anlagenVoHeaderPanel-attachmentsList-0-attachment-link&TOLFDNR=1008977&SILFDNR=1000130
+    - url: https://www.papenteich.sitzung-online.de/public/to020?70--anlagenVoHeaderPanel-attachmentsList-0-attachment-link&TOLFDNR=1008977&SILFDNR=1000130
       title: 26-08-31 Kostenverfolgung nach DIN 276
-    - url: https://www.papenteich.sitzung-online.de/public/to020?11--anlagenVoHeaderPanel-attachmentsList-1-attachment-link&TOLFDNR=1008977&SILFDNR=1000130
+    - url: https://www.papenteich.sitzung-online.de/public/to020?70--anlagenVoHeaderPanel-attachmentsList-1-attachment-link&TOLFDNR=1008977&SILFDNR=1000130
       title: A-2.1 Lageplan
-    - url: https://www.papenteich.sitzung-online.de/public/to020?11--anlagenVoHeaderPanel-attachmentsList-2-attachment-link&TOLFDNR=1008977&SILFDNR=1000130
+    - url: https://www.papenteich.sitzung-online.de/public/to020?70--anlagenVoHeaderPanel-attachmentsList-2-attachment-link&TOLFDNR=1008977&SILFDNR=1000130
       title: A-2.4 Ansichten
-    - url: https://www.papenteich.sitzung-online.de/public/to020?11--anlagenVoHeaderPanel-attachmentsList-3-attachment-link&TOLFDNR=1008977&SILFDNR=1000130
+    - url: https://www.papenteich.sitzung-online.de/public/to020?70--anlagenVoHeaderPanel-attachmentsList-3-attachment-link&TOLFDNR=1008977&SILFDNR=1000130
       title: A-2.5 Schnitte
-    - url: https://www.papenteich.sitzung-online.de/public/to020?11--anlagenVoHeaderPanel-attachmentsList-4-attachment-link&TOLFDNR=1008977&SILFDNR=1000130
+    - url: https://www.papenteich.sitzung-online.de/public/to020?70--anlagenVoHeaderPanel-attachmentsList-4-attachment-link&TOLFDNR=1008977&SILFDNR=1000130
       title: A-2.6 Umbau Mensa Grundriss, Deckenspiegel, Schnitte
-    - url: https://www.papenteich.sitzung-online.de/public/to020?11--anlagenVoHeaderPanel-attachmentsList-5-attachment-link&TOLFDNR=1008977&SILFDNR=1000130
+    - url: https://www.papenteich.sitzung-online.de/public/to020?70--anlagenVoHeaderPanel-attachmentsList-5-attachment-link&TOLFDNR=1008977&SILFDNR=1000130
       title: GS Adenbüttel_ KoVer SGP_2026_1084-01
-    - url: https://www.papenteich.sitzung-online.de/public/to020?11--anlagenVoHeaderPanel-attachmentsList-6-attachment-link&TOLFDNR=1008977&SILFDNR=1000130
+    - url: https://www.papenteich.sitzung-online.de/public/to020?70--anlagenVoHeaderPanel-attachmentsList-6-attachment-link&TOLFDNR=1008977&SILFDNR=1000130
       title: 26-08-17_Kostenschätzung Gebäude
-    - url: https://www.papenteich.sitzung-online.de/public/to020?11--anlagenVoHeaderPanel-attachmentsList-7-attachment-link&TOLFDNR=1008977&SILFDNR=1000130
+    - url: https://www.papenteich.sitzung-online.de/public/to020?70--anlagenVoHeaderPanel-attachmentsList-7-attachment-link&TOLFDNR=1008977&SILFDNR=1000130
       title: 26-08-25_Kostenschätzung TGA
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?12--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001481&refresh=false&TOLFDNR=1008977
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?71--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001481&refresh=false&TOLFDNR=1008977
       title: 26-08-31 Kostenverfolgung nach DIN 276
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?12--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001481&refresh=false&TOLFDNR=1008977
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?71--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001481&refresh=false&TOLFDNR=1008977
       title: A-2.1 Lageplan
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?12--anlagenHeaderPanel-attachmentsList-2-attachment-link&VOLFDNR=1001481&refresh=false&TOLFDNR=1008977
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?71--anlagenHeaderPanel-attachmentsList-2-attachment-link&VOLFDNR=1001481&refresh=false&TOLFDNR=1008977
       title: A-2.4 Ansichten
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?12--anlagenHeaderPanel-attachmentsList-3-attachment-link&VOLFDNR=1001481&refresh=false&TOLFDNR=1008977
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?71--anlagenHeaderPanel-attachmentsList-3-attachment-link&VOLFDNR=1001481&refresh=false&TOLFDNR=1008977
       title: A-2.5 Schnitte
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?12--anlagenHeaderPanel-attachmentsList-4-attachment-link&VOLFDNR=1001481&refresh=false&TOLFDNR=1008977
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?71--anlagenHeaderPanel-attachmentsList-4-attachment-link&VOLFDNR=1001481&refresh=false&TOLFDNR=1008977
       title: A-2.6 Umbau Mensa Grundriss, Deckenspiegel, Schnitte
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?12--anlagenHeaderPanel-attachmentsList-5-attachment-link&VOLFDNR=1001481&refresh=false&TOLFDNR=1008977
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?71--anlagenHeaderPanel-attachmentsList-5-attachment-link&VOLFDNR=1001481&refresh=false&TOLFDNR=1008977
       title: GS Adenbüttel_ KoVer SGP_2026_1084-01
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?12--anlagenHeaderPanel-attachmentsList-6-attachment-link&VOLFDNR=1001481&refresh=false&TOLFDNR=1008977
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?71--anlagenHeaderPanel-attachmentsList-6-attachment-link&VOLFDNR=1001481&refresh=false&TOLFDNR=1008977
       title: 26-08-17_Kostenschätzung Gebäude
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?12--anlagenHeaderPanel-attachmentsList-7-attachment-link&VOLFDNR=1001481&refresh=false&TOLFDNR=1008977
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?71--anlagenHeaderPanel-attachmentsList-7-attachment-link&VOLFDNR=1001481&refresh=false&TOLFDNR=1008977
       title: 26-08-25_Kostenschätzung TGA
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1132570.pdf
       title: Sammeldokument
@@ -347,7 +906,7 @@ meetings:
     matchedTopicIds:
     - adenbuettel-primary-school-extension
     reviewStatus: tracked
-    fingerprint: sha256:b55ccaa6cc8a92c9bfd764cb51a426d4bb96d69147dd992bb9359d6e9b06d1c2
+    fingerprint: sha256:e42c192b3381bf3245a4a4d6e015a4de05db1a84bb958228beb47cb65ca2549e
   - id: '1008978'
     number: '7'
     title: 'Neubau Feuerwehrhaus Abbesbüttel: Erwartete Kostensteigerung'
@@ -357,21 +916,21 @@ meetings:
       reference: SGP/2026/1095
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001477&refresh=false&TOLFDNR=1008978
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/to020?13--anlagenVoHeaderPanel-attachmentsList-0-attachment-link&TOLFDNR=1008978&SILFDNR=1000130
+    - url: https://www.papenteich.sitzung-online.de/public/to020?72--anlagenVoHeaderPanel-attachmentsList-0-attachment-link&TOLFDNR=1008978&SILFDNR=1000130
       title: 26-09-09_Entwicklung Mehrkosten
-    - url: https://www.papenteich.sitzung-online.de/public/to020?13--anlagenVoHeaderPanel-attachmentsList-1-attachment-link&TOLFDNR=1008978&SILFDNR=1000130
+    - url: https://www.papenteich.sitzung-online.de/public/to020?72--anlagenVoHeaderPanel-attachmentsList-1-attachment-link&TOLFDNR=1008978&SILFDNR=1000130
       title: 26-09-09_Aktennotiz Kostenprognose
-    - url: https://www.papenteich.sitzung-online.de/public/to020?13--anlagenVoHeaderPanel-attachmentsList-2-attachment-link&TOLFDNR=1008978&SILFDNR=1000130
+    - url: https://www.papenteich.sitzung-online.de/public/to020?72--anlagenVoHeaderPanel-attachmentsList-2-attachment-link&TOLFDNR=1008978&SILFDNR=1000130
       title: 26-09-18_KoVer FW Abb
-    - url: https://www.papenteich.sitzung-online.de/public/to020?13--anlagenVoHeaderPanel-attachmentsList-3-attachment-link&TOLFDNR=1008978&SILFDNR=1000130
+    - url: https://www.papenteich.sitzung-online.de/public/to020?72--anlagenVoHeaderPanel-attachmentsList-3-attachment-link&TOLFDNR=1008978&SILFDNR=1000130
       title: 26-09-18_KoVer FW Rötgesb
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?14--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001477&refresh=false&TOLFDNR=1008978
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?73--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001477&refresh=false&TOLFDNR=1008978
       title: 26-09-09_Entwicklung Mehrkosten
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?14--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001477&refresh=false&TOLFDNR=1008978
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?73--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001477&refresh=false&TOLFDNR=1008978
       title: 26-09-09_Aktennotiz Kostenprognose
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?14--anlagenHeaderPanel-attachmentsList-2-attachment-link&VOLFDNR=1001477&refresh=false&TOLFDNR=1008978
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?73--anlagenHeaderPanel-attachmentsList-2-attachment-link&VOLFDNR=1001477&refresh=false&TOLFDNR=1008978
       title: 26-09-18_KoVer FW Abb
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?14--anlagenHeaderPanel-attachmentsList-3-attachment-link&VOLFDNR=1001477&refresh=false&TOLFDNR=1008978
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?73--anlagenHeaderPanel-attachmentsList-3-attachment-link&VOLFDNR=1001477&refresh=false&TOLFDNR=1008978
       title: 26-09-18_KoVer FW Rötgesb
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1132545.pdf
       title: Sammeldokument
@@ -381,9 +940,10 @@ meetings:
       title: Sammeldokument
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1137910.pdf
       title: Protokollauszug
-    matchedTopicIds: []
-    reviewStatus: new
-    fingerprint: sha256:774a3c5d8282d4db441bdb63a11a608bc17f7e36db0933b8f681a93b5743bb18
+    matchedTopicIds:
+    - abbesbuettel-fire-station-additional-funding
+    reviewStatus: tracked
+    fingerprint: sha256:0847c600fd16edc2aae54ae9d2818de36d3245c35f5bc00e1c30e0129e8e7526
   - id: '1008974'
     number: '8'
     title: Investitionen 2026 (ab 1.000.000 €) - Sachstand Finanzen
@@ -545,9 +1105,9 @@ meetings:
       reference: SGP/2026/0006-01
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001555&refresh=false&TOLFDNR=1009559
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?29--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001555&refresh=false&TOLFDNR=1009559
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?88--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001555&refresh=false&TOLFDNR=1009559
       title: Geschäftsordnung 2021
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?29--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001555&refresh=false&TOLFDNR=1009559
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?88--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001555&refresh=false&TOLFDNR=1009559
       title: Antrag der Gruppe WGP-FDP zur Geschäftsordnung
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1140641.pdf
       title: Sammeldokument
@@ -555,7 +1115,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:38ab06dfe82ae125e887667d6942126a4e5d13160bdc1f3e221c8ff4ed19e2a3
+    fingerprint: sha256:8c18c0783212a1a64d446cbbc33637d254a82f92ee3e0f803ec7cee05a0819df
   - id: '1008816'
     number: '11'
     title: Erhöhung der Zahl der Beigeordneten
@@ -629,13 +1189,13 @@ meetings:
       reference: SGP/2026/0011-01
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001554&refresh=false&TOLFDNR=1009558
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?34--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001554&refresh=false&TOLFDNR=1009558
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?93--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001554&refresh=false&TOLFDNR=1009558
       title: Berechnung Ausschussbesetzung
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?34--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001554&refresh=false&TOLFDNR=1009558
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?93--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001554&refresh=false&TOLFDNR=1009558
       title: Anlage Ausschussbesetzung 2026
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?34--anlagenHeaderPanel-attachmentsList-2-attachment-link&VOLFDNR=1001554&refresh=false&TOLFDNR=1009558
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?93--anlagenHeaderPanel-attachmentsList-2-attachment-link&VOLFDNR=1001554&refresh=false&TOLFDNR=1009558
       title: Anlage Ausschussvorsitze
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?34--anlagenHeaderPanel-attachmentsList-3-attachment-link&VOLFDNR=1001554&refresh=false&TOLFDNR=1009558
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?93--anlagenHeaderPanel-attachmentsList-3-attachment-link&VOLFDNR=1001554&refresh=false&TOLFDNR=1009558
       title: Antrag der SPD-Fraktion - Zusammenlegung Bau_Umwelt_Planung
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1140620.pdf
       title: Sammeldokument
@@ -643,7 +1203,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:fa56c5c3d73f92b8f24600555bcbc68e246c43d4eb134478e199870f28c40d23
+    fingerprint: sha256:124a3097811118504c55f5df6364f2d75edcef9a9e82127ee4fde664ddcc8c13
   - id: '1008821'
     number: '16'
     title: Benennungen im schulischen Bereich
@@ -793,7 +1353,7 @@ meetings:
       reference: Rötg/2026/0002
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001387&refresh=false&TOLFDNR=1009444
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?47--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001387&refresh=false&TOLFDNR=1009444
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?106--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001387&refresh=false&TOLFDNR=1009444
       title: Anlage zur Vorlage-Nr. Rötg 2026 0002 (Pflichtenbelehrung per Vordruck)
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1130180.pdf
       title: Sammeldokument
@@ -801,7 +1361,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:bbdccf325fae4b72f5226b71bb86a66cb9c5d1219f9b2d51692c58358ec674cf
+    fingerprint: sha256:4b318a2aff89b6784183427b9b5f48ae3cd8707c748ad94e74adcf56122d676e
   - id: '1009445'
     number: '6'
     title: Feststellung der Fraktionen und Gruppen
@@ -843,7 +1403,7 @@ meetings:
       reference: Rötg/2026/0005
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001390&refresh=false&TOLFDNR=1009447
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?50--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001390&refresh=false&TOLFDNR=1009447
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?109--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001390&refresh=false&TOLFDNR=1009447
       title: Anlage zur Vorlage-Nr. Rötg 2026 0005 (Geschäftsordnung für Rat und Ausschüsse Stand November 2021)
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1130189.pdf
       title: Sammeldokument
@@ -851,7 +1411,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:1ed003338df8d832aeffe79c0456f4863001a34a067a341f362aa9fe065cc7f5
+    fingerprint: sha256:3e7db44a7ca0b4fdffd2d50bae5752a9cb87e9f2dc7f2dc9944391c562c8c136
   - id: '1009448'
     number: '10'
     title: Bildung des Verwaltungsausschusses
@@ -861,7 +1421,7 @@ meetings:
       reference: Rötg/2026/0006
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001391&refresh=false&TOLFDNR=1009448
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?51--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001391&refresh=false&TOLFDNR=1009448
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?110--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001391&refresh=false&TOLFDNR=1009448
       title: Anlage zur Vorlage-Nr. Rötg 2026 0006 (Berechnung Ausschussvorsitzende_Sitzverteilung Ausschuss_Sonstige Mitglieder)
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1130192.pdf
       title: Sammeldokument
@@ -869,7 +1429,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:0b00d68110028a64f8ea07b239357ae54ae96524aba9c27c80b52063532a1ad4
+    fingerprint: sha256:2ea5daaab4a5295aa6a155aa3b222d51ee6ef494be4cdbc77b1e1afb9e595cad
   - id: '1009449'
     number: '11'
     title: Wahl der Vertreter/innen der Bürgermeisterin/des Bürgermeisters
@@ -911,9 +1471,9 @@ meetings:
       reference: Rötg/2026/0009
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001394&refresh=false&TOLFDNR=1009451
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?54--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001394&refresh=false&TOLFDNR=1009451
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?113--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001394&refresh=false&TOLFDNR=1009451
       title: Anlage 1 zur Vorlage-Nr. Rötg 2026 0009 (Berechnung der Ausschussbesetzung nach Sainte-Lague_Schepers)
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?54--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001394&refresh=false&TOLFDNR=1009451
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?113--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001394&refresh=false&TOLFDNR=1009451
       title: Anlage 2 zur Vorlage-Nr. Rötg 2026 0009 (Antrag auf Erhöhung der Anzahl der Ausschussmitglieder)
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1130201.pdf
       title: Sammeldokument
@@ -921,7 +1481,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:e96c87d43babc13a75c405e8e39784b99170ac050da802ff54e874eb3de54eca
+    fingerprint: sha256:db2701b9239d730743d06581df196089814e70d9e414bf282003db7bdce957fd
   - id: '1009452'
     number: '14'
     title: Bestimmung des allemeinen Vertreters/der allgemeinen Vertreterin der Bürgermeisterin/des Bürgermeisters
@@ -969,17 +1529,17 @@ meetings:
       reference: SGP/2026/0020
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001325&refresh=false&TOLFDNR=1009557
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?58--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001325&refresh=false&TOLFDNR=1009557
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?117--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001325&refresh=false&TOLFDNR=1009557
       title: Anlage 1 HhSatzung Entwurf 2027
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?58--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001325&refresh=false&TOLFDNR=1009557
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?117--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001325&refresh=false&TOLFDNR=1009557
       title: Anlage 2 HhEntwurf 2027 16.10.2026
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?58--anlagenHeaderPanel-attachmentsList-2-attachment-link&VOLFDNR=1001325&refresh=false&TOLFDNR=1009557
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?117--anlagenHeaderPanel-attachmentsList-2-attachment-link&VOLFDNR=1001325&refresh=false&TOLFDNR=1009557
       title: Anlage 3 NEM Hh 2027 HhEntwurf, Stand 22.10.2026
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?58--anlagenHeaderPanel-attachmentsList-3-attachment-link&VOLFDNR=1001325&refresh=false&TOLFDNR=1009557
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?117--anlagenHeaderPanel-attachmentsList-3-attachment-link&VOLFDNR=1001325&refresh=false&TOLFDNR=1009557
       title: Anlage 4 Nettoinvestitionen 2027 - 2030 Hh Entwurf 2027
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?58--anlagenHeaderPanel-attachmentsList-4-attachment-link&VOLFDNR=1001325&refresh=false&TOLFDNR=1009557
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?117--anlagenHeaderPanel-attachmentsList-4-attachment-link&VOLFDNR=1001325&refresh=false&TOLFDNR=1009557
       title: Anlage 5 Beteiligungsbericht 2025 Entwurf, Stand 23.10.26
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?58--anlagenHeaderPanel-attachmentsList-5-attachment-link&VOLFDNR=1001325&refresh=false&TOLFDNR=1009557
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?117--anlagenHeaderPanel-attachmentsList-5-attachment-link&VOLFDNR=1001325&refresh=false&TOLFDNR=1009557
       title: Anlage 6 Freiwillige Aufgaben HhEntwurf 2027
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1129994.pdf
       title: Sammeldokument
@@ -987,7 +1547,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:0470119f76c6afb0db1fc10350d5faa2d1ac666db6dbe5e4298b826fa3ba3b80
+    fingerprint: sha256:8014128463550218c35b635d8f0977e5ee4e5f72901cd774edd152b6a21f634b
 - id: '1000332'
   title: Sitzung des Kultur- und Sportausschusses der Gemeinde Rötgesbüttel
   date: '2026-11-23'
@@ -1019,7 +1579,7 @@ meetings:
       reference: Rötg/2026/0011
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001396&refresh=false&TOLFDNR=1009770
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?61--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001396&refresh=false&TOLFDNR=1009770
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?120--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001396&refresh=false&TOLFDNR=1009770
       title: Anlage zur Vorlage-Nr. Rötg 2026 0011 (Antrag VfL auf Erhöhung des Zuschusses für die Nebenkostenabrechnung)
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1130207.pdf
       title: Sammeldokument
@@ -1027,7 +1587,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:435061aae4e08a0a187e7512bdf9e47c18288d205d84ecd28f7856b407debb64
+    fingerprint: sha256:22f23f457309366d260f0542e89bb7319b4a9448e0e25b0cd5c07c28fdd2545a
   - id: '1009771'
     number: '5'
     title: 'VfL Rötgesbüttel von 1908 e.V. hier: Antrag auf Bezuschussung einer zu installierenden vollautomatischen Versenkberegnungsanlage'
@@ -1037,7 +1597,7 @@ meetings:
       reference: Rötg/2026/0012
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001397&refresh=false&TOLFDNR=1009771
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?62--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001397&refresh=false&TOLFDNR=1009771
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?121--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001397&refresh=false&TOLFDNR=1009771
       title: Anlage zur Vorlage-Nr. Rötg 2026 0012 (Antrag VfL auf Bezuschussung einer zu installierenden vollautomatischen Versenkberegnungsanlage)
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1130210.pdf
       title: Sammeldokument
@@ -1045,7 +1605,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:4db1949d54b0afc0f1a0154dd8a9bdee826c2b80b2fcac05f5df2124f749f78b
+    fingerprint: sha256:1158d56c11e6a8854107cfc1065736820cce6854dc5d4619ed208441d6190169
   - id: '1009772'
     number: '6'
     title: Antrag auf Anbringen eines Werbebanners am Ballfangzaun Richtung B4
@@ -1055,7 +1615,7 @@ meetings:
       reference: Rötg/2026/0013
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001398&refresh=false&TOLFDNR=1009772
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?63--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001398&refresh=false&TOLFDNR=1009772
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?122--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001398&refresh=false&TOLFDNR=1009772
       title: Anlage zur Vorlage-Nr. Rötg 2026 0013 (Antrag auf Anbringen eines Werbebanners am Ballfangzaun Richtung B4)
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1130213.pdf
       title: Sammeldokument
@@ -1063,7 +1623,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:7376ec6768d870a5515a86656d9b4c00a9ff66b8a6a776b67130b737c77492f9
+    fingerprint: sha256:7015293ef5e5b798ea5e18438cde21a6a7ca92f6ef58b2e87f7339f540df1733
   - id: '1009773'
     number: '7'
     title: Antrag auf Beteiligung der Gemeinde Rötgesbüttel an den "Orange Days"
@@ -1128,7 +1688,7 @@ meetings:
       reference: Rötg/2026/0015
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001400&refresh=false&TOLFDNR=1010025
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?71--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001400&refresh=false&TOLFDNR=1010025
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?130--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001400&refresh=false&TOLFDNR=1010025
       title: Anlage zur Vorlage-Nr. Rötg 2026 0015 (Neubau einer Calisthenics-Anlage, Boulebahn, Pavillons)
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1130219.pdf
       title: Sammeldokument
@@ -1137,7 +1697,7 @@ meetings:
     matchedTopicIds:
     - calisthenics-boules-area
     reviewStatus: tracked
-    fingerprint: sha256:80d2e234685af087d68264722485b7ce3aebbe6c0c65c028299f190da81db11f
+    fingerprint: sha256:035c42b855a8b558ec13513abba8fd8ce2e08595613816148e89c55b252bb9d1
   - id: '1010027'
     number: '6'
     title: 'VfL Rötgesbüttel von 1908 e.V. hier: Antrag Reparatur bzw. Erneuerung des Ballfangzaunes'
@@ -1147,7 +1707,7 @@ meetings:
       reference: Rötg/2026/0017
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001402&refresh=false&TOLFDNR=1010027
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?72--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001402&refresh=false&TOLFDNR=1010027
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?131--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001402&refresh=false&TOLFDNR=1010027
       title: Anlage zur Vorlage-Nr. Rötg 2026 0017 (Reparatur bzw. Erneuerung Ballfangzaun)
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1130225.pdf
       title: Sammeldokument
@@ -1155,7 +1715,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:b39c3672a1770906de9738239c7d05b1d730a7dce062b87b76032e9c170d9a65
+    fingerprint: sha256:75b22f5216358e452025995221b81328b321d04e5d33b797f3ccda7c4d2e1774
 - id: '1000137'
   title: Sitzung des Schulausschusses
   date: '2026-12-01'
@@ -1189,15 +1749,16 @@ meetings:
       reference: SGP/2026/0025
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001558&refresh=false&TOLFDNR=1009722
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?75--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001558&refresh=false&TOLFDNR=1009722
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?134--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001558&refresh=false&TOLFDNR=1009722
       title: Bericht_SEP 2026-2032
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1140953.pdf
       title: Sammeldokument
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1142265.pdf
       title: Vorlage
-    matchedTopicIds: []
-    reviewStatus: new
-    fingerprint: sha256:668a504ff7abec289b6e6de40915ee2c41c0f23865975925447ed1cfb78645eb
+    matchedTopicIds:
+    - school-development-plan-2025-2031
+    reviewStatus: tracked
+    fingerprint: sha256:90c0d036d22b4d9c16b378f926b4b52e2b3b69e87cd291defa923d6b81cda3e1
   - id: '1009989'
     number: '5'
     title: Digitalpakt 2.0 - Gutachten und weiteres Verfahren
@@ -1211,8 +1772,9 @@ meetings:
       title: Sammeldokument
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1144699.pdf
       title: Vorlage
-    matchedTopicIds: []
-    reviewStatus: new
+    matchedTopicIds:
+    - digital-pact-2-planning
+    reviewStatus: tracked
     fingerprint: sha256:ce146ee1af23c876651c005b4c19dfd933d005e62e759e7289ccc5105c4d779c
   - id: '1009723'
     number: '6'
@@ -1223,11 +1785,11 @@ meetings:
       reference: SGP/2026/0031
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001584&refresh=false&TOLFDNR=1009723
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?77--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001584&refresh=false&TOLFDNR=1009723
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?136--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001584&refresh=false&TOLFDNR=1009723
       title: Anträge zum HH 2026- 17.1.2025 GAZ
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?77--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001584&refresh=false&TOLFDNR=1009723
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?136--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001584&refresh=false&TOLFDNR=1009723
       title: Werkraum und Schulküche-Skizze(1)
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?77--anlagenHeaderPanel-attachmentsList-2-attachment-link&VOLFDNR=1001584&refresh=false&TOLFDNR=1009723
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?136--anlagenHeaderPanel-attachmentsList-2-attachment-link&VOLFDNR=1001584&refresh=false&TOLFDNR=1009723
       title: Scan2026-03-13_112247
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1142505.pdf
       title: Sammeldokument
@@ -1235,7 +1797,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:b7af9f833336987fe73816e463be9f348e8c70ec7ddae5e61632c0626d13635f
+    fingerprint: sha256:0d7864c851f76bff93521ee466601995f5824852652c30cdd7364b1ccc11b24e
   - id: '1009724'
     number: '7'
     title: Grundschule Vordorf - Antrag Differenzierungsraum
@@ -1245,7 +1807,7 @@ meetings:
       reference: SGP/2026/0032
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001585&refresh=false&TOLFDNR=1009724
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?78--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001585&refresh=false&TOLFDNR=1009724
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?137--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001585&refresh=false&TOLFDNR=1009724
       title: Antrag Gruppenraum_2026
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1142508.pdf
       title: Sammeldokument
@@ -1253,7 +1815,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:da8681206f4924aa13c23559f5d5fee3e7e4057b40d9639103df47d665b0ea7d
+    fingerprint: sha256:c3bee149c19d285b0f109bc801952780930d92f94e7539af29a51ec96acd49c1
   - id: '1009725'
     number: '8'
     title: Grundschule Rötgesbüttel - Sammelantrag zum Haushalt
@@ -1263,7 +1825,7 @@ meetings:
       reference: SGP/2026/0033
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001586&refresh=false&TOLFDNR=1009725
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?79--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001586&refresh=false&TOLFDNR=1009725
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?138--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001586&refresh=false&TOLFDNR=1009725
       title: 26-01-22 Anträge GS Rötgesbüttel
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1142511.pdf
       title: Sammeldokument
@@ -1271,7 +1833,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:c97c29023bd3d9089b7da6cde08e5e585977b44f26fc1eae68a86ab38a52199a
+    fingerprint: sha256:ec419da0f202f77c805616b9d4e8936fc11876dfeffc9cf5e7af522d019c50b9
   - id: '1010096'
     number: '9'
     title: Grundschule Vordorf - Antrag zur Errichtung eines Ballfangzaunes
@@ -1281,9 +1843,9 @@ meetings:
       reference: SGP/2026/0045-01
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001716&refresh=false&TOLFDNR=1010096
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?80--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001716&refresh=false&TOLFDNR=1010096
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?139--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001716&refresh=false&TOLFDNR=1010096
       title: 26-03-19 Ballfangzaun
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?80--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001716&refresh=false&TOLFDNR=1010096
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?139--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001716&refresh=false&TOLFDNR=1010096
       title: Lageplan
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1147036.pdf
       title: Sammeldokument
@@ -1291,7 +1853,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:8c111ed831ce3d16ba4c42330839b1029928ef8d2076c9d52b6364a513e49d6e
+    fingerprint: sha256:6d5028d6731b33a62936af066ba463a7539e00a452de818c7ec599f041d3abed
   - id: '1009726'
     number: '10'
     title: Samtgemeindeeigene Schul- und Sportobjekte - Einbau von Brandwarnanlagen
@@ -1333,17 +1895,17 @@ meetings:
       reference: SGP/2026/0020-01
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001568&refresh=false&TOLFDNR=1009721
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?83--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009721
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?142--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009721
       title: Anlage 1 HhSatzung Entwurf 2027
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?83--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009721
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?142--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009721
       title: Anlage 2 HhEntwurf 2027 16.10.2026
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?83--anlagenHeaderPanel-attachmentsList-2-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009721
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?142--anlagenHeaderPanel-attachmentsList-2-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009721
       title: Anlage 3 NEM Hh 2027 HhEntwurf, Stand 22.10.2026
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?83--anlagenHeaderPanel-attachmentsList-3-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009721
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?142--anlagenHeaderPanel-attachmentsList-3-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009721
       title: Anlage 4 Nettoinvestitionen 2027 - 2030 Hh Entwurf 2027
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?83--anlagenHeaderPanel-attachmentsList-4-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009721
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?142--anlagenHeaderPanel-attachmentsList-4-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009721
       title: Anlage 5 Beteiligungsbericht 2025 Entwurf, Stand 23.10.26
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?83--anlagenHeaderPanel-attachmentsList-5-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009721
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?142--anlagenHeaderPanel-attachmentsList-5-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009721
       title: Anlage 6 Freiwillige Aufgaben HhEntwurf 2027
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1141565.pdf
       title: Sammeldokument
@@ -1351,7 +1913,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:c9de4905513d3f6a39d1d2eeb10f052769672761cd75e0188e2db53e0edb0b04
+    fingerprint: sha256:320c691e549adb20f54fcb90b81362f5f045efe4f5bce5f71e9b78df27b4093d
 - id: '1000138'
   title: Sitzung des Ausschusses für Jugend, Senioren und Integration
   date: '2026-12-02'
@@ -1399,7 +1961,7 @@ meetings:
       reference: SGP/2026/0052
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001609&refresh=false&TOLFDNR=1009736
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?86--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001609&refresh=false&TOLFDNR=1009736
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?145--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001609&refresh=false&TOLFDNR=1009736
       title: Antrag Reit- und Fahrverein
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1143281.pdf
       title: Sammeldokument
@@ -1407,7 +1969,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:87028d30d9915a953d34348e2b643e928b62e41d5394e0b10789f73cb4d5604a
+    fingerprint: sha256:070abec8a4af69e304323b2fcb29dcd51a0f5f386d8aef9a3d5c6aaed054da90
   - id: '1010046'
     number: '6'
     title: 'Antrag der Tageseltern im Papenteich e.V.: Bezuschussung der Kinderbetreuung in der Samtgemeinde Papenteich'
@@ -1417,15 +1979,16 @@ meetings:
       reference: SGP/2026/0069
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001665&refresh=false&TOLFDNR=1010046
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?87--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001665&refresh=false&TOLFDNR=1010046
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?146--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001665&refresh=false&TOLFDNR=1010046
       title: Antrag auf Zuschuss zur Qualtitätissicherung u. -entwicklung 2026
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1146356.pdf
       title: Sammeldokument
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1146359.pdf
       title: Vorlage
-    matchedTopicIds: []
-    reviewStatus: new
-    fingerprint: sha256:5b80e7779e5780785c109aee3b6b4a0d717af8367e7504e256efa5fc8584bba9
+    matchedTopicIds:
+    - day-care-provider-subsidy-2027
+    reviewStatus: tracked
+    fingerprint: sha256:d53f642bff6dd60c018c764ae9b4538c27d80c4eb63e317ebecb93a132e9476a
   - id: '1009734'
     number: '7'
     title: 'Haushaltssatzung / Haushaltsplan 2027 - Stand: Entwurf'
@@ -1435,17 +1998,17 @@ meetings:
       reference: SGP/2026/0020-01
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001568&refresh=false&TOLFDNR=1009734
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?88--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009734
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?147--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009734
       title: Anlage 1 HhSatzung Entwurf 2027
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?88--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009734
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?147--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009734
       title: Anlage 2 HhEntwurf 2027 16.10.2026
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?88--anlagenHeaderPanel-attachmentsList-2-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009734
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?147--anlagenHeaderPanel-attachmentsList-2-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009734
       title: Anlage 3 NEM Hh 2027 HhEntwurf, Stand 22.10.2026
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?88--anlagenHeaderPanel-attachmentsList-3-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009734
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?147--anlagenHeaderPanel-attachmentsList-3-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009734
       title: Anlage 4 Nettoinvestitionen 2027 - 2030 Hh Entwurf 2027
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?88--anlagenHeaderPanel-attachmentsList-4-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009734
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?147--anlagenHeaderPanel-attachmentsList-4-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009734
       title: Anlage 5 Beteiligungsbericht 2025 Entwurf, Stand 23.10.26
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?88--anlagenHeaderPanel-attachmentsList-5-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009734
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?147--anlagenHeaderPanel-attachmentsList-5-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009734
       title: Anlage 6 Freiwillige Aufgaben HhEntwurf 2027
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1141565.pdf
       title: Sammeldokument
@@ -1453,7 +2016,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:b604f3588105ca3e79a98dbdc38a6284d138d7ab6d3306ee5c02103a2c20af03
+    fingerprint: sha256:d962ea1d4357847e9d6b90a05a6bcfec89a162e42f8a645bc72772d99c3f186c
   - id: '1009739'
     number: '10'
     title: Integrationsbericht
@@ -1508,7 +2071,7 @@ meetings:
       reference: SGP/2026/0054
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001611&refresh=false&TOLFDNR=1009910
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?92--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001611&refresh=false&TOLFDNR=1009910
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?151--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001611&refresh=false&TOLFDNR=1009910
       title: Kostenübersicht Ausstattung KatS-Leuchttürme
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1143299.pdf
       title: Sammeldokument
@@ -1516,7 +2079,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:f96aeadc997b60be40a486bcd1aa0ec3f3a0e6b9f778516125d83412bb052238
+    fingerprint: sha256:2c54d1459c82ca3e53915cf9c6448ecb9437186785d2715eb61a1bb07a61bbbf
   - id: '1010063'
     number: '7'
     title: Zukünftige Beschaffung von Notstromaggregaten
@@ -1558,9 +2121,9 @@ meetings:
       reference: SGP/2026/0068
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001664&refresh=false&TOLFDNR=1010065
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?95--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001664&refresh=false&TOLFDNR=1010065
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?154--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001664&refresh=false&TOLFDNR=1010065
       title: HH2027-Atemschutz-Rollcontainer Hygiene
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?95--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001664&refresh=false&TOLFDNR=1010065
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?154--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001664&refresh=false&TOLFDNR=1010065
       title: HH2027-Atemschutz-Rollcontainer Pavillions und Sitzgelegenheiten
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1146346.pdf
       title: Sammeldokument
@@ -1568,7 +2131,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:a9874dbea44da3d91a9df11106e3e0657c1639e2962de897980195ad507e4d6a
+    fingerprint: sha256:8b4b88ddcb77ef8fcf3fb0e43dc847e35a5a36015aa45d045bc32bb0b632f25e
   - id: '1010031'
     number: '10'
     title: Gemeindekinder- und Jugendfeuerwehr - Antrag der SPD auf Zuschusserhöhung
@@ -1578,7 +2141,7 @@ meetings:
       reference: SGP/2026/0064
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001626&refresh=false&TOLFDNR=1010031
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?96--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001626&refresh=false&TOLFDNR=1010031
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?155--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001626&refresh=false&TOLFDNR=1010031
       title: 261002_Antrag_SPD-Fraktion_SG_Zuschu?sse_JFW_KFW_tb (002)
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1143683.pdf
       title: Sammeldokument
@@ -1586,7 +2149,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:a81d4f19da1b6ed444e0b46725339735e1e2b92468205ff383461b2f810fea45
+    fingerprint: sha256:8608adbdf45a4bb4c0c236ecc14882dac3bab534ba913956a8e3a56879b90857
   - id: '1009916'
     number: '11'
     title: Gemeindekinderfeuerwehr - Antrag auf Busbeförderung bei Veranstaltungen
@@ -1596,7 +2159,7 @@ meetings:
       reference: SGP/2026/0053
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001610&refresh=false&TOLFDNR=1009916
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?97--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001610&refresh=false&TOLFDNR=1009916
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?156--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001610&refresh=false&TOLFDNR=1009916
       title: HH2027-SG Kf-Busbeförderung
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1143296.pdf
       title: Sammeldokument
@@ -1604,7 +2167,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:580c84c9c83460b9b7229bd7ba308ef0c61a879ffa7f436434eac28e06841b5f
+    fingerprint: sha256:ff0afee172b5a1d59d04088f3600b3509427e1880f4cb38bcd4879049c4d093a
   - id: '1009908'
     number: '12'
     title: Gemeindejugendfeuerwehr - Antrag Schwerlastregale
@@ -1614,7 +2177,7 @@ meetings:
       reference: SGP/2026/0056
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001613&refresh=false&TOLFDNR=1009908
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?98--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001613&refresh=false&TOLFDNR=1009908
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?157--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001613&refresh=false&TOLFDNR=1009908
       title: HH2027-Jugendfeuerwehr-Regale
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1143307.pdf
       title: Sammeldokument
@@ -1622,7 +2185,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:3a3b6c087182a17a1232b818cbc29b7b81cb35e4985071400adb2f55580f9096
+    fingerprint: sha256:029b9f163e8ebcfc4ed194fcbea97af0652a91cc2c373eff4fa126a781be88ee
   - id: '1010064'
     number: '13'
     title: Feuerwehr Adenbüttel - Auftragsvergabe TSF-W
@@ -1648,7 +2211,7 @@ meetings:
       reference: SGP/2026/0059
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001616&refresh=false&TOLFDNR=1009879
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?100--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001616&refresh=false&TOLFDNR=1009879
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?159--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001616&refresh=false&TOLFDNR=1009879
       title: 295-323 zusammen
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1143316.pdf
       title: Sammeldokument
@@ -1656,7 +2219,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:b04a150a0e0092f6b2c604a218bd5951b57855e2fb916941b9ff04f62572c110
+    fingerprint: sha256:db22e8b3d88e1d95860e64f9be12ed7019d84d541517004a34442d12df7743c3
   - id: '1009912'
     number: '15'
     title: Feuerwehrzentrale Meine - Prüfstation für Gaswarnmessgeräte
@@ -1666,7 +2229,7 @@ meetings:
       reference: SGP/2026/0061
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001618&refresh=false&TOLFDNR=1009912
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?101--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001618&refresh=false&TOLFDNR=1009912
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?160--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001618&refresh=false&TOLFDNR=1009912
       title: Gaswarnmessgeräte
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1143322.pdf
       title: Sammeldokument
@@ -1674,7 +2237,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:24db4834d9696a835f9b1401bf326be4a2087916db796054a6962df6a1b63201
+    fingerprint: sha256:c853b8dfd28f51777a8b3168792705eead7dd13c7766912c1fbb660040301853
   - id: '1009913'
     number: '16'
     title: Feuerwehrzentrale Meine - Austausch des Atemschutzprüfstandes
@@ -1700,7 +2263,7 @@ meetings:
       reference: SGP/2026/0063
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001620&refresh=false&TOLFDNR=1009914
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?103--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001620&refresh=false&TOLFDNR=1009914
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?162--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001620&refresh=false&TOLFDNR=1009914
       title: Perm. Atemluftüberwachung
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1143328.pdf
       title: Sammeldokument
@@ -1708,7 +2271,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:045a7ed4414c0834b9bc79c33e524bba11b87abb535cc7081ad927bb94aedc1d
+    fingerprint: sha256:ffdeec67957c8e85d5ec28619674307cda9e63d0c68c1a169cc045649806da63
   - id: '1009915'
     number: '18'
     title: Feuerwehrzentrale Meine - Akkuprüfeinrichtung
@@ -1718,7 +2281,7 @@ meetings:
       reference: SGP/2026/0060
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001617&refresh=false&TOLFDNR=1009915
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?104--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001617&refresh=false&TOLFDNR=1009915
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?163--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001617&refresh=false&TOLFDNR=1009915
       title: HH2027-SG Funk-Akkuprüfeinrichtung
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1143319.pdf
       title: Sammeldokument
@@ -1726,7 +2289,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:52f43bfed408007575fa7af82bf5cdf94977d78752c8e799c225dc0d88bd8db2
+    fingerprint: sha256:35f6a899712cea22a996bd440163d7910036f1ec7d7defdfe26beef48a95ddbc
   - id: '1009878'
     number: '19'
     title: Feuerwehr Rötgesbüttel - Rollcontainer Wasserschaden
@@ -1736,9 +2299,9 @@ meetings:
       reference: SGP/2026/0058
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001615&refresh=false&TOLFDNR=1009878
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?105--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001615&refresh=false&TOLFDNR=1009878
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?164--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001615&refresh=false&TOLFDNR=1009878
       title: HH2027-Rötgesbüttel-Rollcontainer Wasser
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?105--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001615&refresh=false&TOLFDNR=1009878
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?164--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001615&refresh=false&TOLFDNR=1009878
       title: Angebot Rollcontainer
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1143313.pdf
       title: Sammeldokument
@@ -1746,7 +2309,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:dadb54ecc18f0399aaa19d32f0e8d5cb0d048d6e5695f355bc0a865dc3cda90a
+    fingerprint: sha256:4bb15ca80f74589d150859d95adf31a0bec6e2df028c6654f8d761b5e6b48e74
   - id: '1009864'
     number: '20'
     title: Feuerwehrhaus Meine - Anträge Holztor und Trennwand
@@ -1756,9 +2319,9 @@ meetings:
       reference: SGP/2026/0029
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001565&refresh=false&TOLFDNR=1009864
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?106--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001565&refresh=false&TOLFDNR=1009864
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?165--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001565&refresh=false&TOLFDNR=1009864
       title: FW Meine_Tor
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?106--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001565&refresh=false&TOLFDNR=1009864
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?165--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001565&refresh=false&TOLFDNR=1009864
       title: FW Meine_Trennwand
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1141163.pdf
       title: Sammeldokument
@@ -1766,7 +2329,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:25c696680bb2f1a751db8ec8757e3f12d65c6674bbc398427c2258b9fd7ef2cd
+    fingerprint: sha256:971aba46cc856a59285e157255164b2c52aaf36b01258acb1bb10df9c630e014
   - id: '1009911'
     number: '21'
     title: Feuerwehr Meine - Antrag Rollcontainer für Übungsanlage
@@ -1776,7 +2339,7 @@ meetings:
       reference: SGP/2026/0057
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001614&refresh=false&TOLFDNR=1009911
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?107--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001614&refresh=false&TOLFDNR=1009911
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?166--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001614&refresh=false&TOLFDNR=1009911
       title: 394 HH2027-SG Brandschutzerziehung-Rollcontainer
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1143310.pdf
       title: Sammeldokument
@@ -1784,7 +2347,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:32392a973fdfeaebb51ea1c94e6c701ae32c00341fe99b6ba81ad7f77a51bd3e
+    fingerprint: sha256:ae43966cf8ece98217273038bece6f89161c0220098b966fd19e58c2ea6ef6df
   - id: '1009863'
     number: '22'
     title: Feuerwehrhaus Schwülper - Antrag Pflasterung Parkplätze
@@ -1794,7 +2357,7 @@ meetings:
       reference: SGP/2026/0028
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001564&refresh=false&TOLFDNR=1009863
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?108--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001564&refresh=false&TOLFDNR=1009863
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?167--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001564&refresh=false&TOLFDNR=1009863
       title: Antrag Pflasterung
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1141160.pdf
       title: Sammeldokument
@@ -1802,7 +2365,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:d5d5ff0d5d16334d0f1b4bf9e7d56cc3e599e78709ca5723a76fe5b01ea24b11
+    fingerprint: sha256:4aa3f33eccfdfb8c0584f4796819e34a68f29d72fe1347287ce61c8bd0a306ba
   - id: '1009862'
     number: '23'
     title: 'Haushaltssatzung / Haushaltsplan 2027 - Stand: Entwurf'
@@ -1812,17 +2375,17 @@ meetings:
       reference: SGP/2026/0020-01
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001568&refresh=false&TOLFDNR=1009862
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?109--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009862
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?168--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009862
       title: Anlage 1 HhSatzung Entwurf 2027
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?109--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009862
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?168--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009862
       title: Anlage 2 HhEntwurf 2027 16.10.2026
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?109--anlagenHeaderPanel-attachmentsList-2-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009862
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?168--anlagenHeaderPanel-attachmentsList-2-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009862
       title: Anlage 3 NEM Hh 2027 HhEntwurf, Stand 22.10.2026
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?109--anlagenHeaderPanel-attachmentsList-3-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009862
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?168--anlagenHeaderPanel-attachmentsList-3-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009862
       title: Anlage 4 Nettoinvestitionen 2027 - 2030 Hh Entwurf 2027
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?109--anlagenHeaderPanel-attachmentsList-4-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009862
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?168--anlagenHeaderPanel-attachmentsList-4-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009862
       title: Anlage 5 Beteiligungsbericht 2025 Entwurf, Stand 23.10.26
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?109--anlagenHeaderPanel-attachmentsList-5-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009862
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?168--anlagenHeaderPanel-attachmentsList-5-attachment-link&VOLFDNR=1001568&refresh=false&TOLFDNR=1009862
       title: Anlage 6 Freiwillige Aufgaben HhEntwurf 2027
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1141565.pdf
       title: Sammeldokument
@@ -1830,7 +2393,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:77a17d27eb8297c8dae591f462d5af6ca5559a8e409115ea08cce55a24855ca8
+    fingerprint: sha256:7a654064c413023f9df753cbb05ed8c5bbb8b895a6093d97cc17ae9e92ed934f
 - id: '1000334'
   title: Sitzung des Jugend-, Senioren- und Sozialausschusses der Gemeinde Rötgesbüttel
   date: '2026-12-07'
@@ -1876,15 +2439,16 @@ meetings:
       reference: Rötg/2026/0019
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001404&refresh=false&TOLFDNR=1010126
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?114--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001404&refresh=false&TOLFDNR=1010126
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?173--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001404&refresh=false&TOLFDNR=1010126
       title: Anlage zur Vorlage-Nr. Rötg 2026 0019 (Einrichtung eines Bürgerbudgets)
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1130231.pdf
       title: Sammeldokument
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1147142.pdf
       title: Vorlage
-    matchedTopicIds: []
-    reviewStatus: new
-    fingerprint: sha256:2a6d8a8fbc82305385ce5f290d98f05517aca81948bd04d97a3d30b864f20df1
+    matchedTopicIds:
+    - roetgesbuettel-citizens-budget-proposal
+    reviewStatus: tracked
+    fingerprint: sha256:02b9e426ad1875b14f6a86427f429234a6fd277b87f0b97d55789c5cc3692f92
 - id: '1000336'
   title: Sitzung des Rates der Gemeinde Rötgesbüttel
   date: '2026-12-14'
@@ -1988,11 +2552,11 @@ meetings:
       reference: Rötg/2026/0024
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001728&refresh=false&TOLFDNR=1010429
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?124--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001728&refresh=false&TOLFDNR=1010429
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?183--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001728&refresh=false&TOLFDNR=1010429
       title: Anlage 1 zur Vorlage-Nr. Rötg 2026 0024 (SB über die Prüfung des Jahresabschlusses 2025 vom Fachbereich Rechnungsprüfung)
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?124--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001728&refresh=false&TOLFDNR=1010429
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?183--anlagenHeaderPanel-attachmentsList-1-attachment-link&VOLFDNR=1001728&refresh=false&TOLFDNR=1010429
       title: Anlage 2 zur Vorlage-Nr. Rötg 2026 0024 (Stellungnahme der BM zum Schlussbericht des Fachbereichs Rechnungsprüfung)
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?124--anlagenHeaderPanel-attachmentsList-2-attachment-link&VOLFDNR=1001728&refresh=false&TOLFDNR=1010429
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?183--anlagenHeaderPanel-attachmentsList-2-attachment-link&VOLFDNR=1001728&refresh=false&TOLFDNR=1010429
       title: Anlage 3 zur Vorlage-Nr. Rötg 2026 0024 (Korrigierte Kurzfassung der Schlussbilanz)
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1147356.pdf
       title: Sammeldokument
@@ -2000,7 +2564,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:a03895cd76d98aa3c899fb5c796f96df0e5f5a8a0b082ef7944177daa84480e1
+    fingerprint: sha256:999093d762fcce70b0667d9727bb431d0352af39ca4fc18e0b95b708f37607d5
   - id: '1010422'
     number: '11'
     title: Antrag auf Anbringen eines Werbebanners am Ballfangzaun Richtung B4
@@ -2010,7 +2574,7 @@ meetings:
       reference: Rötg/2026/0013
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001398&refresh=false&TOLFDNR=1010422
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?125--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001398&refresh=false&TOLFDNR=1010422
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?184--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001398&refresh=false&TOLFDNR=1010422
       title: Anlage zur Vorlage-Nr. Rötg 2026 0013 (Antrag auf Anbringen eines Werbebanners am Ballfangzaun Richtung B4)
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1130213.pdf
       title: Sammeldokument
@@ -2018,7 +2582,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:3f4d1bc8ae5b4cff23acd68f637da0485847ee87a45aa386481ad3fe1dfcab57
+    fingerprint: sha256:26b0880b2f60218e923ce77abf9b9bff8abc5e4ae6dd4690812bf681cc44aa1e
   - id: '1010420'
     number: '12'
     title: 'VfL Rötgesbüttel von 1908 e.V. hier: Antrag auf Erhöhung des Zuschusses für die Nebenkostenabrechnung'
@@ -2028,7 +2592,7 @@ meetings:
       reference: Rötg/2026/0011
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001396&refresh=false&TOLFDNR=1010420
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?126--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001396&refresh=false&TOLFDNR=1010420
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?185--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001396&refresh=false&TOLFDNR=1010420
       title: Anlage zur Vorlage-Nr. Rötg 2026 0011 (Antrag VfL auf Erhöhung des Zuschusses für die Nebenkostenabrechnung)
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1130207.pdf
       title: Sammeldokument
@@ -2036,7 +2600,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:b4b040e30b7c22603453c53cccc06a1cd08da9b5b26fe02a2d2e8c0517c035d1
+    fingerprint: sha256:e6f28d965d808d50bc66744753f4a5b6cd1f6a6a67cb7d95e0dfda09a903e56b
   - id: '1010421'
     number: '13'
     title: 'VfL Rötgesbüttel von 1908 e.V. hier: Antrag auf Bezuschussung einer zu installierenden vollautomatischen Versenkberegnungsanlage'
@@ -2046,7 +2610,7 @@ meetings:
       reference: Rötg/2026/0012
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001397&refresh=false&TOLFDNR=1010421
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?127--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001397&refresh=false&TOLFDNR=1010421
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?186--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001397&refresh=false&TOLFDNR=1010421
       title: Anlage zur Vorlage-Nr. Rötg 2026 0012 (Antrag VfL auf Bezuschussung einer zu installierenden vollautomatischen Versenkberegnungsanlage)
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1130210.pdf
       title: Sammeldokument
@@ -2054,7 +2618,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:7ae1a4d1c356de8829e0a4920aa8ebbddea38c7f901c3e3fbc96e9420dd16b9f
+    fingerprint: sha256:876615c73e4e57a1ff72ae94b23ef4fb172a25c71e8cc2c9f59d36ab635e3647
   - id: '1010425'
     number: '14'
     title: 'VfL Rötgesbüttel von 1908 e.V. hier: Antrag Reparatur bzw. Erneuerung des Ballfangzaunes'
@@ -2064,7 +2628,7 @@ meetings:
       reference: Rötg/2026/0017
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001402&refresh=false&TOLFDNR=1010425
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?128--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001402&refresh=false&TOLFDNR=1010425
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?187--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001402&refresh=false&TOLFDNR=1010425
       title: Anlage zur Vorlage-Nr. Rötg 2026 0017 (Reparatur bzw. Erneuerung Ballfangzaun)
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1130225.pdf
       title: Sammeldokument
@@ -2072,7 +2636,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:27cc276da165d60520028542d903d38fd71b2df5f9587f5f3f1a45af26081189
+    fingerprint: sha256:eb8621b4cdbc527e0f88d1f16f49b062ade84dc82f601bd48ed7196f54dcd1fd
   - id: '1010423'
     number: '15'
     title: Neubau einer Calisthenics-Anlage, einer Boulebahn und eines Pavillons
@@ -2082,7 +2646,7 @@ meetings:
       reference: Rötg/2026/0015
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001400&refresh=false&TOLFDNR=1010423
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?129--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001400&refresh=false&TOLFDNR=1010423
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?188--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001400&refresh=false&TOLFDNR=1010423
       title: Anlage zur Vorlage-Nr. Rötg 2026 0015 (Neubau einer Calisthenics-Anlage, Boulebahn, Pavillons)
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1130219.pdf
       title: Sammeldokument
@@ -2091,7 +2655,7 @@ meetings:
     matchedTopicIds:
     - calisthenics-boules-area
     reviewStatus: tracked
-    fingerprint: sha256:eb932c00a8775a387246fcd9a18087e3d054716f8e0377af88be765e12ee2f10
+    fingerprint: sha256:2b6bb19ed37594e3fd097b715f18ec2824630dcc373774ba1176f5a623cf0d15
   - id: '1010426'
     number: '16'
     title: Einrichung eines Bürgerbudgets (Antrag der Fraktion W.i.R.)
@@ -2101,15 +2665,16 @@ meetings:
       reference: Rötg/2026/0019
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001404&refresh=false&TOLFDNR=1010426
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?130--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001404&refresh=false&TOLFDNR=1010426
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?189--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001404&refresh=false&TOLFDNR=1010426
       title: Anlage zur Vorlage-Nr. Rötg 2026 0019 (Einrichtung eines Bürgerbudgets)
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1130231.pdf
       title: Sammeldokument
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1147142.pdf
       title: Vorlage
-    matchedTopicIds: []
-    reviewStatus: new
-    fingerprint: sha256:a1644266b8b58c08d4fe8da18978e60d5ab756f50728ac9520a62b255d1c236c
+    matchedTopicIds:
+    - roetgesbuettel-citizens-budget-proposal
+    reviewStatus: tracked
+    fingerprint: sha256:ea15d646ab5e8a86ebc5198e19a828a4e476698ef38553b5006c3b601125b061
   - id: '1010430'
     number: '17'
     title: Straßenbeleuchtung B4 (Antrag der Fraktion W.i.R.)
@@ -2119,7 +2684,7 @@ meetings:
       reference: Rötg/2026/0025
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001730&refresh=false&TOLFDNR=1010430
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?131--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001730&refresh=false&TOLFDNR=1010430
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?190--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001730&refresh=false&TOLFDNR=1010430
       title: Anlage zur Vorlage-Nr. Rötg 2026 0025 (Straßenbeleuchtung B4)
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1147495.pdf
       title: Sammeldokument
@@ -2127,7 +2692,7 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:87754459b8706ac460756be8c40a887a289da18761cefa8be1139a2231b8f0d4
+    fingerprint: sha256:5e5477a857eed17c6989186c8ad6bb0ce302305001bb23a4103ee6e0a8e9ae7d
   - id: '1010431'
     number: '18'
     title: Sicherheit Spielplätze (Antrag der Fraktion W.i.R.)
@@ -2137,7 +2702,7 @@ meetings:
       reference: Rötg/2026/0026
       url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001731&refresh=false&TOLFDNR=1010431
     documents:
-    - url: https://www.papenteich.sitzung-online.de/public/vo020?132--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001731&refresh=false&TOLFDNR=1010431
+    - url: https://www.papenteich.sitzung-online.de/public/vo020?191--anlagenHeaderPanel-attachmentsList-0-attachment-link&VOLFDNR=1001731&refresh=false&TOLFDNR=1010431
       title: Anlage zur Vorlage-Nr. Rötg 2026 0026 (Sicherheit Spielplätze)
     - url: https://www.papenteich.sitzung-online.de/public/wicket/resource/org.apache.wicket.Application/doc1147509.pdf
       title: Sammeldokument
@@ -2145,4 +2710,4 @@ meetings:
       title: Vorlage
     matchedTopicIds: []
     reviewStatus: new
-    fingerprint: sha256:aeeed5b74ecab3a7f0523f8f346217b3e4c991e655db68280e4f598048794286
+    fingerprint: sha256:12edaca04eff1e94c7e30b94796b4cbb25680159013532f34c2f33f1dc92ab51

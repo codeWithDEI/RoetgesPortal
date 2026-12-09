@@ -11,11 +11,16 @@
     ],
     "dates": {
       "createdAt": "2025-11-25",
-      "lastVerifiedAt": "2026-09-12",
-      "updatedAt": "2026-09-12"
+      "lastVerifiedAt": "2026-12-09",
+      "updatedAt": "2026-12-09"
     },
-    "description": "Der Schulausschuss nahm die aktualisierte Planung für 2025 bis 2031 zur\nKenntnis. Für die Grundschule Rötgesbüttel und die Margret-und-Rolf-\nRettich-Schule in Vordorf werden die Raumkapazitäten im gesamten\nBetrachtungszeitraum als ausreichend bewertet.\n\nSamtgemeindeweit werden ab 2028 überwiegend sinkende Grundschülerzahlen\nerwartet. Für die Oberschule Papenteich beschreibt die Vorlage eine leicht\nsteigende Tendenz und einen zusätzlichen Raumbedarf von einem\nUnterrichtsraum, der innerhalb des Bestands gelöst werden könne.\n",
+    "description": "Der Schulausschuss nahm die Planung für 2025 bis 2031 im November 2025\nzur Kenntnis. Die nächste Fortschreibung mit dem Zeitraum 2026 bis 2032\nstand am 1. Dezember 2026 unter TOP 4 auf seiner öffentlichen Tagesordnung.\nDie Vorlage schlägt eine Kenntnisnahme vor. Das Beratungsergebnis ist\naus den verlinkten Dezember-Unterlagen noch nicht ersichtlich.\n\nLaut neuer Prognose rechnet die Verwaltung in Rötgesbüttel bis 2031\nmit zwei Klassen je Jahrgang. Für den ersten Jahrgang 2032 erwartet sie\neine Klasse. Für die Grundschulen insgesamt zeichnet sich ab 2028 im\nMittel ein Rückgang der Schülerzahlen ab. Bei der Oberschule nennt die\nVorlage als mögliche Lösung für den zusätzlichen Raumbedarf die Umnutzung\neines vorhandenen Raums.\n",
     "id": "school-development-plan-2025-2031",
+    "latestActivity": {
+      "date": "2026-11-19",
+      "sourceUrl": "https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001558&refresh=false&TOLFDNR=1009722",
+      "summary": "Die Verwaltung dokumentierte in ihrer Vorlage die fortgeschriebene Prognose für die Schuljahre bis 2032.\n"
+    },
     "latestDecision": {
       "body": "Schulausschuss der Samtgemeinde Papenteich",
       "date": "2025-11-25",
@@ -58,16 +63,22 @@
         "sourceType": "minutes",
         "title": "Protokollauszug vom 25. November 2025",
         "url": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1002474&SILFDNR=1948"
+      },
+      {
+        "accessedAt": "2026-12-09",
+        "sourceType": "planningDocument",
+        "title": "Vorlage SGP/2026/0025 mit Bericht zur Schulentwicklungsplanung 2026 bis 2032 (Schulausschuss, 1. Dezember, TOP 4)",
+        "url": "https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001558&refresh=false&TOLFDNR=1009722"
       }
     ],
     "status": "active",
     "statusBasis": {
       "scope": "topic",
-      "sourceUrl": "https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1000172&refresh=false&TOLFDNR=1002474",
-      "summary": "Die fortgeschriebene Planung wurde veröffentlicht und deckt den laufenden Betrachtungszeitraum 2025 bis 2031 ab.\n"
+      "sourceUrl": "https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001558&refresh=false&TOLFDNR=1009722",
+      "summary": "Die Samtgemeinde veröffentlicht regelmäßig Prognosen zur Schulentwicklung. Die Fortschreibung für 2026 bis 2032 liegt als Vorlage mit Planungsbericht vor.\n"
     },
-    "summary": "Die fortgeschriebene Schulentwicklungsplanung erwartet für Rötgesbüttel im Betrachtungszeitraum ausreichende Räume und beschreibt die Entwicklung der Schülerzahlen in der gesamten Samtgemeinde.\n",
-    "title": "Schulentwicklungsplanung 2025 bis 2031",
+    "summary": "Die veröffentlichte Fortschreibung für 2026 bis 2032 erwartet für die Grundschule Rötgesbüttel weiterhin ausreichend Räume. Für die Oberschule beschreibt sie möglichen zusätzlichen Raumbedarf im Jahr 2028.\n",
+    "title": "Schulentwicklungsplanung im Papenteich",
     "visibility": "published"
   }
 }

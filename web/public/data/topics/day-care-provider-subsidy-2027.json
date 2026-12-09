@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 3,
+  "topic": {
+    "areas": [
+      "joint-municipality-papenteich"
+    ],
+    "categories": [
+      "childcare",
+      "grants",
+      "finance"
+    ],
+    "dates": {
+      "createdAt": "2026-12-09",
+      "lastVerifiedAt": "2026-12-09",
+      "updatedAt": "2026-12-09"
+    },
+    "description": "Die Vorlage für 2027 geht auf einen neuen Antrag des Vereins zurück.\nDer Samtgemeinderat hatte im Januar 2026 über einen Antrag für das\nHaushaltsjahr 2026 entschieden und diesen abgelehnt.\n\nFür den neuen Antrag nennt die öffentliche Vorlage die Vorberatung\nam 2. Dezember unter TOP 6. Eine Empfehlung des Fachausschusses oder\neine Entscheidung über den Zuschuss 2027 ist in den verlinkten\nUnterlagen noch nicht belegt.\n",
+    "id": "day-care-provider-subsidy-2027",
+    "latestActivity": {
+      "date": "2026-10-30",
+      "sourceUrl": "https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001665&refresh=false&TOLFDNR=1010046",
+      "summary": "Der Verein beantragte laut Verwaltungsvorlage mit Schreiben vom 30. Oktober einen Zuschuss zur Qualitätssicherung in der Kindertagespflege.\n"
+    },
+    "locations": [],
+    "milestones": [
+      {
+        "date": "2027-01-26",
+        "status": "planned",
+        "title": "Beratung des Zuschusses im Samtgemeinderat vorgesehen"
+      }
+    ],
+    "organizations": [
+      "joint-municipality-papenteich",
+      "tageseltern-im-papenteich"
+    ],
+    "positions": [],
+    "relevantAreaIds": [
+      "joint-municipality-papenteich",
+      "municipality-adenbuettel",
+      "municipality-didderse",
+      "municipality-meine",
+      "municipality-roetgesbuettel",
+      "municipality-schwuelper",
+      "municipality-vordorf"
+    ],
+    "sources": [
+      {
+        "accessedAt": "2026-12-09",
+        "sourceType": "proposal",
+        "title": "Vorlage SGP/2026/0069 mit Zuschussantrag (Ausschuss für Jugend, Senioren und Integration, 2. Dezember 2026, TOP 6)",
+        "url": "https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001665&refresh=false&TOLFDNR=1010046"
+      },
+      {
+        "accessedAt": "2026-12-09",
+        "sourceType": "resolution",
+        "title": "Öffentlicher Beschlussauszug des Samtgemeinderats vom 13. Januar 2026 zum Antrag für 2026",
+        "url": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1003839&SILFDNR=1954"
+      }
+    ],
+    "status": "committee",
+    "statusBasis": {
+      "scope": "proposal",
+      "sourceUrl": "https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001665&refresh=false&TOLFDNR=1010046",
+      "summary": "Die neue Vorlage stand am 2. Dezember 2026 zur Vorberatung im Ausschuss für Jugend, Senioren und Integration an. Sie nennt den 26. Januar 2027 als vorgesehenen Termin im Samtgemeinderat.\n"
+    },
+    "summary": "Für 2027 schlägt die Verwaltung einen freiwilligen Zuschuss von 100 Euro je betreutem Kind aus dem Papenteich vor. Die Vorlage nennt dafür insgesamt 4.100 Euro.\n",
+    "title": "Antrag auf einen Zuschuss für den Verein Tageseltern im Papenteich 2027",
+    "visibility": "published"
+  }
+}

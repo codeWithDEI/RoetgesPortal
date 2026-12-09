@@ -11,11 +11,16 @@
     ],
     "dates": {
       "createdAt": "2025-11-25",
-      "lastVerifiedAt": "2026-09-17",
-      "updatedAt": "2026-09-17"
+      "lastVerifiedAt": "2026-12-09",
+      "updatedAt": "2026-12-09"
     },
-    "description": "Die Samtgemeinde will Projekte für den Digitalpakt 2.0 vorbereiten und sich\nwie beim ersten Digitalpakt extern bei Konzeption, Leistungsverzeichnissen\nund Ausschreibungen unterstützen lassen.\n\nDer Samtgemeinderat beschloss am 13. Januar 2026 einstimmig, dafür\n30.000 Euro Planungskosten in den Haushalt 2026 aufzunehmen. Konkrete\nFörderprojekte und Bewilligungen sind damit noch nicht festgelegt.\n",
+    "description": "Die Samtgemeinde will Projekte für den Digitalpakt 2.0 vorbereiten und sich\nwie beim ersten Digitalpakt extern bei Konzeption, Leistungsverzeichnissen\nund Ausschreibungen unterstützen lassen.\n\nDer Samtgemeinderat beschloss am 13. Januar 2026 einstimmig, dafür\n30.000 Euro Planungskosten in den Haushalt 2026 aufzunehmen. Konkrete\nFörderprojekte und Bewilligungen sind damit noch nicht festgelegt.\n\nDie Vorlage vom 19. November berichtet von der Bestandsaufnahme und\nnennt Tablets, Präsentationstechnik sowie ergänzende Ausstattung,\nSoftware und Fortbildung als mögliche Schwerpunkte. Sie schlägt vor,\ndas Gutachten zur Kenntnis zu nehmen. Die Vorlage stand am 1. Dezember\nunter TOP 5 auf der Tagesordnung des Schulausschusses. Ein Ergebnis\ndieser Beratung ist durch die verlinkten Unterlagen noch nicht belegt.\n",
     "id": "digital-pact-2-planning",
+    "latestActivity": {
+      "date": "2026-11-19",
+      "sourceUrl": "https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001627&refresh=false&TOLFDNR=1009989",
+      "summary": "Die Verwaltung dokumentierte in ihrer Vorlage die technische Bestandsaufnahme an den sechs Schulen der Samtgemeinde.\n"
+    },
     "latestDecision": {
       "body": "Samtgemeinderat Papenteich",
       "date": "2026-01-13",
@@ -34,6 +39,11 @@
         "date": "2026-01-13",
         "status": "reached",
         "title": "Samtgemeinderat stellt Planungskosten bereit"
+      },
+      {
+        "date": "2026-11-19",
+        "status": "reached",
+        "title": "Verwaltung dokumentiert die technische Bestandsaufnahme"
       }
     ],
     "organizations": [
@@ -63,15 +73,21 @@
         "sourceType": "resolution",
         "title": "Beschlussauszug vom 13. Januar 2026",
         "url": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1003864&SILFDNR=1954"
+      },
+      {
+        "accessedAt": "2026-12-09",
+        "sourceType": "proposal",
+        "title": "Vorlage SGP/2026/0065 vom 19. November 2026 (Schulausschuss, 1. Dezember, TOP 5)",
+        "url": "https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001627&refresh=false&TOLFDNR=1009989"
       }
     ],
-    "status": "decided",
+    "status": "implementation",
     "statusBasis": {
       "scope": "topic",
-      "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1003864&SILFDNR=1954",
-      "summary": "Beschlossen ist ein Planungsbudget von 30.000 Euro. Eine bereits begonnene externe Planung geht aus den verlinkten Quellen nicht hervor.\n"
+      "sourceUrl": "https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001627&refresh=false&TOLFDNR=1009989",
+      "summary": "Die Vorlage vom 19. November dokumentiert die durchgeführte technische Bestandsaufnahme mit externer Beteiligung. Damit läuft die Vorbereitung konkreter Maßnahmen.\n"
     },
-    "summary": "Für die Vorbereitung von Digitalisierungsprojekten an den Schulen wurden 30.000 Euro Planungskosten in den Haushalt 2026 aufgenommen.\n",
+    "summary": "Laut Verwaltungsvorlage wurde die digitale Ausstattung aller sechs Schulen der Samtgemeinde mit einem externen Beratungsunternehmen erfasst. Die Bestandsaufnahme soll als Grundlage für Vorschläge zum Digitalpakt 2.0 dienen.\n",
     "title": "Vorbereitung auf den Digitalpakt 2.0",
     "visibility": "published"
   }

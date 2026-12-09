@@ -1,9 +1,136 @@
 {
   "coverage": {
-    "publishedTopics": 49,
-    "topicsWithLatestActivity": 21
+    "publishedTopics": 52,
+    "topicsWithLatestActivity": 27
   },
   "items": [
+    {
+      "areas": [
+        "municipality-roetgesbuettel"
+      ],
+      "categories": [
+        "participation",
+        "finance"
+      ],
+      "dates": {
+        "createdAt": "2026-12-09",
+        "lastVerifiedAt": "2026-12-09",
+        "updatedAt": "2026-12-09"
+      },
+      "detail": "topics/roetgesbuettel-citizens-budget-proposal.json",
+      "id": "roetgesbuettel-citizens-budget-proposal",
+      "latestActivity": {
+        "date": "2026-12-03",
+        "sourceUrl": "https://www.roetgesbuettel.de/Service/Bekanntmachung-Sitzung-Rat-am-14-12-2026.php?object=tx,3985.224.1",
+        "summary": "Die Gemeinde kündigte den Antrag auf ein Bürgerbudget als Tagesordnungspunkt für die Ratssitzung am 14. Dezember an.\n"
+      },
+      "organizations": [
+        "municipality-roetgesbuettel"
+      ],
+      "path": "/themen/roetgesbuettel-citizens-budget-proposal",
+      "relevantAreaIds": [
+        "joint-municipality-papenteich",
+        "municipality-roetgesbuettel"
+      ],
+      "status": "council",
+      "summary": "Die W.i.R.-Fraktion beantragt ein Bürgerbudget von 7.500 Euro für das Haushaltsjahr 2026. Der Antrag steht am 14. Dezember auf der Tagesordnung des Gemeinderats.",
+      "title": "Antrag auf ein Bürgerbudget für Rötgesbüttel",
+      "upcomingMilestone": {
+        "date": "2026-12-14",
+        "status": "planned",
+        "title": "Beratung des Antrags im Gemeinderat angekündigt"
+      }
+    },
+    {
+      "areas": [
+        "joint-municipality-papenteich"
+      ],
+      "categories": [
+        "schools",
+        "digitalization",
+        "finance"
+      ],
+      "dates": {
+        "createdAt": "2025-11-25",
+        "lastVerifiedAt": "2026-12-09",
+        "updatedAt": "2026-12-09"
+      },
+      "detail": "topics/digital-pact-2-planning.json",
+      "id": "digital-pact-2-planning",
+      "latestActivity": {
+        "date": "2026-11-19",
+        "sourceUrl": "https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001627&refresh=false&TOLFDNR=1009989",
+        "summary": "Die Verwaltung dokumentierte in ihrer Vorlage die technische Bestandsaufnahme an den sechs Schulen der Samtgemeinde.\n"
+      },
+      "latestDecision": {
+        "body": "Samtgemeinderat Papenteich",
+        "date": "2026-01-13",
+        "outcome": "adopted",
+        "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1003864&SILFDNR=1954",
+        "summary": "Der Samtgemeinderat beschloss 30.000 Euro Planungskosten für den Digitalpakt 2.0 im Haushalt 2026.\n"
+      },
+      "organizations": [
+        "joint-municipality-papenteich"
+      ],
+      "path": "/themen/digital-pact-2-planning",
+      "relevantAreaIds": [
+        "joint-municipality-papenteich",
+        "municipality-adenbuettel",
+        "municipality-didderse",
+        "municipality-meine",
+        "municipality-roetgesbuettel",
+        "municipality-schwuelper",
+        "municipality-vordorf"
+      ],
+      "status": "implementation",
+      "summary": "Laut Verwaltungsvorlage wurde die digitale Ausstattung aller sechs Schulen der Samtgemeinde mit einem externen Beratungsunternehmen erfasst. Die Bestandsaufnahme soll als Grundlage für Vorschläge zum Digitalpakt 2.0 dienen.",
+      "title": "Vorbereitung auf den Digitalpakt 2.0"
+    },
+    {
+      "areas": [
+        "joint-municipality-papenteich"
+      ],
+      "categories": [
+        "schools",
+        "strategic-planning",
+        "public-facilities"
+      ],
+      "dates": {
+        "createdAt": "2025-11-25",
+        "lastVerifiedAt": "2026-12-09",
+        "updatedAt": "2026-12-09"
+      },
+      "detail": "topics/school-development-plan-2025-2031.json",
+      "id": "school-development-plan-2025-2031",
+      "latestActivity": {
+        "date": "2026-11-19",
+        "sourceUrl": "https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001558&refresh=false&TOLFDNR=1009722",
+        "summary": "Die Verwaltung dokumentierte in ihrer Vorlage die fortgeschriebene Prognose für die Schuljahre bis 2032.\n"
+      },
+      "latestDecision": {
+        "body": "Schulausschuss der Samtgemeinde Papenteich",
+        "date": "2025-11-25",
+        "outcome": "noted",
+        "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1002474&SILFDNR=1948",
+        "summary": "Der Schulausschuss nahm die Fortschreibung ohne Abstimmung zur Kenntnis.\n"
+      },
+      "organizations": [
+        "joint-municipality-papenteich"
+      ],
+      "path": "/themen/school-development-plan-2025-2031",
+      "relevantAreaIds": [
+        "joint-municipality-papenteich",
+        "municipality-adenbuettel",
+        "municipality-didderse",
+        "municipality-meine",
+        "municipality-roetgesbuettel",
+        "municipality-schwuelper",
+        "municipality-vordorf"
+      ],
+      "status": "active",
+      "summary": "Die veröffentlichte Fortschreibung für 2026 bis 2032 erwartet für die Grundschule Rötgesbüttel weiterhin ausreichend Räume. Für die Oberschule beschreibt sie möglichen zusätzlichen Raumbedarf im Jahr 2028.",
+      "title": "Schulentwicklungsplanung im Papenteich"
+    },
     {
       "areas": [
         "joint-municipality-papenteich"
@@ -51,6 +178,50 @@
     },
     {
       "areas": [
+        "joint-municipality-papenteich"
+      ],
+      "categories": [
+        "childcare",
+        "grants",
+        "finance"
+      ],
+      "dates": {
+        "createdAt": "2026-12-09",
+        "lastVerifiedAt": "2026-12-09",
+        "updatedAt": "2026-12-09"
+      },
+      "detail": "topics/day-care-provider-subsidy-2027.json",
+      "id": "day-care-provider-subsidy-2027",
+      "latestActivity": {
+        "date": "2026-10-30",
+        "sourceUrl": "https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001665&refresh=false&TOLFDNR=1010046",
+        "summary": "Der Verein beantragte laut Verwaltungsvorlage mit Schreiben vom 30. Oktober einen Zuschuss zur Qualitätssicherung in der Kindertagespflege.\n"
+      },
+      "organizations": [
+        "joint-municipality-papenteich",
+        "tageseltern-im-papenteich"
+      ],
+      "path": "/themen/day-care-provider-subsidy-2027",
+      "relevantAreaIds": [
+        "joint-municipality-papenteich",
+        "municipality-adenbuettel",
+        "municipality-didderse",
+        "municipality-meine",
+        "municipality-roetgesbuettel",
+        "municipality-schwuelper",
+        "municipality-vordorf"
+      ],
+      "status": "committee",
+      "summary": "Für 2027 schlägt die Verwaltung einen freiwilligen Zuschuss von 100 Euro je betreutem Kind aus dem Papenteich vor. Die Vorlage nennt dafür insgesamt 4.100 Euro.",
+      "title": "Antrag auf einen Zuschuss für den Verein Tageseltern im Papenteich 2027",
+      "upcomingMilestone": {
+        "date": "2027-01-26",
+        "status": "planned",
+        "title": "Beratung des Zuschusses im Samtgemeinderat vorgesehen"
+      }
+    },
+    {
+      "areas": [
         "municipality-roetgesbuettel"
       ],
       "categories": [
@@ -81,6 +252,90 @@
       "status": "committee",
       "summary": "Die Gemeindevorlage sieht zwischen Tennisanlage und öffentlichem Spielplatz eine Calisthenics-Anlage, eine Boulebahn und einen Pavillon vor. Laut Vorlage wurde ein Zuschuss mündlich zugesagt. Die schriftliche Zusage stand zum Zeitpunkt der Vorlage noch aus.",
       "title": "Geplante Calisthenics-Anlage, Boulebahn und Pavillon"
+    },
+    {
+      "areas": [
+        "municipality-roetgesbuettel"
+      ],
+      "categories": [
+        "urban-planning",
+        "housing",
+        "environment"
+      ],
+      "dates": {
+        "createdAt": "2026-06-01",
+        "lastVerifiedAt": "2026-12-09",
+        "updatedAt": "2026-12-09"
+      },
+      "detail": "topics/aukenroth-residential-development.json",
+      "id": "aukenroth-residential-development",
+      "latestActivity": {
+        "date": "2026-10-14",
+        "sourceUrl": "https://www.papenteich.de/loadDocument.phtml?FID=3716.2019.1&Ext=PDF",
+        "summary": "Die Samtgemeinde machte per Aushang den Zeitraum für die frühzeitige Beteiligung zur 13. Änderung des Flächennutzungsplans bekannt.\n"
+      },
+      "latestDecision": {
+        "body": "Samtgemeindeausschuss Papenteich",
+        "date": "2026-09-29",
+        "outcome": "adopted",
+        "sourceUrl": "https://www.papenteich.de/loadDocument.phtml?FID=3716.2019.1&Ext=PDF",
+        "summary": "Laut öffentlicher Bekanntmachung beschloss der Samtgemeindeausschuss die Aufstellung der 13. Änderung des Flächennutzungsplans für das Wohngebiet.\n"
+      },
+      "organizations": [
+        "municipality-roetgesbuettel",
+        "joint-municipality-papenteich"
+      ],
+      "path": "/themen/aukenroth-residential-development",
+      "relevantAreaIds": [
+        "joint-municipality-papenteich",
+        "municipality-roetgesbuettel"
+      ],
+      "status": "consultation",
+      "summary": "Die Samtgemeinde hat die Unterlagen zur Änderung des Flächennutzungsplans für Aukenroth veröffentlicht. Die Bekanntmachung nennt den 22. Oktober bis 22. November 2026 für die frühzeitige Öffentlichkeitsbeteiligung.",
+      "title": "Wohngebiet Aukenroth"
+    },
+    {
+      "areas": [
+        "municipality-meine",
+        "municipality-roetgesbuettel",
+        "municipality-schwuelper"
+      ],
+      "categories": [
+        "finance",
+        "fire-protection"
+      ],
+      "dates": {
+        "createdAt": "2026-12-09",
+        "lastVerifiedAt": "2026-12-09",
+        "updatedAt": "2026-12-09"
+      },
+      "detail": "topics/abbesbuettel-fire-station-additional-funding.json",
+      "id": "abbesbuettel-fire-station-additional-funding",
+      "latestActivity": {
+        "date": "2026-10-07",
+        "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008978&SILFDNR=1000130",
+        "summary": "Der Samtgemeinderat beschloss die Finanzierung der Mehrkosten unter Einbeziehung von Haushaltsmitteln für das Feuerwehrhaus Rötgesbüttel.\n"
+      },
+      "latestDecision": {
+        "body": "Samtgemeinderat Papenteich",
+        "date": "2026-10-07",
+        "outcome": "adopted",
+        "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008978&SILFDNR=1000130",
+        "summary": "Der Rat stimmte der Deckung von 142.700 Euro und der Reduzierung des Rötgesbütteler Haushaltsrests um 175.000 Euro einstimmig zu.\n"
+      },
+      "organizations": [
+        "joint-municipality-papenteich"
+      ],
+      "path": "/themen/abbesbuettel-fire-station-additional-funding",
+      "relevantAreaIds": [
+        "joint-municipality-papenteich",
+        "municipality-meine",
+        "municipality-roetgesbuettel",
+        "municipality-schwuelper"
+      ],
+      "status": "decided",
+      "summary": "Der Samtgemeinderat hat am 7. Oktober 2026 beschlossen, Mehrkosten von 142.700 Euro für den Neubau aus Haushaltsmitteln anderer Feuerwehrprojekte zu decken. Für den Neubau in Rötgesbüttel sollen übertragene Haushaltsmittel im Jahresabschluss 2026 um 175.000 Euro reduziert werden.",
+      "title": "Finanzierung der Mehrkosten für das Feuerwehrhaus Abbesbüttel"
     },
     {
       "areas": [
@@ -209,47 +464,6 @@
       "status": "completed",
       "summary": "Die Samtgemeinde meldet Ines Kielhorn als Gewinnerin der Stichwahl vom 27. September 2026. Sie setzte sich gegen Brigitte Brinkmann durch.",
       "title": "Ergebnis der Stichwahl zur Samtgemeindebürgermeisterin 2026"
-    },
-    {
-      "areas": [
-        "municipality-roetgesbuettel"
-      ],
-      "categories": [
-        "urban-planning",
-        "housing",
-        "environment"
-      ],
-      "dates": {
-        "createdAt": "2026-06-01",
-        "lastVerifiedAt": "2026-10-10",
-        "updatedAt": "2026-10-10"
-      },
-      "detail": "topics/aukenroth-residential-development.json",
-      "id": "aukenroth-residential-development",
-      "latestActivity": {
-        "date": "2026-09-22",
-        "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008668&SILFDNR=1000417",
-        "summary": "Der Rat beschloss den nächsten Beteiligungsschritt und ergänzte den Entwurf um die Möglichkeit von Mehrfamilienhäusern mit bis zu vier Mietparteien. Ein rechtskräftiger Bebauungsplan ist damit nicht belegt.\n"
-      },
-      "latestDecision": {
-        "body": "Rat der Gemeinde Rötgesbüttel",
-        "date": "2026-09-22",
-        "outcome": "adopted",
-        "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008668&SILFDNR=1000417",
-        "summary": "Der Rat beschloss die Behandlung der Anregungen, die gleichzeitige Beteiligung von Öffentlichkeit und Behörden sowie die Möglichkeit von Mehrfamilienhäusern mit bis zu vier Mietparteien. Der Gesamtbeschluss wurde mit fünf Ja-Stimmen, drei Nein-Stimmen und zwei Enthaltungen angenommen.\n"
-      },
-      "organizations": [
-        "municipality-roetgesbuettel",
-        "joint-municipality-papenteich"
-      ],
-      "path": "/themen/aukenroth-residential-development",
-      "relevantAreaIds": [
-        "joint-municipality-papenteich",
-        "municipality-roetgesbuettel"
-      ],
-      "status": "council",
-      "summary": "Der Rat hat am 22. September die weitere Beteiligung zu Aukenroth beschlossen. Der Entwurf soll auch Mehrfamilienhäuser mit bis zu vier Mietparteien ermöglichen. Ein Auslegungszeitraum ist noch nicht belegt.",
-      "title": "Wohngebiet Aukenroth"
     },
     {
       "areas": [
@@ -588,6 +802,51 @@
       "status": "completed",
       "summary": "Laut Bürgermeisterbericht vom 22. September 2026 sind die Bauarbeiten am Sandkamp beendet. Die Endabnahme fand dem Bericht zufolge am 11. September statt.",
       "title": "Erneuerung der Trinkwasserleitung am Sandkamp"
+    },
+    {
+      "areas": [
+        "joint-municipality-papenteich"
+      ],
+      "categories": [
+        "public-facilities",
+        "construction",
+        "strategic-planning"
+      ],
+      "dates": {
+        "createdAt": "2026-08-17",
+        "lastVerifiedAt": "2026-12-09",
+        "updatedAt": "2026-12-09"
+      },
+      "detail": "topics/papenteich-town-hall-feasibility-study.json",
+      "id": "papenteich-town-hall-feasibility-study",
+      "latestActivity": {
+        "date": "2026-08-17",
+        "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008064&SILFDNR=1000427",
+        "summary": "Das Architekturbüro stellte seine Variantenstudie im Bauausschuss vor."
+      },
+      "latestDecision": {
+        "body": "Bauausschuss der Samtgemeinde Papenteich",
+        "date": "2026-08-17",
+        "outcome": "noted",
+        "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008064&SILFDNR=1000427",
+        "summary": "Der Bauausschuss nahm die vorgelegte Machbarkeitsstudie zur Kenntnis."
+      },
+      "organizations": [
+        "joint-municipality-papenteich"
+      ],
+      "path": "/themen/papenteich-town-hall-feasibility-study",
+      "relevantAreaIds": [
+        "joint-municipality-papenteich",
+        "municipality-adenbuettel",
+        "municipality-didderse",
+        "municipality-meine",
+        "municipality-roetgesbuettel",
+        "municipality-schwuelper",
+        "municipality-vordorf"
+      ],
+      "status": "completed",
+      "summary": "Der Bauausschuss hat die Machbarkeitsstudie zum Rathaus am 17. August 2026 zur Kenntnis genommen. Das Architekturbüro empfahl den Umbau und die Erweiterung des bestehenden Rathauses.",
+      "title": "Machbarkeitsstudie vom August 2026 zum Rathaus der Samtgemeinde"
     },
     {
       "areas": [
