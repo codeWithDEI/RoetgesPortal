@@ -62,6 +62,140 @@
   "items": [
     {
       "areas": [
+        "municipality-adenbuettel"
+      ],
+      "categories": [
+        "schools",
+        "public-facilities",
+        "construction"
+      ],
+      "dates": {
+        "createdAt": "2026-08-31",
+        "lastVerifiedAt": "2026-12-09",
+        "updatedAt": "2026-12-09"
+      },
+      "detail": "../../topics/adenbuettel-primary-school-extension.json",
+      "id": "adenbuettel-primary-school-extension",
+      "latestActivity": {
+        "date": "2026-10-07",
+        "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008977&SILFDNR=1000130",
+        "summary": "Der Samtgemeinderat stimmte der geänderten Genehmigungsplanung zu."
+      },
+      "latestDecision": {
+        "body": "Samtgemeinderat Papenteich",
+        "date": "2026-10-07",
+        "outcome": "adopted",
+        "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008977&SILFDNR=1000130",
+        "summary": "Der Rat beschloss die Genehmigungsplanung mit einer Kostenschätzung von 762.000 Euro und bestätigte die Änderungen am Mensaentwurf.\n"
+      },
+      "organizations": [
+        "joint-municipality-papenteich"
+      ],
+      "relevantAreaIds": [
+        "joint-municipality-papenteich",
+        "municipality-adenbuettel"
+      ],
+      "status": "decided",
+      "summary": "Der Samtgemeinderat hat den geänderten Entwurf für einen neuen Unterrichtsraum und eine größere Mensa ohne Differenzierungsraum als Genehmigungsplanung beschlossen. Die Kostenschätzung liegt bei 762.000 Euro.",
+      "title": "Erweiterung der Grundschule Adenbüttel",
+      "upcomingMilestone": {
+        "date": "2026-09-24",
+        "description": "Das Ergebnis ist durch die verlinkten öffentlichen Quellen nicht bestätigt.",
+        "status": "planned",
+        "title": "Vorgesehene Beratung der geänderten Vorlage im Finanzausschuss"
+      }
+    },
+    {
+      "areas": [
+        "joint-municipality-papenteich"
+      ],
+      "categories": [
+        "climate",
+        "energy",
+        "strategic-planning"
+      ],
+      "dates": {
+        "createdAt": "2025-01-21",
+        "lastVerifiedAt": "2026-12-09",
+        "updatedAt": "2026-12-09"
+      },
+      "detail": "../../topics/municipal-heat-planning.json",
+      "id": "municipal-heat-planning",
+      "latestActivity": {
+        "date": "2026-11-10",
+        "sourceUrl": "https://www.papenteich.de/Rathaus-Politik/Verwaltung/Bekanntmachungen/Vergabeentscheidung-Samtgemeinde-Papenteich.php?FID=3716.44251.1&ModID=7&NavID=3716.294&kat=3716.545&object=tx%2C4168.5.1",
+        "summary": "Die Samtgemeinde Papenteich veröffentlicht die Auftragserteilung für die kommunale Wärmeplanung.\n"
+      },
+      "latestDecision": {
+        "body": "Samtgemeinderat Papenteich",
+        "date": "2025-01-21",
+        "outcome": "adopted",
+        "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=36645&SILFDNR=1633",
+        "summary": "Der Samtgemeinderat stellte 90.000 Euro für die Wärmeplanung im Finanzplanjahr 2026 bereit.\n"
+      },
+      "organizations": [
+        "joint-municipality-papenteich"
+      ],
+      "relevantAreaIds": [
+        "joint-municipality-papenteich",
+        "municipality-adenbuettel",
+        "municipality-didderse",
+        "municipality-meine",
+        "municipality-roetgesbuettel",
+        "municipality-schwuelper",
+        "municipality-vordorf"
+      ],
+      "status": "implementation",
+      "summary": "Die Samtgemeinde hat den Auftrag für die kommunale Wärmeplanung vergeben. In der Bekanntmachung vom 10. November 2026 ist für die Leistung der Zeitraum 2026 bis 2027 angegeben.",
+      "title": "Kommunale Wärmeplanung für den Papenteich"
+    },
+    {
+      "areas": [
+        "joint-municipality-papenteich"
+      ],
+      "categories": [
+        "culture",
+        "public-facilities",
+        "digitalization",
+        "accessibility"
+      ],
+      "dates": {
+        "createdAt": "2026-04-14",
+        "lastVerifiedAt": "2026-12-09",
+        "updatedAt": "2026-12-09"
+      },
+      "detail": "../../topics/public-library-development.json",
+      "id": "public-library-development",
+      "latestActivity": {
+        "date": "2026-10-07",
+        "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008976&SILFDNR=1000130",
+        "summary": "Der Samtgemeinderat beschloss den Rahmen für die Weiterentwicklung der Bücherei."
+      },
+      "latestDecision": {
+        "body": "Samtgemeinderat Papenteich",
+        "date": "2026-10-07",
+        "outcome": "adopted",
+        "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008976&SILFDNR=1000130",
+        "summary": "Der Rat beschloss die strukturelle Weiterentwicklung mit einer Standortprüfung. Über das konkretisierte Umsetzungs- und Finanzkonzept will er erneut entscheiden.\n"
+      },
+      "organizations": [
+        "joint-municipality-papenteich"
+      ],
+      "relevantAreaIds": [
+        "joint-municipality-papenteich",
+        "municipality-adenbuettel",
+        "municipality-didderse",
+        "municipality-meine",
+        "municipality-roetgesbuettel",
+        "municipality-schwuelper",
+        "municipality-vordorf"
+      ],
+      "status": "decided",
+      "summary": "Der Samtgemeinderat hat die Weiterentwicklung der Bücherei beschlossen. Die Verwaltung soll einen größeren, barrierefreien Standort prüfen und ein konkretes Umsetzungs- und Finanzkonzept vorlegen.",
+      "title": "Weiterentwicklung der Samtgemeindebücherei"
+    },
+    {
+      "areas": [
         "municipality-roetgesbuettel"
       ],
       "categories": [
@@ -314,50 +448,6 @@
     },
     {
       "areas": [
-        "joint-municipality-papenteich"
-      ],
-      "categories": [
-        "climate",
-        "energy",
-        "strategic-planning"
-      ],
-      "dates": {
-        "createdAt": "2025-01-21",
-        "lastVerifiedAt": "2026-10-10",
-        "updatedAt": "2026-10-10"
-      },
-      "detail": "../../topics/municipal-heat-planning.json",
-      "id": "municipal-heat-planning",
-      "latestActivity": {
-        "date": "2026-09-22",
-        "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008665&SILFDNR=1000417",
-        "summary": "Der Rötgesbütteler Bürgermeisterbericht meldet eine Ausschreibung der Ingenieurleistungen zur kommunalen Wärmeplanung und bereits geführte Bietergespräche. Die Auftragsvergabe durch die Samtgemeinde stehe noch bevor.\n"
-      },
-      "latestDecision": {
-        "body": "Samtgemeinderat Papenteich",
-        "date": "2025-01-21",
-        "outcome": "adopted",
-        "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=36645&SILFDNR=1633",
-        "summary": "Der Samtgemeinderat stellte 90.000 Euro für die Wärmeplanung im Finanzplanjahr 2026 bereit.\n"
-      },
-      "organizations": [
-        "joint-municipality-papenteich"
-      ],
-      "relevantAreaIds": [
-        "joint-municipality-papenteich",
-        "municipality-adenbuettel",
-        "municipality-didderse",
-        "municipality-meine",
-        "municipality-roetgesbuettel",
-        "municipality-schwuelper",
-        "municipality-vordorf"
-      ],
-      "status": "implementation",
-      "summary": "Laut Rötgesbütteler Bürgermeisterbericht vom 22. September 2026 hat die Samtgemeinde Ingenieurleistungen für die Wärmeplanung ausgeschrieben und Bietergespräche geführt. Die Vergabe wird darin erst angekündigt.",
-      "title": "Kommunale Wärmeplanung für den Papenteich"
-    },
-    {
-      "areas": [
         "municipality-roetgesbuettel"
       ],
       "categories": [
@@ -593,44 +683,6 @@
     },
     {
       "areas": [
-        "municipality-adenbuettel"
-      ],
-      "categories": [
-        "schools",
-        "public-facilities",
-        "construction"
-      ],
-      "dates": {
-        "createdAt": "2026-08-31",
-        "lastVerifiedAt": "2026-10-08",
-        "updatedAt": "2026-10-08"
-      },
-      "detail": "../../topics/adenbuettel-primary-school-extension.json",
-      "id": "adenbuettel-primary-school-extension",
-      "latestActivity": {
-        "date": "2026-09-16",
-        "sourceUrl": "https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001481&refresh=false&TOLFDNR=1008842",
-        "summary": "Laut Folgevorlage wurde der Beschlussvorschlag im Bauausschuss geändert: Der Differenzierungsraum soll entfallen und der Durchbruch zur bestehenden Mensa kleiner werden.\n"
-      },
-      "organizations": [
-        "joint-municipality-papenteich"
-      ],
-      "relevantAreaIds": [
-        "joint-municipality-papenteich",
-        "municipality-adenbuettel"
-      ],
-      "status": "council",
-      "summary": "Der geänderte Vorschlag sieht einen neuen Unterrichtsraum und eine größere Mensa ohne Differenzierungsraum vor. Veranschlagt sind 762.000 Euro; die abschließende Zustimmung zu diesem Entwurf ist durch die verlinkten Quellen nicht bestätigt.",
-      "title": "Erweiterung der Grundschule Adenbüttel",
-      "upcomingMilestone": {
-        "date": "2026-09-24",
-        "description": "Das Ergebnis ist durch die verlinkten öffentlichen Quellen nicht bestätigt.",
-        "status": "planned",
-        "title": "Vorgesehene Beratung der geänderten Vorlage im Finanzausschuss"
-      }
-    },
-    {
-      "areas": [
         "municipality-roetgesbuettel"
       ],
       "categories": [
@@ -666,52 +718,6 @@
       "status": "decided",
       "summary": "Der Rat hat am 22. September 2026 die neue Gebührensatzung für öffentliche Gebäude und den Festplatz beschlossen. Der Beschlussauszug bestätigt die Zustimmung, belegt aber noch kein Inkrafttreten der neuen Gebühren.",
       "title": "Gebühren für Bürgerhalle und Gemeinschaftsräume"
-    },
-    {
-      "areas": [
-        "joint-municipality-papenteich"
-      ],
-      "categories": [
-        "culture",
-        "public-facilities",
-        "digitalization",
-        "accessibility"
-      ],
-      "dates": {
-        "createdAt": "2026-04-14",
-        "lastVerifiedAt": "2026-10-08",
-        "updatedAt": "2026-10-08"
-      },
-      "detail": "../../topics/public-library-development.json",
-      "id": "public-library-development",
-      "latestDecision": {
-        "body": "Samtgemeinderat Papenteich",
-        "date": "2026-04-14",
-        "outcome": "adopted",
-        "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1006224&SILFDNR=1000103",
-        "summary": "Der Rat erkannte das Leitbild als strategische Grundlage an und beauftragte die Verwaltung mit einem Umsetzungs- und Finanzkonzept. Über die Ergebnisse soll der Rat anschließend erneut entscheiden.\n"
-      },
-      "organizations": [
-        "joint-municipality-papenteich"
-      ],
-      "relevantAreaIds": [
-        "joint-municipality-papenteich",
-        "municipality-adenbuettel",
-        "municipality-didderse",
-        "municipality-meine",
-        "municipality-roetgesbuettel",
-        "municipality-schwuelper",
-        "municipality-vordorf"
-      ],
-      "status": "council",
-      "summary": "Der Stufenplan für einen größeren, barrierefreien Standort und bessere Angebote stand am 7. Oktober im Samtgemeinderat auf der Tagesordnung. Ein abschließender Beschluss ist öffentlich noch nicht belegt.",
-      "title": "Weiterentwicklung der Samtgemeindebücherei",
-      "upcomingMilestone": {
-        "date": "2026-10-07",
-        "description": "Das Ergebnis ist durch die verlinkten öffentlichen Quellen nicht bestätigt.",
-        "status": "planned",
-        "title": "Vorgesehene Ratsentscheidung über den Stufenplan"
-      }
     },
     {
       "areas": [

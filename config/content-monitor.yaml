@@ -69,3 +69,7 @@ ignoredAgendaTitlePatterns:
   - "^Anfragen und Anregungen"
   - "^Anfragen"
   - "^Schließung"
+
+mayorReportTitlePatterns:
+  - "^(?:Bericht|Mitteilungen).*Bürgermeister"
+  - "^(?:Bericht|Mitteilungen).* (?:Verwaltung|Gemeindedirektion|Gemeindedirektor)"

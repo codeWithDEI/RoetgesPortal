@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RötgesPortal editorial source review",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "version", "latestComplete"],
+  "properties": {
+    "id": {"const": "source-review"},
+    "version": {"const": 1},
+    "latestComplete": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["date", "outcome", "scope", "sources", "record"],
+      "properties": {
+        "date": {"type": "string", "format": "date"},
+        "outcome": {"enum": ["no-new-publications", "incorporated", "pending-editorial"]},
+        "scope": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["from", "through", "description"],
+          "properties": {
+            "from": {"type": "string", "format": "date"},
+            "through": {"type": "string", "format": "date"},
+            "description": {"type": "string", "pattern": "\\S"}
+          }
+        },
+        "sources": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {"$ref": "#/$defs/source"}
+        },
+        "record": {
+          "type": "string",
+          "pattern": "^docs/reviews/source-review-[0-9]{4}-[0-9]{2}-[0-9]{2}\\.md$"
+        },
+        "pending": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {"$ref": "#/$defs/source"}
+        }
+      },
+      "if": {"type": "object", "properties": {"outcome": {"const": "pending-editorial"}}},
+      "then": {"required": ["pending"]},
+      "else": {"properties": {"pending": false}}
+    }
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "url"],
+      "properties": {
+        "title": {"type": "string", "pattern": "\\S"},
+        "url": {"type": "string", "format": "uri", "pattern": "^https://[^/@?#\\s]+(?:[/?#]|$)"}
+      }
+    }
+  }
+}

@@ -4,9 +4,11 @@ from __future__ import annotations
 
 import re
 import sys
+import tempfile
 import unittest
 from datetime import date
 from pathlib import Path
+from unittest.mock import Mock, patch
 
 
 REPOSITORY_ROOT = Path(__file__).resolve().parents[1]
@@ -15,13 +17,17 @@ sys.path.insert(0, str(REPOSITORY_ROOT / "tools"))
 
 from scan_sitzung_online import (  # noqa: E402
     CalendarMeeting,
+    MonitorError,
     build_meeting_record,
     extract_timer_url,
     merge_queue,
     months_for_scan,
     parse_calendar,
+    parse_document_page,
     parse_meeting,
+    public_url,
     queue_report,
+    scan,
 )
 
 
@@ -149,6 +155,89 @@ class QueueTests(unittest.TestCase):
             ),
         )
         self.assertIn("New public agenda candidates: 0", queue_report(previous, queue))
+
+    def test_failed_calendar_does_not_replace_queue(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / "queue.yaml"
+            output.write_text("meetings: []\n", encoding="utf-8")
+            with patch("scan_sitzung_online.ContentMonitorClient") as client:
+                client.return_value.calendar.side_effect = MonitorError("calendar unavailable")
+                with self.assertRaisesRegex(MonitorError, "calendar unavailable"):
+                    scan({
+                        "baseUrl": "https://example.org/public/",
+                        "lookbackMonths": 2,
+                        "requestDelaySeconds": 0.25,
+                        "requestTimeoutSeconds": 20,
+                        "ignoredAgendaTitlePatterns": [],
+                        "mayorReportTitlePatterns": [],
+                    }, output, date(2026, 12, 9))
+            self.assertEqual("meetings: []\n", output.read_text(encoding="utf-8"))
+
+
+class PublicDocumentTests(unittest.TestCase):
+    def test_mayor_report_overrides_exclusion_and_fingerprints_public_documents(self) -> None:
+        meeting_url = "https://example.org/public/to010?SILFDNR=1"
+        meeting = CalendarMeeting("1", "Ratssitzung", "2026-12-01", "18:00", meeting_url)
+        parsed = parse_meeting("""
+            <table id="toTreeTable">
+              <tr><th>Öffentlicher Teil</th></tr>
+              <tr><td><a id="betreff_2" href="./to020?TOLFDNR=2&amp;SILFDNR=1">Bericht der Bürgermeisterin</a></td></tr>
+              <tr><th>Nicht öffentlicher Teil (entfällt)</th></tr>
+              <tr><td><a id="betreff_3" href="./to020?TOLFDNR=3&amp;SILFDNR=1">Bericht der Bürgermeisterin</a></td></tr>
+            </table>
+            <table><tr><th>Öffentlicher Teil</th></tr>
+              <tr><td><a id="betreff_4">Fremde Tabelle</a></td></tr>
+            </table>
+        """, meeting_url)
+        client = Mock()
+        document = """
+            <aside id="anlagenHeaderPanel">
+              <a class="attlink pdf" href="./report.pdf">Öffentlicher Bericht</a>
+              <a class="attlink pdf" href="./private.pdf">Nichtöffentliche Anlage</a>
+            </aside>
+            <div class="docPart readOnly"><div><p>Version A.</p></div></div>
+        """
+        client.get.return_value = document
+
+        def candidate():
+            return build_meeting_record(
+                meeting,
+                parsed,
+                {"name": "Rat", "level": "municipality", "area": "municipality-roetgesbuettel"},
+                [re.compile("^Bericht")],
+                {"TOLFDNR": {}, "VOLFDNR": {}},
+                report_patterns=[re.compile("Bürgermeisterin")],
+                client=client,
+            )["agendaItems"][0]
+
+        self.assertEqual(["2"], [item.item_id for item in parsed.items])
+        original = candidate()
+        self.assertTrue(original["mayorReport"])
+        self.assertEqual(
+            [{"title": "Öffentlicher Bericht", "url": "https://example.org/public/report.pdf"}],
+            original["documents"],
+        )
+        client.get.assert_called_once_with("https://example.org/public/to020?TOLFDNR=2&SILFDNR=1")
+        client.get.return_value = document.replace("Version A.", "Version B.")
+        self.assertNotEqual(original["fingerprint"], candidate()["fingerprint"])
+        client.get.return_value = document.replace("./report.pdf", "./updated-report.pdf")
+        self.assertNotEqual(original["fingerprint"], candidate()["fingerprint"])
+
+    def test_meeting_documents_are_limited_to_public_minutes_and_notices(self) -> None:
+        parser = parse_document_page("""
+            <aside id="dokumenteHeaderPanel">
+              <a class="doclink" href="./private.pdf">Protokoll nicht öffentlich</a>
+              <a class="doclink" href="./public.pdf">Protokoll öffentlich</a>
+              <a class="doclink" href="./generic.pdf">Dokument</a>
+            </aside>
+        """, "https://example.org/public/to010", meeting=True)
+        self.assertEqual(["Protokoll öffentlich"], [d["title"] for d in parser.documents()])
+
+    def test_refuses_links_outside_the_public_origin_and_path(self) -> None:
+        base = "https://example.org/public/"
+        for url in ("http://example.org/public/", "https://other.example/public/", "../ratsinfo/", "%2e%2e/internal/"):
+            with self.subTest(url=url), self.assertRaises(MonitorError):
+                public_url(base, url)
 
 
 if __name__ == "__main__":

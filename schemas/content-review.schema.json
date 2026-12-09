@@ -36,6 +36,20 @@
   },
   "$defs": {
     "identifier": {"type": "string", "pattern": "^[0-9]+$"},
+    "documents": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["title", "url"],
+        "properties": {
+          "title": {"type": "string", "minLength": 1},
+          "url": {"type": "string", "format": "uri", "pattern": "^https://[^/@?#\\s]+/public/"}
+        }
+      }
+    },
     "meeting": {
       "type": "object",
       "additionalProperties": false,
@@ -58,6 +72,7 @@
           "pattern": "^(?:[01][0-9]|2[0-3]):[0-5][0-9]$"
         },
         "url": {"type": "string", "format": "uri"},
+        "documents": {"$ref": "#/$defs/documents"},
         "body": {
           "type": "object",
           "additionalProperties": false,
@@ -95,6 +110,8 @@
         "number": {"type": "string"},
         "title": {"type": "string", "minLength": 1},
         "detailUrl": {"type": "string", "format": "uri"},
+        "documents": {"$ref": "#/$defs/documents"},
+        "mayorReport": {"const": true},
         "proposal": {
           "type": "object",
           "additionalProperties": false,

@@ -25,6 +25,7 @@ if (await exists(repositoryData)) {
     "datasets",
     "latest-activity.json",
     "search-index.json",
+    "source-review.json",
     "topics",
     "views",
   ]) {

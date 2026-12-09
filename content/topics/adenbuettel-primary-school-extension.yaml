@@ -1,26 +1,29 @@
 id: adenbuettel-primary-school-extension
 title: Erweiterung der Grundschule Adenbüttel
 summary: >
-  Der geänderte Vorschlag sieht einen neuen Unterrichtsraum und eine größere
-  Mensa ohne Differenzierungsraum vor. Veranschlagt sind 762.000 Euro; die
-  abschließende Zustimmung zu diesem Entwurf ist durch die verlinkten
-  Quellen nicht bestätigt.
-status: council
+  Der Samtgemeinderat hat den geänderten Entwurf für einen neuen
+  Unterrichtsraum und eine größere Mensa ohne Differenzierungsraum
+  als Genehmigungsplanung beschlossen. Die Kostenschätzung liegt bei
+  762.000 Euro.
+status: decided
 statusBasis:
   scope: topic
   summary: >
-    Der geänderte Vorschlag stand am 7. Oktober 2026 unter TOP 6 auf
-    der Tagesordnung des Samtgemeinderates. Die Ratsbefassung ist belegt;
-    die öffentliche Beschlussseite liefert bei der Prüfung am 8. Oktober
-    noch kein Ergebnis. Eine abschließende Zustimmung bleibt unbestätigt.
-  sourceUrl: https://www.papenteich.sitzung-online.de/public/to010?SILFDNR=1000130&refresh=false
-latestActivity:
-  date: "2026-09-16"
+    Der Samtgemeinderat hat die geänderte Genehmigungsplanung am
+    7. Oktober 2026 unter TOP 6 beschlossen.
+  sourceUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008977&SILFDNR=1000130
+latestDecision:
+  date: "2026-10-07"
+  body: Samtgemeinderat Papenteich
+  outcome: adopted
   summary: >
-    Laut Folgevorlage wurde der Beschlussvorschlag im Bauausschuss
-    geändert: Der Differenzierungsraum soll entfallen und der Durchbruch
-    zur bestehenden Mensa kleiner werden.
-  sourceUrl: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001481&refresh=false&TOLFDNR=1008842
+    Der Rat beschloss die Genehmigungsplanung mit einer Kostenschätzung von
+    762.000 Euro und bestätigte die Änderungen am Mensaentwurf.
+  sourceUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008977&SILFDNR=1000130
+latestActivity:
+  date: "2026-10-07"
+  summary: Der Samtgemeinderat stimmte der geänderten Genehmigungsplanung zu.
+  sourceUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008977&SILFDNR=1000130
 visibility: published
 
 areas:
@@ -36,8 +39,8 @@ organizations:
 
 dates:
   createdAt: "2026-08-31"
-  updatedAt: "2026-10-08"
-  lastVerifiedAt: "2026-10-08"
+  updatedAt: "2026-12-09"
+  lastVerifiedAt: "2026-12-09"
 
 description: |
   Die Samtgemeinde hatte bereits grundsätzlich beschlossen, an der
@@ -62,20 +65,12 @@ description: |
   Euro sollen aus der Investitionsnummer für die Aufstockung der Mensa in
   Meine gedeckt werden.
 
-  Der Nachtrag zur Folgevorlage erklärt die Mehrkosten mit 8.000 Euro für
-  eine Machbarkeitsstudie, 2.000 Euro für Prüfung und Genehmigung durch den
-  Landkreis sowie 2.000 Euro für Aufrundungen der Kostenschätzungen.
-
-  Nach den für den 8. und 16. September vorgesehenen Schul- und
-  Bauausschusssitzungen stand die geänderte Vorlage am 24. September 2026
-  unter TOP 6 auf der Tagesordnung des Finanzausschusses. Die neue
-  Beratungsfolge sieht anschließend eine Empfehlung des
-  Samtgemeindeausschusses und die abschließende Entscheidung des
-  Samtgemeinderates vor. Dort stand der geänderte Entwurf am 7. Oktober
-  unter TOP 6 auf der Tagesordnung. Die am 8. Oktober geprüften öffentlichen
-  Beschlussseiten des Finanz- und Samtgemeinderates liefern kein Ergebnis.
-  Eine endgültige Zustimmung oder ein Baubeginn ist durch die verlinkten
-  Quellen nicht bestätigt.
+  Am 7. Oktober 2026 beschloss der Samtgemeinderat die geänderte
+  Genehmigungsplanung einstimmig. Das Protokoll hält fest, dass die
+  Begründung der Mehrkosten im Nachtrag der Vorlage in der Sitzung
+  korrigiert wurde. Der Rat bestätigte die Kostenschätzung von
+  762.000 Euro und die Deckung der rund 12.000 Euro über die
+  Investitionsnummer für die Mensa in Meine.
 
 locations:
   - id: primary-school
@@ -92,9 +87,8 @@ milestones:
     description: Das Ergebnis ist durch die verlinkten öffentlichen Quellen nicht bestätigt.
     status: planned
   - date: "2026-10-07"
-    title: Vorgesehene Ratsentscheidung über die geänderte Genehmigungsplanung
-    description: Das Ergebnis ist durch die verlinkten öffentlichen Quellen nicht bestätigt.
-    status: planned
+    title: Samtgemeinderat beschließt die geänderte Genehmigungsplanung
+    status: reached
 
 sources:
   - title: Vorlage SGP/2026/1084 zur Erweiterung der Grundschule Adenbüttel
@@ -122,9 +116,9 @@ sources:
     sourceType: proposal
     url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001481&refresh=false&TOLFDNR=1008977
     accessedAt: "2026-10-08"
-  - title: Öffentliche Beschlussseite zum Samtgemeinderat am 7. Oktober, TOP 6, ohne Ergebnis
-    sourceType: website
+  - title: Öffentliche Niederschrift des Samtgemeinderates vom 7. Oktober 2026, TOP 6 und Abstimmung
+    sourceType: minutes
     url: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008977&SILFDNR=1000130
-    accessedAt: "2026-10-08"
+    accessedAt: "2026-12-09"
 
 positions: []

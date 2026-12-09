@@ -89,6 +89,7 @@ select {
 }
 
 .site-header__inner,
+.site-header__review-inner,
 .site-footer__inner,
 .hero__inner,
 .hero__baseline,
@@ -111,6 +112,35 @@ select {
   min-height: 84px;
   align-items: center;
   justify-content: space-between;
+}
+
+.site-header__review {
+  border-top: 1px solid var(--line);
+  background: #f3f8fa;
+  color: var(--ink-soft);
+}
+
+.site-header__review-inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 16px;
+  margin-block: 0;
+  padding-block: 7px;
+  font-size: 0.81rem;
+  line-height: 1.5;
+}
+
+.site-header__review-inner strong,
+.site-header__review-inner a {
+  color: var(--green-deep);
+}
+
+.site-header__review-inner time {
+  white-space: nowrap;
+}
+
+#quellenpruefung {
+  scroll-margin-top: 11rem;
 }
 
 .brand {
@@ -1804,6 +1834,7 @@ select {
 
 @media (max-width: 680px) {
   .site-header__inner,
+  .site-header__review-inner,
   .site-footer__inner,
   .hero__inner,
   .hero__baseline,
@@ -1825,6 +1856,11 @@ select {
 
   .site-header__inner {
     min-height: 72px;
+    flex-wrap: wrap;
+  }
+
+  .site-header__review-inner strong {
+    flex-basis: 100%;
   }
 
   .brand__logo {
@@ -1836,6 +1872,7 @@ select {
   }
 
   .primary-nav {
+    flex-wrap: wrap;
     gap: 12px;
   }
 
@@ -2104,6 +2141,18 @@ select {
 
   .contact-grid article {
     padding: 32px 26px;
+  }
+}
+
+@media (max-width: 360px) {
+  .site-header__inner {
+    display: grid;
+    justify-content: stretch;
+    padding-block-start: 10px;
+  }
+
+  .primary-nav a {
+    padding-block: 9px;
   }
 }
 

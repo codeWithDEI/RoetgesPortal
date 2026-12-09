@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import test from "node:test";
 
 const { items: publishedTopics } = JSON.parse(
@@ -7,6 +7,9 @@ const { items: publishedTopics } = JSON.parse(
     new URL("../public/data/datasets/topics.json", import.meta.url),
     "utf8",
   ),
+);
+const { latestComplete: sourceReview } = JSON.parse(
+  readFileSync(new URL("../public/data/source-review.json", import.meta.url), "utf8"),
 );
 
 // Derive the expected order from data, independently of the application helper.
@@ -95,6 +98,43 @@ test("server-renders a source-backed topic detail", async () => {
   assert.match(html, /Rötgesbüttel/);
 });
 
+test("renders the editorial source review in the shared header", async () => {
+  const html = await (await render("/themen")).text();
+  const header = html.match(/<header class="site-header">.*?<\/header>/s)?.[0];
+  assert.ok(header);
+
+  if (!sourceReview) {
+    assert.match(header, /Für die offiziellen Quellen ist noch keine vollständige Prüfung dokumentiert\./);
+    assert.doesNotMatch(header, /<time\b/);
+    return;
+  }
+
+  const [year, month, day] = sourceReview.date.split("-");
+  assert.match(header, /Offizielle Quellen zuletzt geprüft:/);
+  assert.ok(header.includes(`<time dateTime="${sourceReview.date}">${day}.${month}.${year}</time>`));
+  assert.ok(header.includes({
+    "no-new-publications": "Keine neuen relevanten Veröffentlichungen gefunden.",
+    incorporated: "Neue Veröffentlichungen wurden eingearbeitet.",
+    "pending-editorial": "Neue Veröffentlichungen werden redaktionell geprüft.",
+  }[sourceReview.outcome]));
+  assert.match(header, /href="\/projekt#quellenpruefung"/);
+  const projectHtml = await (await render("/projekt")).text();
+  assert.match(projectHtml, /id="quellenpruefung"/);
+});
+
+test("ships wrapping source-review and narrow-header styles", () => {
+  const assets = new URL("../dist/client/assets/", import.meta.url);
+  const styles = readdirSync(assets)
+    .filter((name) => name.endsWith(".css"))
+    .map((name) => readFileSync(new URL(name, assets), "utf8"))
+    .join("\n");
+
+  assert.ok(/\.site-header__review-inner\s*\{[^}]*flex-wrap:\s*wrap/.test(styles));
+  assert.ok(/\.site-header__review-inner strong\s*\{[^}]*flex-basis:\s*100%/.test(styles));
+  const narrowHeader = /@media\s*\((?:max-width:\s*|width\s*<=\s*)360px\)\s*\{\s*\.site-header__inner\s*\{[^}]*display:\s*grid/;
+  assert.ok(narrowHeader.test(styles));
+});
+
 test("separates the topic phase from the latest decision", async () => {
   const response = await render("/themen/automated-post-station");
   assert.equal(response.status, 200);
@@ -118,7 +158,7 @@ test("separates a verified event date from the editorial update", async () => {
   assert.match(html, /Quelle zur Entwicklung öffnen/);
   assert.match(html, /href="https:\/\/www\.papenteich\.de\/loadDocument\.phtml\?FID=3716\.1990\.1&amp;Ext=PDF"/);
 
-  const withoutActivity = await render("/themen/public-library-development");
+  const withoutActivity = await render("/themen/winter-service-agreement");
   assert.doesNotMatch(await withoutActivity.text(), /Letzte belegte Entwicklung/);
 });
 

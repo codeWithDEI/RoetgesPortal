@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { InfoPage } from "@/components/info-page";
+import { formatReviewDate, latestSourceReview } from "@/lib/source-review";
 
 export const metadata: Metadata = {
   title: "Über das Projekt",
@@ -35,6 +36,32 @@ export default function ProjectPage() {
           ))}
         </div>
       </section>
+
+      {latestSourceReview && (
+        <section className="info-section info-section--split" id="quellenpruefung">
+          <h2>Umfang der letzten Quellenprüfung</h2>
+          <div className="info-prose">
+            <p>
+              Geprüfter Zeitraum:{" "}
+              <time dateTime={latestSourceReview.scope.from}>
+                {formatReviewDate(latestSourceReview.scope.from)}
+              </time>
+              {" bis "}
+              <time dateTime={latestSourceReview.scope.through}>
+                {formatReviewDate(latestSourceReview.scope.through)}
+              </time>
+            </p>
+            <p>{latestSourceReview.scope.description}</p>
+            <ul>
+              {latestSourceReview.sources.map((source) => (
+                <li key={source.url}>
+                  <a href={source.url}>{source.title}</a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
 
       <section className="info-section info-section--split">
         <div>

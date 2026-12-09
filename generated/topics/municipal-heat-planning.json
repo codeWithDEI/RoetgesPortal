@@ -11,15 +11,15 @@
     ],
     "dates": {
       "createdAt": "2025-01-21",
-      "lastVerifiedAt": "2026-10-10",
-      "updatedAt": "2026-10-10"
+      "lastVerifiedAt": "2026-12-09",
+      "updatedAt": "2026-12-09"
     },
-    "description": "Der Samtgemeinderat stellte im Januar 2025 für das Finanzplanjahr 2026\n90.000 Euro für die kommunale Wärmeplanung ein. Der Arbeitskreis Klima und\nEnergie soll rechtzeitig vor einer Beauftragung beteiligt werden.\n\nDer Beschluss schafft zunächst das Planungsbudget. Eine spätere\nBeauftragung oder ein fertiger Wärmeplan geht aus der verlinkten Quelle\nnicht hervor.\n\nDer Rötgesbütteler Bürgermeisterbericht vom 22. September 2026 meldet\neine öffentliche Ausschreibung der Ingenieurleistungen durch die\nSamtgemeinde und bereits geführte Bietergespräche. Die Auftragsvergabe\nwerde demnächst erfolgen. Ein fertiger Plan solle später in\nBürgerversammlungen vorgestellt werden.\n\nDieser neue Sachstand stammt ausdrücklich aus dem Bürgermeisterbericht.\nEr belegt das berichtete Vergabeverfahren, aber keine bereits erfolgte\nAuftragsvergabe, keinen fertiggestellten Wärmeplan und keine\nVeranstaltungstermine.\n",
+    "description": "Der Samtgemeinderat stellte im Januar 2025 für das Finanzplanjahr 2026\n90.000 Euro für die kommunale Wärmeplanung ein. Der Arbeitskreis Klima und\nEnergie soll rechtzeitig vor einer Beauftragung beteiligt werden.\n\nDer Beschluss schafft zunächst das Planungsbudget. Eine spätere\nBeauftragung oder ein fertiger Wärmeplan geht aus der verlinkten Quelle\nnicht hervor.\n\nDer Rötgesbütteler Bürgermeisterbericht vom 22. September 2026 meldet\neine öffentliche Ausschreibung der Ingenieurleistungen durch die\nSamtgemeinde und bereits geführte Bietergespräche. Die Auftragsvergabe\nwerde demnächst erfolgen. Ein fertiger Plan solle später in\nBürgerversammlungen vorgestellt werden.\n\nAm 10. November 2026 veröffentlichte die Samtgemeinde die\nAuftragserteilung an die IP SYSCON GmbH. Die Vergabebekanntmachung nennt\nfür die Leistung den Zeitraum 2026 bis 2027.\n",
     "id": "municipal-heat-planning",
     "latestActivity": {
-      "date": "2026-09-22",
-      "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008665&SILFDNR=1000417",
-      "summary": "Der Rötgesbütteler Bürgermeisterbericht meldet eine Ausschreibung der Ingenieurleistungen zur kommunalen Wärmeplanung und bereits geführte Bietergespräche. Die Auftragsvergabe durch die Samtgemeinde stehe noch bevor.\n"
+      "date": "2026-11-10",
+      "sourceUrl": "https://www.papenteich.de/Rathaus-Politik/Verwaltung/Bekanntmachungen/Vergabeentscheidung-Samtgemeinde-Papenteich.php?FID=3716.44251.1&ModID=7&NavID=3716.294&kat=3716.545&object=tx%2C4168.5.1",
+      "summary": "Die Samtgemeinde Papenteich veröffentlicht die Auftragserteilung für die kommunale Wärmeplanung.\n"
     },
     "latestDecision": {
       "body": "Samtgemeinderat Papenteich",
@@ -39,6 +39,11 @@
         "date": "2026-09-22",
         "status": "reached",
         "title": "Bürgermeisterbericht meldet Ausschreibung und Bietergespräche zur Wärmeplanung"
+      },
+      {
+        "date": "2026-11-10",
+        "status": "reached",
+        "title": "Samtgemeinde veröffentlicht Auftragserteilung für die Wärmeplanung"
       }
     ],
     "organizations": [
@@ -67,15 +72,28 @@
         "sourceType": "minutes",
         "title": "Bürgermeisterbericht vom 22. September 2026 (Rat, TOP 3), Abschnitt kommunale Wärmeplanung",
         "url": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008665&SILFDNR=1000417"
+      },
+      {
+        "accessedAt": "2026-12-09",
+        "publishedAt": "2026-11-10",
+        "sourceType": "website",
+        "title": "Vergabeentscheidung der Samtgemeinde Papenteich vom 10. November 2026, kommunale Wärmeplanung",
+        "url": "https://www.papenteich.de/Rathaus-Politik/Verwaltung/Bekanntmachungen/Vergabeentscheidung-Samtgemeinde-Papenteich.php?FID=3716.44251.1&ModID=7&NavID=3716.294&kat=3716.545&object=tx%2C4168.5.1"
+      },
+      {
+        "accessedAt": "2026-12-09",
+        "sourceType": "other",
+        "title": "Bekanntmachung der Auftragserteilung zur kommunalen Wärmeplanung, Vergabe 2026 SG 3 32, Punkte a–f",
+        "url": "https://www.papenteich.de/loadDocument.phtml?FID=3716.2055.1&Ext=PDF"
       }
     ],
     "status": "implementation",
     "statusBasis": {
       "scope": "topic",
-      "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008665&SILFDNR=1000417",
-      "summary": "Der Bürgermeisterbericht vom 22. September 2026 meldet eine öffentliche Ausschreibung und geführte Bietergespräche. Damit ist die Beschaffung für die Wärmeplanung begonnen. Eine erfolgte Vergabe oder ein fertiger Wärmeplan werden durch diesen Bericht nicht bestätigt.\n"
+      "sourceUrl": "https://www.papenteich.de/loadDocument.phtml?FID=3716.2055.1&Ext=PDF",
+      "summary": "Die veröffentlichte Auftragserteilung belegt die Beauftragung der kommunalen Wärmeplanung.\n"
     },
-    "summary": "Laut Rötgesbütteler Bürgermeisterbericht vom 22. September 2026 hat die Samtgemeinde Ingenieurleistungen für die Wärmeplanung ausgeschrieben und Bietergespräche geführt. Die Vergabe wird darin erst angekündigt.\n",
+    "summary": "Die Samtgemeinde hat den Auftrag für die kommunale Wärmeplanung vergeben. In der Bekanntmachung vom 10. November 2026 ist für die Leistung der Zeitraum 2026 bis 2027 angegeben.\n",
     "title": "Kommunale Wärmeplanung für den Papenteich",
     "visibility": "published"
   }
