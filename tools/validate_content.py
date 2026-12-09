@@ -6,6 +6,7 @@ import json
 import re
 import sys
 from collections.abc import Iterable
+from datetime import date
 from pathlib import Path
 from typing import Any
 
@@ -25,6 +26,7 @@ COLLECTIONS = {
     "topics": ("content/topics", "schemas/topic.schema.json"),
     "datasets": ("content/datasets", "schemas/dataset.schema.json"),
     "views": ("content/views", "schemas/view.schema.json"),
+    "sourceReview": ("content/editorial", "schemas/source-review.schema.json"),
     "review": ("content/review", "schemas/content-review.schema.json"),
     "reviewDecisions": (
         "content/review/decisions",
@@ -381,13 +383,44 @@ def validate_monitor_configuration(
             errors.append(
                 f"content monitor body '{body_id}': unknown area '{area_id}'"
             )
-    for pattern in document.get("ignoredAgendaTitlePatterns", []):
-        if not isinstance(pattern, str):
-            continue
+    for field in ("ignoredAgendaTitlePatterns", "mayorReportTitlePatterns"):
+        for pattern in document.get(field, []):
+            if not isinstance(pattern, str):
+                continue
+            try:
+                re.compile(pattern)
+            except re.error as error:
+                errors.append(f"content monitor {field} pattern '{pattern}': {error}")
+    return errors
+
+
+def validate_source_review(
+    documents: dict[str, dict[str, Any]], repository_root: Path
+) -> list[str]:
+    path = "content/editorial/source-review.yaml"
+    if "source-review" not in documents:
+        return [f"{path}: document is required (use latestComplete: null before the first review)"]
+
+    review = documents["source-review"].get("latestComplete")
+    if not isinstance(review, dict):
+        return []
+
+    errors: list[str] = []
+    scope = review.get("scope")
+    if isinstance(scope, dict):
         try:
-            re.compile(pattern)
-        except re.error as error:
-            errors.append(f"content monitor pattern '{pattern}': {error}")
+            start = date.fromisoformat(scope["from"])
+            end = date.fromisoformat(scope["through"])
+            reviewed = date.fromisoformat(review["date"])
+        except (KeyError, TypeError, ValueError):
+            pass  # The schema reports invalid or missing dates.
+        else:
+            if not start <= end <= reviewed:
+                errors.append(f"{path}: expected scope.from <= scope.through <= date")
+            record = review.get("record")
+            expected = f"docs/reviews/source-review-{reviewed.isoformat()}.md"
+            if record != expected or not (repository_root / expected).is_file():
+                errors.append(f"{path}: record must point to the dated review file {expected}")
     return errors
 
 
@@ -551,6 +584,7 @@ def validate_repository(
     errors.extend(
         validate_monitor_configuration(all_documents["areas"], repository_root)
     )
+    errors.extend(validate_source_review(all_documents["sourceReview"], repository_root))
 
     return all_documents, errors
 

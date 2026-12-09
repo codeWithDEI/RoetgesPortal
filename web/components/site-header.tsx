@@ -1,5 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
+import {
+  formatReviewDate,
+  latestSourceReview,
+  sourceReviewMessages,
+} from "@/lib/source-review";
 
 export function SiteHeader() {
   return (
@@ -32,6 +37,24 @@ export function SiteHeader() {
               Projekt
             </Link>
           </nav>
+        </div>
+        <div className="site-header__review">
+          {latestSourceReview ? (
+            <p className="site-header__review-inner">
+              <strong>
+                Offizielle Quellen zuletzt geprüft:{" "}
+                <time dateTime={latestSourceReview.date}>
+                  {formatReviewDate(latestSourceReview.date)}
+                </time>
+              </strong>
+              <span>{sourceReviewMessages[latestSourceReview.outcome]}</span>
+              <Link href="/projekt#quellenpruefung">Prüfumfang</Link>
+            </p>
+          ) : (
+            <p className="site-header__review-inner">
+              Für die offiziellen Quellen ist noch keine vollständige Prüfung dokumentiert.
+            </p>
+          )}
         </div>
       </header>
     </>

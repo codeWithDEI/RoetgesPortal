@@ -36,13 +36,14 @@ consumes those artifacts. No production database is required.
 | `content/locations/` | Topic geometry and historic Rötgesmarkt GeoJSON |
 | `content/areas/` | Administrative area hierarchy |
 | `content/datasets/`, `content/views/` | Dataset registrations and independent list/map views |
+| `content/editorial/` | Latest fully documented editorial source review |
 | `config/`, `content/review/` | Source-monitor configuration, candidate queue, human decision ledger |
 | `schemas/` | JSON Schema contracts for editorial and review data |
 | `tools/`, `tests/` | Python validation, generation, legacy import, source monitor, tests |
 | `generated/` | Checked-in derived JSON/GeoJSON and legacy exports |
 | `web/` | Web application, synchronized `public/data/`, web tests, Dockerfile |
 | `deploy/` | Compose, Caddy, GoAccess report generation, environment example |
-| `.github/workflows/` | Validation and manual source-monitor preview |
+| `.github/workflows/` | Validation and weekly or manual read-only source-monitor preview |
 | `docs/` | Architecture, governance, brand, operations, dated review evidence |
 
 Detailed contracts: [content model](architecture/content-model.md).
@@ -125,6 +126,7 @@ document will remain available. See [content monitoring](operations/content-moni
 | Dataset | ID, metadata, type (`topics` or `geojson`), input path, optional legacy normalization |
 | View | ID, route, visibility, named dataset selections/filters/sorts, and exactly one list or map presentation |
 | Review candidate / decision | Scanner evidence hint versus human disposition, linked topic, reason, reviewed fingerprint/date |
+| Editorial source review | Completion date, outcome, publication interval and inspected official sources, with a dated review record and optional pending work |
 
 Schemas in [schemas/](../schemas) are the field-level contracts. Categories and
 organizations are topic string IDs, not separate database tables or implemented
@@ -162,7 +164,7 @@ Public meeting metadata -> scan_sitzung_online.py -> review queue
   from minutes. Only datasets needed by published views are exported. Draft and
   archived topics are excluded from these public artifacts, not hidden from Git.
 - Outputs include `areas.json`, topic/dataset JSON, view manifests/list items/map
-  layers, `search-index.json`, and `latest-activity.json`. The latter includes
+  layers, `search-index.json`, `source-review.json` and `latest-activity.json`. The activity index includes
   published topics with verified activity metadata, ordered by event date
   descending and ID ascending for ties, with explicit coverage counts. Consumers
   filter political/geographic scope before selecting their first three items;
@@ -173,11 +175,16 @@ Public meeting metadata -> scan_sitzung_online.py -> review queue
   consume the YAML directly. A standalone web checkout can use its committed copy.
 - [.github/workflows/validate.yml](../.github/workflows/validate.yml) runs on PRs
   and pushes to `main`, rebuilds data, and checks for stale committed artifacts.
-- The source-monitor workflow is **manual (`workflow_dispatch`) and read-only**.
-  It uploads a review artifact retained for 14 days. It has no cron schedule,
-  Codex/LLM invocation, automatic content PR, automatic topic publication, or
-  deployment step. Human decisions live separately under `content/review/decisions/`;
-  changed fingerprints require renewed review. See the [monitor runbook](operations/content-monitoring.md).
+- The **read-only source-monitor workflow** runs weekly and on manual dispatch.
+  It uploads a review artifact retained for 14 days. It scans for changes to
+  agenda and linked document metadata. Human decisions live under
+  `content/review/decisions/`; changed fingerprints require renewed review.
+  See the [monitor runbook](operations/content-monitoring.md).
+- The [editorial source review](operations/source-review.md) records complete
+  coverage in YAML and dated evidence in Markdown. The generator projects the
+  completion date and outcome to the site header and the checked scope and
+  sources to the project page. Incomplete runs leave the last complete review
+  in place. The portal displays an explicit initial state until one exists.
 
 ## Content rules and verification
 
@@ -195,8 +202,8 @@ advancing substantive activity. Missing event evidence remains missing. The
 validator requires the activity date to be no later than `lastVerifiedAt`.
 Details display activity separately; `/neu` and RSS retain editorial dates.
 
-Meeting reviews also read public mayor's reports and linked report attachments,
-even though the current monitor excludes report agenda titles. Report-derived
+Meeting reviews also read public mayor's reports and linked report attachments
+independently of the monitor's title heuristics. Report-derived
 updates explicitly name the mayor's report in German topic/evidence/activity
 text and in the source title with meeting date and agenda item/section. Existing
 fields carry this provenance; there is no dedicated report field or automated

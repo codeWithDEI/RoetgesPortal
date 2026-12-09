@@ -12,17 +12,22 @@
     ],
     "dates": {
       "createdAt": "2026-04-14",
-      "lastVerifiedAt": "2026-10-08",
-      "updatedAt": "2026-10-08"
+      "lastVerifiedAt": "2026-12-09",
+      "updatedAt": "2026-12-09"
     },
-    "description": "Der Samtgemeinderat erkannte ein neues Leitbild als strategische Grundlage\nder Bücherei an. Geprüft werden sollen ein zentraler und barrierefreier\nStandort, ein größerer Medienetat, mehr Personal, digitale Angebote und die\ntechnischen und wirtschaftlichen Voraussetzungen einer „Open Library“.\n\nAn der anschließenden Bürgerbefragung beteiligten sich 446 Personen. Sie ist\nlaut Vorlage nur eingeschränkt repräsentativ, bestätigt aber insbesondere\nden Bedarf nach mehr Platz, einem größeren und aktuelleren Medienbestand,\ndigitalen Angeboten sowie familienfreundlichen Öffnungszeiten.\n\nDer neue Beschlussvorschlag sieht einen zentralen, ebenerdigen und\nbarrierefreien Standort mit rund 500 Quadratmetern vor. Ein Anbau an das\nRathaus soll in einer Machbarkeitsstudie geprüft werden. Angestrebt werden\naußerdem 20.000 bis 25.000 Medien, mindestens 1,5 Vollzeitstellen,\nÖffnungszeiten in Richtung 18 Wochenstunden, Onleihe und weitere digitale\nAngebote. Über zusätzliches Personal soll mit Haushalt und Stellenplan 2027\nentschieden werden.\n\nFür den 2. September 2026 war eine Vorberatung im Ausschuss für Jugend,\nSenioren und Integration angekündigt. Der Stufenplan stand anschließend\nam 7. Oktober unter TOP 5 auf der Tagesordnung des Samtgemeinderates.\nDie öffentlichen Beschlussseiten beider Sitzungen liefern bei der Prüfung\nam 8. Oktober kein Ergebnis. Ein abschließender Beschluss über Maßnahmen\nund Kosten ist durch die verlinkten Quellen nicht belegt.\n",
+    "description": "Der Samtgemeinderat erkannte ein neues Leitbild als strategische Grundlage\nder Bücherei an. Geprüft werden sollen ein zentraler und barrierefreier\nStandort, ein größerer Medienetat, mehr Personal, digitale Angebote und die\ntechnischen und wirtschaftlichen Voraussetzungen einer „Open Library“.\n\nAn der anschließenden Bürgerbefragung beteiligten sich 446 Personen. Sie ist\nlaut Vorlage nur eingeschränkt repräsentativ, bestätigt aber insbesondere\nden Bedarf nach mehr Platz, einem größeren und aktuelleren Medienbestand,\ndigitalen Angeboten sowie familienfreundlichen Öffnungszeiten.\n\nAm 7. Oktober 2026 beschloss der Rat die strukturelle Weiterentwicklung\neinstimmig. Die Verwaltung soll einen zentralen, ebenerdigen und\nbarrierefreien Standort mit rund 500 Quadratmetern prüfen. Dazu gehört\nauch ein möglicher Rathausanbau. Der Medienetat soll schrittweise steigen.\nDer Beschluss strebt mindestens 1,5 Vollzeitstellen und, vorbehaltlich der\nAnpassung des Stellenplans, Öffnungszeiten in Richtung 18 Wochenstunden an.\nÜber zusätzliches Personal soll im Haushalt und Stellenplan 2027\nentschieden werden.\n\nDie Verwaltung soll dem Rat ein konkretisiertes Umsetzungs- und\nFinanzkonzept mit Stufenplan zur Entscheidung vorlegen. Maßnahmen, die\nunabhängig vom Standort möglich sind, sollen Vorrang haben.\n",
     "id": "public-library-development",
+    "latestActivity": {
+      "date": "2026-10-07",
+      "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008976&SILFDNR=1000130",
+      "summary": "Der Samtgemeinderat beschloss den Rahmen für die Weiterentwicklung der Bücherei."
+    },
     "latestDecision": {
       "body": "Samtgemeinderat Papenteich",
-      "date": "2026-04-14",
+      "date": "2026-10-07",
       "outcome": "adopted",
-      "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1006224&SILFDNR=1000103",
-      "summary": "Der Rat erkannte das Leitbild als strategische Grundlage an und beauftragte die Verwaltung mit einem Umsetzungs- und Finanzkonzept. Über die Ergebnisse soll der Rat anschließend erneut entscheiden.\n"
+      "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008976&SILFDNR=1000130",
+      "summary": "Der Rat beschloss die strukturelle Weiterentwicklung mit einer Standortprüfung. Über das konkretisierte Umsetzungs- und Finanzkonzept will er erneut entscheiden.\n"
     },
     "locations": [
       {
@@ -40,9 +45,8 @@
       },
       {
         "date": "2026-10-07",
-        "description": "Das Ergebnis ist durch die verlinkten öffentlichen Quellen nicht bestätigt.",
-        "status": "planned",
-        "title": "Vorgesehene Ratsentscheidung über den Stufenplan"
+        "status": "reached",
+        "title": "Samtgemeinderat beschließt den Rahmen für die Weiterentwicklung"
       }
     ],
     "organizations": [
@@ -93,19 +97,19 @@
         "url": "https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001221&refresh=false&TOLFDNR=1008976"
       },
       {
-        "accessedAt": "2026-10-08",
-        "sourceType": "website",
-        "title": "Öffentliche Beschlussseite zum Samtgemeinderat am 7. Oktober, TOP 5, ohne Ergebnis",
+        "accessedAt": "2026-12-09",
+        "sourceType": "minutes",
+        "title": "Öffentliche Niederschrift des Samtgemeinderates vom 7. Oktober 2026, TOP 5 und Abstimmung",
         "url": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008976&SILFDNR=1000130"
       }
     ],
-    "status": "council",
+    "status": "decided",
     "statusBasis": {
       "scope": "topic",
-      "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to010?SILFDNR=1000130&refresh=false",
-      "summary": "Der Stufenplan stand am 7. Oktober 2026 unter TOP 5 auf der Tagesordnung des Samtgemeinderates. Die öffentliche Beschlussseite liefert bei der Prüfung am 8. Oktober kein Ergebnis. Belegt ist die Einplanung, nicht die Annahme der vorgeschlagenen Maßnahmen.\n"
+      "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008976&SILFDNR=1000130",
+      "summary": "Der Samtgemeinderat hat am 7. Oktober 2026 die strukturelle Weiterentwicklung beschlossen und die Verwaltung mit der Standortprüfung und einem konkretisierten Stufenplan beauftragt.\n"
     },
-    "summary": "Der Stufenplan für einen größeren, barrierefreien Standort und bessere Angebote stand am 7. Oktober im Samtgemeinderat auf der Tagesordnung. Ein abschließender Beschluss ist öffentlich noch nicht belegt.\n",
+    "summary": "Der Samtgemeinderat hat die Weiterentwicklung der Bücherei beschlossen. Die Verwaltung soll einen größeren, barrierefreien Standort prüfen und ein konkretes Umsetzungs- und Finanzkonzept vorlegen.\n",
     "title": "Weiterentwicklung der Samtgemeindebücherei",
     "visibility": "published"
   }

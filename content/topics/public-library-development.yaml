@@ -1,27 +1,30 @@
 id: public-library-development
 title: Weiterentwicklung der Samtgemeindebücherei
 summary: >
-  Der Stufenplan für einen größeren, barrierefreien Standort und bessere
-  Angebote stand am 7. Oktober im Samtgemeinderat auf der Tagesordnung.
-  Ein abschließender Beschluss ist öffentlich noch nicht belegt.
-status: council
+  Der Samtgemeinderat hat die Weiterentwicklung der Bücherei beschlossen.
+  Die Verwaltung soll einen größeren, barrierefreien Standort prüfen und
+  ein konkretes Umsetzungs- und Finanzkonzept vorlegen.
+status: decided
 statusBasis:
   scope: topic
   summary: >
-    Der Stufenplan stand am 7. Oktober 2026 unter TOP 5 auf der Tagesordnung
-    des Samtgemeinderates. Die öffentliche Beschlussseite liefert bei der
-    Prüfung am 8. Oktober kein Ergebnis. Belegt ist die Einplanung,
-    nicht die Annahme der vorgeschlagenen Maßnahmen.
-  sourceUrl: https://www.papenteich.sitzung-online.de/public/to010?SILFDNR=1000130&refresh=false
+    Der Samtgemeinderat hat am 7. Oktober 2026 die strukturelle
+    Weiterentwicklung beschlossen und die Verwaltung mit der
+    Standortprüfung und einem konkretisierten Stufenplan beauftragt.
+  sourceUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008976&SILFDNR=1000130
 latestDecision:
-  date: "2026-04-14"
+  date: "2026-10-07"
   body: Samtgemeinderat Papenteich
   outcome: adopted
   summary: >
-    Der Rat erkannte das Leitbild als strategische Grundlage an und
-    beauftragte die Verwaltung mit einem Umsetzungs- und Finanzkonzept.
-    Über die Ergebnisse soll der Rat anschließend erneut entscheiden.
-  sourceUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1006224&SILFDNR=1000103
+    Der Rat beschloss die strukturelle Weiterentwicklung mit einer
+    Standortprüfung. Über das konkretisierte Umsetzungs- und Finanzkonzept
+    will er erneut entscheiden.
+  sourceUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008976&SILFDNR=1000130
+latestActivity:
+  date: "2026-10-07"
+  summary: Der Samtgemeinderat beschloss den Rahmen für die Weiterentwicklung der Bücherei.
+  sourceUrl: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008976&SILFDNR=1000130
 visibility: published
 
 areas:
@@ -38,8 +41,8 @@ organizations:
 
 dates:
   createdAt: "2026-04-14"
-  updatedAt: "2026-10-08"
-  lastVerifiedAt: "2026-10-08"
+  updatedAt: "2026-12-09"
+  lastVerifiedAt: "2026-12-09"
 
 description: |
   Der Samtgemeinderat erkannte ein neues Leitbild als strategische Grundlage
@@ -52,20 +55,18 @@ description: |
   den Bedarf nach mehr Platz, einem größeren und aktuelleren Medienbestand,
   digitalen Angeboten sowie familienfreundlichen Öffnungszeiten.
 
-  Der neue Beschlussvorschlag sieht einen zentralen, ebenerdigen und
-  barrierefreien Standort mit rund 500 Quadratmetern vor. Ein Anbau an das
-  Rathaus soll in einer Machbarkeitsstudie geprüft werden. Angestrebt werden
-  außerdem 20.000 bis 25.000 Medien, mindestens 1,5 Vollzeitstellen,
-  Öffnungszeiten in Richtung 18 Wochenstunden, Onleihe und weitere digitale
-  Angebote. Über zusätzliches Personal soll mit Haushalt und Stellenplan 2027
+  Am 7. Oktober 2026 beschloss der Rat die strukturelle Weiterentwicklung
+  einstimmig. Die Verwaltung soll einen zentralen, ebenerdigen und
+  barrierefreien Standort mit rund 500 Quadratmetern prüfen. Dazu gehört
+  auch ein möglicher Rathausanbau. Der Medienetat soll schrittweise steigen.
+  Der Beschluss strebt mindestens 1,5 Vollzeitstellen und, vorbehaltlich der
+  Anpassung des Stellenplans, Öffnungszeiten in Richtung 18 Wochenstunden an.
+  Über zusätzliches Personal soll im Haushalt und Stellenplan 2027
   entschieden werden.
 
-  Für den 2. September 2026 war eine Vorberatung im Ausschuss für Jugend,
-  Senioren und Integration angekündigt. Der Stufenplan stand anschließend
-  am 7. Oktober unter TOP 5 auf der Tagesordnung des Samtgemeinderates.
-  Die öffentlichen Beschlussseiten beider Sitzungen liefern bei der Prüfung
-  am 8. Oktober kein Ergebnis. Ein abschließender Beschluss über Maßnahmen
-  und Kosten ist durch die verlinkten Quellen nicht belegt.
+  Die Verwaltung soll dem Rat ein konkretisiertes Umsetzungs- und
+  Finanzkonzept mit Stufenplan zur Entscheidung vorlegen. Maßnahmen, die
+  unabhängig vom Standort möglich sind, sollen Vorrang haben.
 
 locations:
   - id: proposed-library-site
@@ -78,9 +79,8 @@ milestones:
     title: Samtgemeinderat beschließt Leitbild und Konzeptauftrag
     status: reached
   - date: "2026-10-07"
-    title: Vorgesehene Ratsentscheidung über den Stufenplan
-    description: Das Ergebnis ist durch die verlinkten öffentlichen Quellen nicht bestätigt.
-    status: planned
+    title: Samtgemeinderat beschließt den Rahmen für die Weiterentwicklung
+    status: reached
 
 sources:
   - title: Vorlage SGP/2026/1000
@@ -106,9 +106,9 @@ sources:
     sourceType: proposal
     url: https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001221&refresh=false&TOLFDNR=1008976
     accessedAt: "2026-10-08"
-  - title: Öffentliche Beschlussseite zum Samtgemeinderat am 7. Oktober, TOP 5, ohne Ergebnis
-    sourceType: website
+  - title: Öffentliche Niederschrift des Samtgemeinderates vom 7. Oktober 2026, TOP 5 und Abstimmung
+    sourceType: minutes
     url: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008976&SILFDNR=1000130
-    accessedAt: "2026-10-08"
+    accessedAt: "2026-12-09"
 
 positions: []

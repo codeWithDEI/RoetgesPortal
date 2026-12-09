@@ -34,16 +34,16 @@ items:
   - candidateId: 1000130/1008976
     decision: update-topic
     topicId: public-library-development
-    reason: The public Samtgemeinderat agenda schedules the library proposal for TOP 5 on 7 October. The result endpoint supplies no information; record the council stage without claiming adoption or assigning a new substantive activity date.
-    reviewedFingerprint: sha256:cf7d9edeb8039f5cf5dbdeee5952ac01c9843d876f28117ffc3ca8b5b1447d59
-    reviewedAt: "2026-10-08"
+    reason: The public minutes, TOP 5, record adoption of the development framework and a mandate to investigate a site.
+    reviewedFingerprint: sha256:9cfe231a7061c5adc0eaaf0ae215284ffce3cc7932b4bd1b944d62ad61089f43
+    reviewedAt: "2026-12-09"
 
   - candidateId: 1000130/1008977
     decision: update-topic
     topicId: adenbuettel-primary-school-extension
-    reason: The public Samtgemeinderat agenda schedules the amended school proposal for TOP 6 on 7 October. The result endpoint supplies no information; record the council stage, retain the verified 16 September proposal-change activity, and do not infer approval or construction.
-    reviewedFingerprint: sha256:00c7782c6854efe877605c60190e3a56770a38e2929b1c1990eba99684040082
-    reviewedAt: "2026-10-08"
+    reason: The public minutes, TOP 6, record approval of the modified design and correct the explanation for the cost estimate.
+    reviewedFingerprint: sha256:b55ccaa6cc8a92c9bfd764cb51a426d4bb96d69147dd992bb9359d6e9b06d1c2
+    reviewedAt: "2026-12-09"
 
   - candidateId: 1000128/1008842
     decision: update-topic
@@ -82,3 +82,33 @@ items:
     reason: The proposal advances a concrete school extension from concept to approval planning.
     reviewedFingerprint: sha256:70540a7a2a4070cfeb80e996140d499b9df1b688184a7a398b09c88db8087d77
     reviewedAt: "2026-09-04"
+
+  - candidateId: 1000130/1008973
+    decision: defer
+    reason: TOP 4 and its public attachment were read. The attachment lists earlier reports and subjects without substantive details for the relevant sections. Check the underlying public committee reports.
+    reviewedFingerprint: sha256:d07b7e602b8f9c7de2adde34e822595ec580cfd1c69c9c2cfcd2a0e317861183
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000131/1008827
+    decision: no-topic
+    reason: The public agenda records ceremonial recognition of council members, outside the portal scope.
+    reviewedFingerprint: sha256:e1a6391f170d6abecf5d3d4fe186ec9c09c7a0db9d59d5edc915ddc69f951c71
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000331/1009479
+    decision: no-topic
+    reason: The public agenda records ceremonial recognition of council members, outside the portal scope.
+    reviewedFingerprint: sha256:0b4b4de1d3a796ac36af6ea8b53b3c3ff9a65890310d41d9e55633537d5c9ad9
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000334/1010126
+    decision: defer
+    reason: The public proposal refers to a motion and an attachment. Check the public annex, the committee recommendation and any later council decision.
+    reviewedFingerprint: sha256:2a6d8a8fbc82305385ce5f290d98f05517aca81948bd04d97a3d30b864f20df1
+    reviewedAt: "2026-12-09"
+
+  - candidateId: 1000336/1010426
+    decision: defer
+    reason: The public agenda lists the citizens’ budget motion for 14 December. The meeting was still upcoming on the review date.
+    reviewedFingerprint: sha256:a1644266b8b58c08d4fe8da18978e60d5ab756f50728ac9520a62b255d1c236c
+    reviewedAt: "2026-12-09"

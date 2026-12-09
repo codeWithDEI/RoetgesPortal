@@ -1,4 +1,4 @@
-"""Discover public ALLRIS agenda changes for editorial review.
+"""Discover public ALLRIS agenda and document changes for editorial review.
 
 The scanner deliberately writes a non-public review queue. It never creates or
 updates published topics and it never reads non-public agenda sections.
@@ -15,11 +15,12 @@ import time
 import urllib.error
 import urllib.request
 from dataclasses import dataclass
-from datetime import date
+from datetime import date, datetime
 from html.parser import HTMLParser
 from pathlib import Path
 from typing import Any
 from urllib.parse import parse_qs, urljoin, urlparse
+from zoneinfo import ZoneInfo
 
 try:
     import yaml
@@ -63,6 +64,7 @@ class AgendaItem:
     proposal_id: str | None = None
     proposal_reference: str | None = None
     proposal_url: str | None = None
+    has_detail_page: bool = False
 
 
 def normalize_text(value: str) -> str:
@@ -73,6 +75,21 @@ def normalize_text(value: str) -> str:
 def query_identifier(url: str, name: str) -> str | None:
     values = parse_qs(urlparse(url).query).get(name, [])
     return values[0] if values else None
+
+
+def public_url(base_url: str, url: str) -> str:
+    absolute = urljoin(base_url, url)
+    parsed = urlparse(absolute)
+    base = urlparse(base_url)
+    if (
+        parsed.scheme != "https"
+        or parsed.netloc != base.netloc
+        or not parsed.path.startswith("/public/")
+        or "%" in parsed.path
+        or any(part in {".", ".."} for part in parsed.path.split("/"))
+    ):
+        raise MonitorError(f"refusing to request an untrusted public URL: {absolute}")
+    return absolute
 
 
 def extract_timer_url(document: str) -> str:
@@ -158,6 +175,7 @@ class MeetingParser(HTMLParser):
         self.body_name: str | None = None
         self.saw_agenda_table = False
         self.items: list[AgendaItem] = []
+        self._in_agenda_table = False
         self._public_section = False
         self._in_body = False
         self._in_row = False
@@ -173,9 +191,10 @@ class MeetingParser(HTMLParser):
         values = dict(attrs)
         if tag == "table" and values.get("id") == "toTreeTable":
             self.saw_agenda_table = True
+            self._in_agenda_table = True
         elif tag == "span" and values.get("id") == "sigremium":
             self._in_body = True
-        elif tag == "tr":
+        elif tag == "tr" and self._in_agenda_table:
             self._in_row = True
             self._cell_class = ""
             self._row_text = []
@@ -186,7 +205,7 @@ class MeetingParser(HTMLParser):
             self._cell_text.setdefault(self._cell_class, [])
         elif tag == "a":
             anchor_id = values.get("id", "") or ""
-            if self._in_body or anchor_id.startswith(("betreff_", "vo_")):
+            if self._in_body or (self._in_row and anchor_id.startswith(("betreff_", "vo_"))):
                 self._anchor = {
                     "id": anchor_id,
                     "href": values.get("href", "") or "",
@@ -220,15 +239,19 @@ class MeetingParser(HTMLParser):
         elif tag == "tr" and self._in_row:
             self._finish_row()
             self._in_row = False
+        elif tag == "table":
+            self._in_agenda_table = False
+            self._public_section = False
 
     def _finish_row(self) -> None:
-        row_text = normalize_text("".join(self._row_text))
-        if "Nichtöffentlicher Teil" in row_text:
-            self._public_section = False
-            return
-        if "Öffentlicher Teil" in row_text:
-            self._public_section = True
-            return
+        row_text = normalize_text("".join(self._row_text)).casefold()
+        if not self._row_anchors:
+            if re.match(r"nicht[\s-]*öffentlicher teil\b", row_text):
+                self._public_section = False
+                return
+            if row_text == "öffentlicher teil":
+                self._public_section = True
+                return
         if not self._public_section:
             return
 
@@ -283,6 +306,11 @@ class MeetingParser(HTMLParser):
                 proposal_id=proposal_id,
                 proposal_reference=proposal_reference,
                 proposal_url=proposal_url,
+                has_detail_page=(
+                    query_identifier(subject["href"], "TOLFDNR") == item_id
+                    and query_identifier(subject["href"], "SILFDNR")
+                    == query_identifier(self.meeting_url, "SILFDNR")
+                ),
             )
         )
 
@@ -293,6 +321,85 @@ def parse_meeting(document: str, meeting_url: str) -> MeetingParser:
     return parser
 
 
+class PublicDocumentParser(HTMLParser):
+    """Collect links from the document and attachment panels of public pages."""
+
+    def __init__(self, page_url: str, *, meeting: bool = False) -> None:
+        super().__init__(convert_charrefs=True)
+        self.page_url = page_url
+        self.meeting = meeting
+        self.links: dict[str, str] = {}
+        self._panel = ""
+        self._anchor: tuple[str, str, list[str]] | None = None
+        self._text_depth = 0
+        self._parts: list[str] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        values = dict(attrs)
+        if tag == "aside":
+            self._panel = values.get("id") or ""
+        if tag == "div" and not self.meeting:
+            classes = (values.get("class") or "").split()
+            if self._text_depth or {"docPart", "readOnly"}.issubset(classes):
+                self._text_depth += 1
+        if tag != "a":
+            return
+        classes = (values.get("class") or "").split()
+        href = values.get("href") or ""
+        is_document = self._panel == "dokumenteHeaderPanel" and "doclink" in classes
+        is_attachment = self._panel == "anlagenHeaderPanel" and "attlink" in classes
+        if href and not href.startswith("#") and "disable" not in classes:
+            if is_document or (is_attachment and not self.meeting):
+                self._anchor = (href, values.get("data-simpletooltip-text") or "", [])
+
+    def handle_data(self, data: str) -> None:
+        if self._anchor is not None:
+            self._anchor[2].append(data)
+        if self._text_depth:
+            self._parts.append(data)
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag == "aside":
+            self._panel = ""
+        if tag == "div" and self._text_depth:
+            self._text_depth -= 1
+            if self._text_depth == 0:
+                self._parts.append(" ")
+        if tag != "a" or self._anchor is None:
+            return
+        href, tooltip, parts = self._anchor
+        self._anchor = None
+        title = normalize_text("".join(parts))
+        if not title or re.search(r"nicht[\s-]*öffentlich|vertraulich", f"{title} {tooltip}", re.I):
+            return
+        if self.meeting and title.casefold() not in {
+            "protokoll öffentlich", "bekanntmachung", "nachtragsbekanntmachung",
+        }:
+            return
+        if title.casefold() == "sammeldokument" and "öffentlich" not in tooltip.casefold():
+            return
+        self.links[public_url(self.page_url, href)] = title
+
+    def documents(self) -> list[dict[str, str]]:
+        return [{"url": url, "title": title} for url, title in sorted(self.links.items())]
+
+    def text_digest(self) -> str | None:
+        text = normalize_text("".join(self._parts))
+        return hashlib.sha256(text.encode("utf-8")).hexdigest() if text else None
+
+
+def parse_document_page(html: str, page_url: str, *, meeting: bool = False) -> PublicDocumentParser:
+    parser = PublicDocumentParser(page_url, meeting=meeting)
+    parser.feed(html)
+    return parser
+
+
+class PublicRedirectHandler(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        public_url(req.full_url, newurl)
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
 class ContentMonitorClient:
     """Small, polite HTTP client restricted to the configured HTTPS host."""
 
@@ -301,18 +408,15 @@ class ContentMonitorClient:
         if parsed.scheme != "https" or not parsed.hostname:
             raise MonitorError("baseUrl must be an absolute HTTPS URL")
         self.base_url = base_url
-        self.hostname = parsed.hostname
         self.delay = delay
         self.timeout = timeout
         self.opener = urllib.request.build_opener(
+            PublicRedirectHandler(),
             urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar())
         )
 
     def get(self, url: str) -> str:
-        absolute_url = urljoin(self.base_url, url)
-        parsed = urlparse(absolute_url)
-        if parsed.scheme != "https" or parsed.hostname != self.hostname:
-            raise MonitorError(f"refusing to request an untrusted URL: {absolute_url}")
+        absolute_url = public_url(self.base_url, url)
 
         last_error: Exception | None = None
         for attempt in range(3):
@@ -413,7 +517,9 @@ def is_configured_body_name(
     return "rötgesbüttel" in normalized or normalized in configured_names
 
 
-def item_fingerprint(item: AgendaItem) -> str:
+def item_fingerprint(
+    item: AgendaItem, documents: list[dict[str, str]], page_digests: dict[str, str]
+) -> str:
     payload = {
         "id": item.item_id,
         "number": item.number,
@@ -423,6 +529,10 @@ def item_fingerprint(item: AgendaItem) -> str:
         "proposalReference": item.proposal_reference,
         "proposalUrl": item.proposal_url,
     }
+    if documents:
+        payload["documents"] = documents
+    if page_digests:
+        payload["pageDigests"] = page_digests
     encoded = json.dumps(
         payload, ensure_ascii=False, sort_keys=True, separators=(",", ":")
     ).encode("utf-8")
@@ -435,10 +545,15 @@ def build_meeting_record(
     body: dict[str, str],
     ignored_patterns: list[re.Pattern[str]],
     source_index: dict[str, dict[str, set[str]]],
+    *,
+    report_patterns: list[re.Pattern[str]] | None = None,
+    client: ContentMonitorClient | None = None,
+    meeting_documents: list[dict[str, str]] | None = None,
 ) -> dict[str, Any]:
     items: list[dict[str, Any]] = []
     for item in parsed.items:
-        if item.proposal_id is None and any(
+        is_report = any(pattern.search(item.title) for pattern in report_patterns or ())
+        if not is_report and item.proposal_id is None and any(
             pattern.search(item.title) for pattern in ignored_patterns
         ):
             continue
@@ -455,9 +570,30 @@ def build_meeting_record(
                 "reference": item.proposal_reference,
                 "url": item.proposal_url,
             }
+        documents_by_url: dict[str, dict[str, str]] = {}
+        page_digests: dict[str, str] = {}
+        if client:
+            pages = (
+                item.detail_url if item.has_detail_page else None,
+                item.proposal_url if item.proposal_id else None,
+            )
+            for page in pages:
+                if page is None:
+                    continue
+                parsed_page = parse_document_page(client.get(page), page)
+                for document in parsed_page.documents():
+                    documents_by_url[document["url"]] = document
+                digest = parsed_page.text_digest()
+                if digest:
+                    page_digests[page] = digest
+        documents = [documents_by_url[url] for url in sorted(documents_by_url)]
+        if documents:
+            record["documents"] = documents
+        if is_report:
+            record["mayorReport"] = True
         record["matchedTopicIds"] = matches
         record["reviewStatus"] = "tracked" if matches else "new"
-        record["fingerprint"] = item_fingerprint(item)
+        record["fingerprint"] = item_fingerprint(item, documents, page_digests)
         items.append(record)
 
     return {
@@ -472,6 +608,7 @@ def build_meeting_record(
             "level": body["level"],
         },
         "area": body["area"],
+        **({"documents": meeting_documents} if meeting_documents else {}),
         "agendaItems": items,
     }
 
@@ -546,6 +683,10 @@ def queue_report(
         for key in new_items.keys() & old_items.keys()
         if new_items[key] != old_items[key]
     )
+    changed_meeting_documents = sorted(
+        meeting_id for meeting_id, meeting in new_meetings.items()
+        if meeting.get("documents", []) != old_meetings.get(meeting_id, {}).get("documents", [])
+    )
 
     decisions_by_id = decision_index(decisions)
     unreviewed: list[tuple[str, str]] = []
@@ -554,14 +695,18 @@ def queue_report(
     no_topic: list[tuple[str, str]] = []
     deferred: list[tuple[str, str]] = []
     for key, item in new_items.items():
-        if item.get("reviewStatus") != "new":
-            continue
         candidate_id = f"{key[0]}/{key[1]}"
         decision = decisions_by_id.get(candidate_id)
-        if decision is None:
-            unreviewed.append(key)
-        elif decision.get("reviewedFingerprint") != item.get("fingerprint"):
+        if decision and decision.get("reviewedFingerprint") != item.get("fingerprint"):
             stale.append(key)
+        elif item.get("reviewStatus") == "tracked" and key in changed and decision is None:
+            unreviewed.append(key)
+        elif item.get("reviewStatus") == "tracked" and (
+            decision is None or decision.get("decision") in {"create-topic", "update-topic"}
+        ):
+            continue
+        elif decision is None:
+            unreviewed.append(key)
         elif decision.get("decision") in {"create-topic", "update-topic"}:
             planned.append(key)
         elif decision.get("decision") == "no-topic":
@@ -577,6 +722,7 @@ def queue_report(
         f"- New public agenda candidates: {len(added)}",
         f"- Changed candidates: {len(changed)}",
         f"- Removed candidates: {len(removed)}",
+        f"- Meetings with changed public document links: {len(changed_meeting_documents)}",
         f"- Candidates requiring editorial action: {len(actionable)}",
         f"- Unreviewed candidates: {len(unreviewed)}",
         f"- Planned topic changes: {len(planned)}",
@@ -584,6 +730,11 @@ def queue_report(
         f"- Decisions recorded as no topic: {len(no_topic)}",
         f"- Deferred candidates: {len(deferred)}",
     ]
+    if changed_meeting_documents:
+        lines.extend(["", "## Changed public meeting documents"])
+        for meeting_id in changed_meeting_documents:
+            meeting = new_meetings[meeting_id]
+            lines.append(f"- `{meeting_id}` — {meeting['title']} ({meeting['date']})")
     if added:
         lines.extend(["", "## New source candidates"])
         for meeting_id, item_id in added:
@@ -658,6 +809,10 @@ def scan(
         re.compile(pattern, re.IGNORECASE)
         for pattern in config["ignoredAgendaTitlePatterns"]
     ]
+    report_patterns = [
+        re.compile(pattern, re.IGNORECASE)
+        for pattern in config["mayorReportTitlePatterns"]
+    ]
 
     discovered: dict[str, CalendarMeeting] = {}
     for year, month in scan_months:
@@ -669,7 +824,8 @@ def scan(
         discovered.values(),
         key=lambda value: (value.meeting_date, value.meeting_time, value.meeting_id),
     ):
-        parsed = parse_meeting(client.get(meeting.url), meeting.url)
+        html = client.get(meeting.url)
+        parsed = parse_meeting(html, meeting.url)
         if parsed.body_id is None:
             if is_configured_body_name(parsed.body_name, config["bodies"]):
                 raise MonitorError(
@@ -690,6 +846,9 @@ def scan(
                 config["bodies"][parsed.body_id],
                 ignored_patterns,
                 source_index,
+                report_patterns=report_patterns,
+                client=client,
+                meeting_documents=parse_document_page(html, meeting.url, meeting=True).documents(),
             )
         )
 
@@ -714,7 +873,10 @@ def parse_arguments() -> argparse.Namespace:
     parser.add_argument("--decisions", type=Path, default=DEFAULT_DECISIONS)
     parser.add_argument("--report", type=Path)
     parser.add_argument("--months", type=int)
-    parser.add_argument("--today", type=date.fromisoformat, default=date.today())
+    parser.add_argument(
+        "--today", type=date.fromisoformat,
+        default=datetime.now(ZoneInfo("Europe/Berlin")).date(),
+    )
     return parser.parse_args()
 
 

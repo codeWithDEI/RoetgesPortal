@@ -11,15 +11,22 @@
     ],
     "dates": {
       "createdAt": "2026-08-31",
-      "lastVerifiedAt": "2026-10-08",
-      "updatedAt": "2026-10-08"
+      "lastVerifiedAt": "2026-12-09",
+      "updatedAt": "2026-12-09"
     },
-    "description": "Die Samtgemeinde hatte bereits grundsätzlich beschlossen, an der\nGrundschule Adenbüttel zusätzliche Räume zu schaffen. Der nun vorgelegte\nEntwurf des Architekturbüros Gödde konkretisiert das Vorhaben: Geplant ist\nein rund 67,15 Quadratmeter großer allgemeiner Unterrichtsraum für 26\nSchülerinnen und Schüler in vorgefertigter Holzständerbauweise.\n\nZugleich soll die bestehende Mensa in den angrenzenden Unterrichtsraum\nerweitert werden. Der ursprüngliche Entwurf sah darin einen abgetrennten\nDifferenzierungsraum vor. Die Folgevorlage SGP/2026/1084-01 berichtet von\neiner Änderung des Beschlussvorschlags im Bauausschuss am 16. September\n2026: In Abstimmung mit der Schulleitung soll dieser Raum entfallen und\nder Durchbruch zur bestehenden Mensa kleiner werden.\n\nFür den Anbau soll wegen der kleinen Dachfläche und der bereits\nweitgehend mit Photovoltaik belegten Bestandsdächer eine Ausnahme von einer\nzusätzlichen Photovoltaikanlage beantragt werden.\n\nDer Beschlussvorschlag beziffert die aktuellen Kosten auf 762.000 Euro. Im\nHaushalt stehen 750.000 Euro zur Verfügung; die Mehrkosten von rund 12.000\nEuro sollen aus der Investitionsnummer für die Aufstockung der Mensa in\nMeine gedeckt werden.\n\nDer Nachtrag zur Folgevorlage erklärt die Mehrkosten mit 8.000 Euro für\neine Machbarkeitsstudie, 2.000 Euro für Prüfung und Genehmigung durch den\nLandkreis sowie 2.000 Euro für Aufrundungen der Kostenschätzungen.\n\nNach den für den 8. und 16. September vorgesehenen Schul- und\nBauausschusssitzungen stand die geänderte Vorlage am 24. September 2026\nunter TOP 6 auf der Tagesordnung des Finanzausschusses. Die neue\nBeratungsfolge sieht anschließend eine Empfehlung des\nSamtgemeindeausschusses und die abschließende Entscheidung des\nSamtgemeinderates vor. Dort stand der geänderte Entwurf am 7. Oktober\nunter TOP 6 auf der Tagesordnung. Die am 8. Oktober geprüften öffentlichen\nBeschlussseiten des Finanz- und Samtgemeinderates liefern kein Ergebnis.\nEine endgültige Zustimmung oder ein Baubeginn ist durch die verlinkten\nQuellen nicht bestätigt.\n",
+    "description": "Die Samtgemeinde hatte bereits grundsätzlich beschlossen, an der\nGrundschule Adenbüttel zusätzliche Räume zu schaffen. Der nun vorgelegte\nEntwurf des Architekturbüros Gödde konkretisiert das Vorhaben: Geplant ist\nein rund 67,15 Quadratmeter großer allgemeiner Unterrichtsraum für 26\nSchülerinnen und Schüler in vorgefertigter Holzständerbauweise.\n\nZugleich soll die bestehende Mensa in den angrenzenden Unterrichtsraum\nerweitert werden. Der ursprüngliche Entwurf sah darin einen abgetrennten\nDifferenzierungsraum vor. Die Folgevorlage SGP/2026/1084-01 berichtet von\neiner Änderung des Beschlussvorschlags im Bauausschuss am 16. September\n2026: In Abstimmung mit der Schulleitung soll dieser Raum entfallen und\nder Durchbruch zur bestehenden Mensa kleiner werden.\n\nFür den Anbau soll wegen der kleinen Dachfläche und der bereits\nweitgehend mit Photovoltaik belegten Bestandsdächer eine Ausnahme von einer\nzusätzlichen Photovoltaikanlage beantragt werden.\n\nDer Beschlussvorschlag beziffert die aktuellen Kosten auf 762.000 Euro. Im\nHaushalt stehen 750.000 Euro zur Verfügung; die Mehrkosten von rund 12.000\nEuro sollen aus der Investitionsnummer für die Aufstockung der Mensa in\nMeine gedeckt werden.\n\nAm 7. Oktober 2026 beschloss der Samtgemeinderat die geänderte\nGenehmigungsplanung einstimmig. Das Protokoll hält fest, dass die\nBegründung der Mehrkosten im Nachtrag der Vorlage in der Sitzung\nkorrigiert wurde. Der Rat bestätigte die Kostenschätzung von\n762.000 Euro und die Deckung der rund 12.000 Euro über die\nInvestitionsnummer für die Mensa in Meine.\n",
     "id": "adenbuettel-primary-school-extension",
     "latestActivity": {
-      "date": "2026-09-16",
-      "sourceUrl": "https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001481&refresh=false&TOLFDNR=1008842",
-      "summary": "Laut Folgevorlage wurde der Beschlussvorschlag im Bauausschuss geändert: Der Differenzierungsraum soll entfallen und der Durchbruch zur bestehenden Mensa kleiner werden.\n"
+      "date": "2026-10-07",
+      "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008977&SILFDNR=1000130",
+      "summary": "Der Samtgemeinderat stimmte der geänderten Genehmigungsplanung zu."
+    },
+    "latestDecision": {
+      "body": "Samtgemeinderat Papenteich",
+      "date": "2026-10-07",
+      "outcome": "adopted",
+      "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008977&SILFDNR=1000130",
+      "summary": "Der Rat beschloss die Genehmigungsplanung mit einer Kostenschätzung von 762.000 Euro und bestätigte die Änderungen am Mensaentwurf.\n"
     },
     "locations": [
       {
@@ -43,9 +50,8 @@
       },
       {
         "date": "2026-10-07",
-        "description": "Das Ergebnis ist durch die verlinkten öffentlichen Quellen nicht bestätigt.",
-        "status": "planned",
-        "title": "Vorgesehene Ratsentscheidung über die geänderte Genehmigungsplanung"
+        "status": "reached",
+        "title": "Samtgemeinderat beschließt die geänderte Genehmigungsplanung"
       }
     ],
     "organizations": [
@@ -94,19 +100,19 @@
         "url": "https://www.papenteich.sitzung-online.de/public/vo020?VOLFDNR=1001481&refresh=false&TOLFDNR=1008977"
       },
       {
-        "accessedAt": "2026-10-08",
-        "sourceType": "website",
-        "title": "Öffentliche Beschlussseite zum Samtgemeinderat am 7. Oktober, TOP 6, ohne Ergebnis",
+        "accessedAt": "2026-12-09",
+        "sourceType": "minutes",
+        "title": "Öffentliche Niederschrift des Samtgemeinderates vom 7. Oktober 2026, TOP 6 und Abstimmung",
         "url": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008977&SILFDNR=1000130"
       }
     ],
-    "status": "council",
+    "status": "decided",
     "statusBasis": {
       "scope": "topic",
-      "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to010?SILFDNR=1000130&refresh=false",
-      "summary": "Der geänderte Vorschlag stand am 7. Oktober 2026 unter TOP 6 auf der Tagesordnung des Samtgemeinderates. Die Ratsbefassung ist belegt; die öffentliche Beschlussseite liefert bei der Prüfung am 8. Oktober noch kein Ergebnis. Eine abschließende Zustimmung bleibt unbestätigt.\n"
+      "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1008977&SILFDNR=1000130",
+      "summary": "Der Samtgemeinderat hat die geänderte Genehmigungsplanung am 7. Oktober 2026 unter TOP 6 beschlossen.\n"
     },
-    "summary": "Der geänderte Vorschlag sieht einen neuen Unterrichtsraum und eine größere Mensa ohne Differenzierungsraum vor. Veranschlagt sind 762.000 Euro; die abschließende Zustimmung zu diesem Entwurf ist durch die verlinkten Quellen nicht bestätigt.\n",
+    "summary": "Der Samtgemeinderat hat den geänderten Entwurf für einen neuen Unterrichtsraum und eine größere Mensa ohne Differenzierungsraum als Genehmigungsplanung beschlossen. Die Kostenschätzung liegt bei 762.000 Euro.\n",
     "title": "Erweiterung der Grundschule Adenbüttel",
     "visibility": "published"
   }

@@ -282,7 +282,7 @@ class BuildPortalTests(unittest.TestCase):
             self.assertFalse((output / "topics/example-topic.json").exists())
             activity_index = json.loads((output / "latest-activity.json").read_text())
             self.assertEqual(49, activity_index["coverage"]["publishedTopics"])
-            self.assertEqual(20, activity_index["coverage"]["topicsWithLatestActivity"])
+            self.assertEqual(21, activity_index["coverage"]["topicsWithLatestActivity"])
             local_items = [
                 item for item in activity_index["items"]
                 if "municipality-roetgesbuettel" in item["organizations"]

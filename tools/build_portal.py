@@ -272,17 +272,8 @@ def clean_owned_outputs(output_root: Path) -> None:
         if path.exists():
             shutil.rmtree(path)
 
-    search_index = output_root / "search-index.json"
-    if search_index.exists():
-        search_index.unlink()
-
-    areas = output_root / "areas.json"
-    if areas.exists():
-        areas.unlink()
-
-    activity_index = output_root / "latest-activity.json"
-    if activity_index.exists():
-        activity_index.unlink()
+    for filename in ("search-index.json", "areas.json", "latest-activity.json", "source-review.json"):
+        (output_root / filename).unlink(missing_ok=True)
 
 
 def build_portal(
@@ -296,6 +287,19 @@ def build_portal(
         raise ValueError(f"Content validation failed:\n{formatted}")
 
     clean_owned_outputs(output_root)
+
+    review = documents["sourceReview"]["source-review"]["latestComplete"]
+    write_json(
+        output_root / "source-review.json",
+        {
+            "schemaVersion": SCHEMA_VERSION,
+            "latestComplete": (
+                {key: review[key] for key in ("date", "outcome", "scope", "sources")}
+                if review is not None
+                else None
+            ),
+        },
+    )
 
     published_topics = sorted(
         (

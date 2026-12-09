@@ -16,6 +16,9 @@ that political content is true.
   and [content model](docs/architecture/content-model.md). For deployment work,
   read the [deployment runbook](docs/operations/deployment.md) and
   [self-hosting instructions](deploy/README.md).
+- For a recurring source review, follow the [source-review runbook](docs/operations/source-review.md).
+  Advance `latestComplete` only after editorial verification of the full
+  documented scope, including a complete review with no new relevant material.
 - Verify technical claims against tracked code, configuration, and tests.
   Distinguish implemented behavior, documented policy, and future proposals.
   Record gaps as `Unknown / not documented in repository`; do not invent details.

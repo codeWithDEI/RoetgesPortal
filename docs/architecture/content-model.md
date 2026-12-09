@@ -67,6 +67,24 @@ distinct from a directly inspected resolution or independently verified
 implementation; see the
 [report attribution policy](../governance/editorial-policy.md#mayors-reports-in-public-minutes).
 
+### Editorial source review
+
+[`content/editorial/source-review.yaml`](../../content/editorial/source-review.yaml)
+records the latest complete editorial inspection of the public sources within a
+stated publication interval. `latestComplete: null` is the initial state.
+A complete review contains the actual review date, outcome, interval and scope
+description, checked source links, and a dated editorial record. Pending
+editorial work has source references in the YAML when the outcome is
+`pending-editorial`. An incomplete inspection is documented in its review
+record while the latest complete entry stays in effect.
+
+The generator writes `source-review.json` with `schemaVersion` and either
+`latestComplete: null` or the date, outcome, scope and source links. Internal
+work items and the Markdown record path are excluded. The date describes the
+site-wide review and is independent of topic updates, verification dates and
+substantiated developments. Scanner, build and deployment timestamps have no
+role in this contract. See the [editorial runbook](../operations/source-review.md).
+
 ### Datasets
 
 Files under `content/datasets/` register reusable inputs. A dataset can point
