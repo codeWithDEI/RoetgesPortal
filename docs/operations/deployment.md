@@ -87,7 +87,8 @@ certificate and demo data volumes.
 
 ## Production release procedure
 
-1. Merge a reviewed pull request with green checks.
+1. Merge a reviewed pull request with green checks. For an editorial source
+   review, this approves the report and its generated data for the release.
 2. Record the currently deployed commit as the rollback target.
 3. Fast-forward the server checkout of `main` to the reviewed merge commit.
 4. Rebuild and recreate the Compose services from that exact checkout.

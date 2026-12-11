@@ -39,31 +39,58 @@ review in `docs/operations/source-review.md` and open a draft pull request.”**
    every material claim, apply the status and decision rules, and attribute
    report-derived statements in the topic and source title. Keep topic activity,
    update and verification dates independent. Carry forward material blockers.
-5. Write `docs/reviews/source-review-YYYY-MM-DD.md` with the actual inspection
-   date, interval, bodies, source links, material findings with agenda items or
-   document sections, dispositions, topics changed and open work. List failures
-   or uninspected relevant sources with the reason and what remains to be done.
+5. Write `docs/reviews/source-review-YYYY-MM-DD.md` and use the actual inspection
+   date in the filename. In the report body, document the bodies inspected,
+   material findings with source links and agenda items or document sections,
+   dispositions, topics changed and open work. List failures or uninspected
+   relevant sources with the reason and what remains to be done.
    Distinguish future meetings and material confirmed as not yet published from
    inaccessible or unexamined evidence. Revisit unpublished material in the next
    review. An inaccessible or unexamined source required for the declared scope
-   makes the review incomplete. Keep the prior complete record in
-   [`content/editorial/source-review.yaml`](../../content/editorial/source-review.yaml)
-   in that case, including `null` before the first complete review.
-6. After full coverage, set `latestComplete.date` to the actual editorial
-   completion date even if no topic changed. Set `scope.from` and
-   `scope.through` to the publication interval, write a German scope description
-   and German titles for the official `sources`, and set `record` to the dated
-   Markdown file. Choose `no-new-publications` if no relevant new material
-   requires action, `incorporated` if the material was fully incorporated, or
-   `pending-editorial` if relevant publications were inspected and editorial
-   work remains. For `pending-editorial`, list the open work with source
-   `title` and `url` in `pending`; it takes precedence over incorporated work.
-   Carry forward unresolved editorial work from earlier reviews. Use the
-   incomplete path above for missing source coverage.
+   makes the review incomplete. Use `outcome: incomplete` in that report's
+   YAML front matter. The portal uses the most recent complete report.
+6. After full coverage, set the outcome in the same report. Use
+   `no-new-publications` if no relevant new material requires action,
+   `incorporated` if the material was fully incorporated, or `pending-editorial`
+   if relevant publications were inspected and editorial work remains. Write the
+   publication interval, a German scope description and official source links
+   with German titles in the front matter. For `pending-editorial`, list the
+   open work with source `title` and `url` in `pending`. It takes precedence
+   over incorporated work. Carry forward unresolved editorial work from earlier
+   reviews. See the [front matter example](#report-front-matter).
 7. Run the [full relevant validation chain](../PROJECT.md#validation-commands).
    Rebuild and synchronize public data, inspect the queue and generated diffs,
    build the web app before web tests, and run lint. Check the public wording
-   and cited evidence as well as the build. Submit a draft PR with the outcome,
-   exact evidence for material claims, gaps, test results and any conflicts of
-   interest. Request independent review for sensitive changes. Leave merge and
-   production deployment to the reviewed release process.
+   and cited evidence as well as the build. Open a draft PR that links to the
+   report for the outcome, evidence and gaps. Include test results and any
+   conflicts of interest in the PR. Request independent review for sensitive
+   changes. Merging the PR into `main` approves the report for the next regular
+   [production release](deployment.md#production-release-procedure). Complete
+   reviews with no topic changes also go through a PR. A merged incomplete
+   report can accompany verified topic changes and is excluded from selection
+   for the site-wide review notice.
+
+## Report front matter
+
+Use the following structure at the start of the report. Replace the sample
+interval and sources with the verified scope. Quote the dates as YAML strings.
+Write the evidence and findings as Markdown below the closing delimiter.
+
+```yaml
+---
+outcome: no-new-publications
+scope:
+  from: "2026-01-01"
+  through: "2026-01-31"
+  description: Öffentliche Sitzungsunterlagen und amtliche Bekanntmachungen im Prüfzeitraum.
+sources:
+  - title: Öffentliches Bürgerinformationssystem Papenteich
+    url: https://www.papenteich.sitzung-online.de/public/si010
+---
+```
+
+An incomplete report can use a front matter block with just `outcome: incomplete`.
+The portal's display date comes from the report filename. The publication
+interval can end earlier. The generator validates the report metadata and
+derives the checked-in public artifacts from it. The review report is the
+only source to edit.

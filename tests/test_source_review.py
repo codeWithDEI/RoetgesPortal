@@ -25,28 +25,24 @@ class SourceReviewTests(unittest.TestCase):
             shutil.copytree(REPOSITORY_ROOT / directory, self.root / directory)
         self.output = self.root / "output"
         self.artifact = self.output / "source-review.json"
-        self.metadata = self.root / "content/editorial/source-review.yaml"
         self.record = self.root / "docs/reviews/source-review-2026-10-12.md"
         self.record.parent.mkdir(parents=True)
 
-    def write_review(self, review):
-        self.metadata.write_text(
-            yaml.safe_dump({"id": "source-review", "version": 1, "latestComplete": review}),
+    def write_review(self, review, record=None):
+        (record or self.record).write_text(
+            f"---\n{yaml.safe_dump(review, allow_unicode=True)}---\n\n# Fixture review\n",
             encoding="utf-8",
         )
 
     def review(self, outcome="no-new-publications"):
-        self.record.write_text("# Fixture review\n", encoding="utf-8")
         return {
-            "date": "2026-10-12",
             "outcome": outcome,
             "scope": {"from": "2026-10-01", "through": "2026-10-12", "description": "Öffentliche Sitzungen"},
             "sources": [{"title": "Bürgerinformationssystem", "url": "https://example.org/public/"}],
-            "record": self.record.relative_to(self.root).as_posix(),
         }
 
     def test_initial_state_and_successful_review_without_topic_changes(self):
-        self.write_review(None)
+        self.write_review({"outcome": "incomplete"})
         build_portal(self.root, self.output)
         self.assertIsNone(json.loads(self.artifact.read_text())["latestComplete"])
         activities = (self.output / "latest-activity.json").read_bytes()
@@ -84,7 +80,7 @@ class SourceReviewTests(unittest.TestCase):
             if key != "relevantAreaIds"
         })
 
-    def test_pending_editorial_work_is_valid_but_its_details_are_private(self):
+    def test_pending_editorial_work_is_valid_but_its_details_are_excluded_from_export(self):
         review = self.review("pending-editorial")
         self.write_review(review)
         self.assertTrue(validate_repository(self.root)[1])
@@ -102,22 +98,41 @@ class SourceReviewTests(unittest.TestCase):
         build_portal(self.root, self.output)
         last_complete = self.artifact.read_bytes()
 
-        # A failed attempt can add a dated note while leaving the last complete entry alone.
         failed_record = self.record.with_name("source-review-2026-10-20.md")
-        failed_record.write_text("# Incomplete: public minutes inaccessible\n", encoding="utf-8")
+        self.write_review({"outcome": "incomplete"}, failed_record)
         build_portal(self.root, self.output)
         self.assertEqual(last_complete, self.artifact.read_bytes())
 
-        self.write_review({**review, "date": "2026-10-20", "outcome": "incomplete"})
-        with self.assertRaisesRegex(ValueError, "latestComplete.outcome"):
+        self.write_review({"outcome": "incorporated"}, failed_record)
+        with self.assertRaisesRegex(ValueError, "source-review-2026-10-20.md:.*'scope' is a required property"):
             build_portal(self.root, self.output)
         self.assertEqual(last_complete, self.artifact.read_bytes())
 
-    def test_review_requires_a_dated_record_and_coherent_scope(self):
+    def test_newest_complete_report_is_selected_by_inspection_date(self):
+        newest_record = self.record.with_name("source-review-2026-10-14.md")
+        newest_review = self.review("incorporated")
+        newest_review["scope"]["through"] = "2026-10-13"
+        self.write_review(newest_review, newest_record)
+        self.write_review(self.review())
+        build_portal(self.root, self.output)
+        public = json.loads(self.artifact.read_text())["latestComplete"]
+        self.assertEqual("2026-10-14", public["date"])
+        self.assertEqual(newest_review["scope"], public["scope"])
+        self.assertEqual("incorporated", public["outcome"])
+
+    def test_report_requires_valid_filename_and_coherent_scope(self):
         review = self.review()
         review["scope"]["through"] = "2026-10-13"
-        self.record.unlink()
         self.write_review(review)
+        self.write_review({"outcome": "incomplete"}, self.record.with_name("source-review-latest.md"))
         _, errors = validate_repository(self.root)
-        self.assertTrue(any("scope.from <= scope.through <= date" in error for error in errors))
-        self.assertTrue(any("record must point to the dated review file" in error for error in errors))
+        self.assertTrue(any("scope.from <= scope.through <= report date" in error for error in errors))
+        self.assertTrue(any("expected a report named" in error for error in errors))
+
+    def test_report_requires_front_matter_and_a_body(self):
+        self.record.write_text("# Fixture review without metadata\n", encoding="utf-8")
+        empty_record = self.record.with_name("source-review-2026-10-13.md")
+        empty_record.write_text("---\noutcome: incomplete\n---\n", encoding="utf-8")
+        _, errors = validate_repository(self.root)
+        self.assertTrue(any("expected YAML front matter" in error for error in errors))
+        self.assertTrue(any("expected an editorial report" in error for error in errors))

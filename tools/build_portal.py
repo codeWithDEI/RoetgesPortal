@@ -288,14 +288,21 @@ def build_portal(
 
     clean_owned_outputs(output_root)
 
-    review = documents["sourceReview"]["source-review"]["latestComplete"]
+    reviews = documents["sourceReviews"]
+    latest = max(
+        (review_date for review_date, review in reviews.items() if review["outcome"] != "incomplete"),
+        default=None,
+    )
     write_json(
         output_root / "source-review.json",
         {
             "schemaVersion": SCHEMA_VERSION,
             "latestComplete": (
-                {key: review[key] for key in ("date", "outcome", "scope", "sources")}
-                if review is not None
+                {
+                    "date": latest,
+                    **{key: reviews[latest][key] for key in ("outcome", "scope", "sources")},
+                }
+                if latest is not None
                 else None
             ),
         },
