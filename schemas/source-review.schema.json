@@ -1,52 +1,42 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "RötgesPortal editorial source review",
+  "title": "RötgesPortal editorial source review report front matter",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "version", "latestComplete"],
+  "required": ["outcome"],
   "properties": {
-    "id": {"const": "source-review"},
-    "version": {"const": 1},
-    "latestComplete": {
-      "type": ["object", "null"],
+    "outcome": {"enum": ["incomplete", "no-new-publications", "incorporated", "pending-editorial"]},
+    "scope": {
+      "type": "object",
       "additionalProperties": false,
-      "required": ["date", "outcome", "scope", "sources", "record"],
+      "required": ["from", "through", "description"],
       "properties": {
-        "date": {"type": "string", "format": "date"},
-        "outcome": {"enum": ["no-new-publications", "incorporated", "pending-editorial"]},
-        "scope": {
-          "type": "object",
-          "additionalProperties": false,
-          "required": ["from", "through", "description"],
-          "properties": {
-            "from": {"type": "string", "format": "date"},
-            "through": {"type": "string", "format": "date"},
-            "description": {"type": "string", "pattern": "\\S"}
-          }
-        },
-        "sources": {
-          "type": "array",
-          "minItems": 1,
-          "uniqueItems": true,
-          "items": {"$ref": "#/$defs/source"}
-        },
-        "record": {
-          "type": "string",
-          "pattern": "^docs/reviews/source-review-[0-9]{4}-[0-9]{2}-[0-9]{2}\\.md$"
-        },
-        "pending": {
-          "type": "array",
-          "minItems": 1,
-          "uniqueItems": true,
-          "items": {"$ref": "#/$defs/source"}
-        }
-      },
-      "if": {"type": "object", "properties": {"outcome": {"const": "pending-editorial"}}},
+        "from": {"type": "string", "format": "date"},
+        "through": {"type": "string", "format": "date"},
+        "description": {"type": "string", "pattern": "\\S"}
+      }
+    },
+    "sources": {"$ref": "#/$defs/sourceList"},
+    "pending": {"$ref": "#/$defs/sourceList"}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"outcome": {"const": "incomplete"}}},
+      "else": {"required": ["scope", "sources"]}
+    },
+    {
+      "if": {"properties": {"outcome": {"const": "pending-editorial"}}},
       "then": {"required": ["pending"]},
       "else": {"properties": {"pending": false}}
     }
-  },
+  ],
   "$defs": {
+    "sourceList": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"$ref": "#/$defs/source"}
+    },
     "source": {
       "type": "object",
       "additionalProperties": false,

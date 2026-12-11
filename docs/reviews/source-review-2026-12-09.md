@@ -1,3 +1,7 @@
+---
+outcome: incomplete
+---
+
 # Editorial source review attempt, 9 December 2026
 
 **Incomplete.** The October–December ALLRIS discovery pass succeeded, but

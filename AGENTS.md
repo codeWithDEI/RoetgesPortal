@@ -17,7 +17,7 @@ that political content is true.
   read the [deployment runbook](docs/operations/deployment.md) and
   [self-hosting instructions](deploy/README.md).
 - For a recurring source review, follow the [source-review runbook](docs/operations/source-review.md).
-  Advance `latestComplete` only after editorial verification of the full
+  Record a complete outcome only after editorial verification of the full
   documented scope, including a complete review with no new relevant material.
 - Verify technical claims against tracked code, configuration, and tests.
   Distinguish implemented behavior, documented policy, and future proposals.

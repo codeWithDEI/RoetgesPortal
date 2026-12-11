@@ -36,7 +36,7 @@ consumes those artifacts. No production database is required.
 | `content/locations/` | Topic geometry and historic Rötgesmarkt GeoJSON |
 | `content/areas/` | Administrative area hierarchy |
 | `content/datasets/`, `content/views/` | Dataset registrations and independent list/map views |
-| `content/editorial/` | Latest fully documented editorial source review |
+| `docs/reviews/` | Dated source-review reports with YAML metadata and other review evidence |
 | `config/`, `content/review/` | Source-monitor configuration, candidate queue, human decision ledger |
 | `schemas/` | JSON Schema contracts for editorial and review data |
 | `tools/`, `tests/` | Python validation, generation, legacy import, source monitor, tests |
@@ -126,7 +126,7 @@ document will remain available. See [content monitoring](operations/content-moni
 | Dataset | ID, metadata, type (`topics` or `geojson`), input path, optional legacy normalization |
 | View | ID, route, visibility, named dataset selections/filters/sorts, and exactly one list or map presentation |
 | Review candidate / decision | Scanner evidence hint versus human disposition, linked topic, reason, reviewed fingerprint/date |
-| Editorial source review | Completion date, outcome, publication interval and inspected official sources, with a dated review record and optional pending work |
+| Editorial source review | Dated Markdown report with YAML outcome, publication interval, inspected official sources, and optional pending work |
 
 Schemas in [schemas/](../schemas) are the field-level contracts. Categories and
 organizations are topic string IDs, not separate database tables or implemented
@@ -180,11 +180,12 @@ Public meeting metadata -> scan_sitzung_online.py -> review queue
   agenda and linked document metadata. Human decisions live under
   `content/review/decisions/`; changed fingerprints require renewed review.
   See the [monitor runbook](operations/content-monitoring.md).
-- The [editorial source review](operations/source-review.md) records complete
-  coverage in YAML and dated evidence in Markdown. The generator projects the
-  completion date and outcome to the site header and the checked scope and
-  sources to the project page. Incomplete runs leave the last complete review
-  in place. The portal displays an explicit initial state until one exists.
+- The [editorial source review](operations/source-review.md) stores scope,
+  sources and outcome in the dated Markdown report's YAML front matter.
+  The generator uses the newest complete report's inspection date and outcome
+  in the site header and its checked scope and sources on the project page.
+  The portal shows an explicit initial state until there is a complete report.
+  Merging the report's PR into `main` is the editorial approval for release.
 
 ## Content rules and verification
 

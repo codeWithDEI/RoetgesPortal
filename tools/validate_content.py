@@ -26,7 +26,6 @@ COLLECTIONS = {
     "topics": ("content/topics", "schemas/topic.schema.json"),
     "datasets": ("content/datasets", "schemas/dataset.schema.json"),
     "views": ("content/views", "schemas/view.schema.json"),
-    "sourceReview": ("content/editorial", "schemas/source-review.schema.json"),
     "review": ("content/review", "schemas/content-review.schema.json"),
     "reviewDecisions": (
         "content/review/decisions",
@@ -394,34 +393,50 @@ def validate_monitor_configuration(
     return errors
 
 
-def validate_source_review(
-    documents: dict[str, dict[str, Any]], repository_root: Path
-) -> list[str]:
-    path = "content/editorial/source-review.yaml"
-    if "source-review" not in documents:
-        return [f"{path}: document is required (use latestComplete: null before the first review)"]
-
-    review = documents["source-review"].get("latestComplete")
-    if not isinstance(review, dict):
-        return []
-
+def load_source_reviews(
+    repository_root: Path,
+) -> tuple[dict[str, dict[str, Any]], list[str]]:
+    """Validate the YAML front matter in each dated editorial review report."""
+    schema = load_json(repository_root / "schemas/source-review.schema.json")
+    Draft202012Validator.check_schema(schema)
+    validator = Draft202012Validator(schema, format_checker=FormatChecker())
+    reviews: dict[str, dict[str, Any]] = {}
     errors: list[str] = []
-    scope = review.get("scope")
-    if isinstance(scope, dict):
+
+    for path in sorted((repository_root / "docs/reviews").glob("source-review-*.md")):
+        relative = path.relative_to(repository_root)
         try:
-            start = date.fromisoformat(scope["from"])
-            end = date.fromisoformat(scope["through"])
-            reviewed = date.fromisoformat(review["date"])
-        except (KeyError, TypeError, ValueError):
-            pass  # The schema reports invalid or missing dates.
-        else:
+            if not re.fullmatch(r"source-review-[0-9]{4}-[0-9]{2}-[0-9]{2}\.md", path.name):
+                raise ValueError("expected a report named source-review-YYYY-MM-DD.md")
+            reviewed = date.fromisoformat(path.stem.removeprefix("source-review-"))
+            if resolve_repository_path(relative.as_posix(), repository_root) is None:
+                raise ValueError("report path escapes the repository")
+            lines = path.read_text(encoding="utf-8").splitlines()
+            if not lines or lines[0] != "---" or "---" not in lines[1:]:
+                raise ValueError("expected YAML front matter delimited by ---")
+            end_of_metadata = lines.index("---", 1)
+            if not any(line.strip() for line in lines[end_of_metadata + 1:]):
+                raise ValueError("expected an editorial report after the YAML front matter")
+            review = yaml.safe_load("\n".join(lines[1:end_of_metadata]))
+        except (OSError, ValueError, yaml.YAMLError) as error:
+            errors.append(f"{relative}: {error}")
+            continue
+
+        schema_errors = sorted(validator.iter_errors(review), key=lambda error: error.json_path)
+        if schema_errors:
+            for error in schema_errors:
+                errors.append(f"{relative}:{format_path(error.absolute_path)}: {error.message}")
+            continue
+
+        if "scope" in review:
+            start = date.fromisoformat(review["scope"]["from"])
+            end = date.fromisoformat(review["scope"]["through"])
             if not start <= end <= reviewed:
-                errors.append(f"{path}: expected scope.from <= scope.through <= date")
-            record = review.get("record")
-            expected = f"docs/reviews/source-review-{reviewed.isoformat()}.md"
-            if record != expected or not (repository_root / expected).is_file():
-                errors.append(f"{path}: record must point to the dated review file {expected}")
-    return errors
+                errors.append(f"{relative}: expected scope.from <= scope.through <= report date")
+
+        reviews[reviewed.isoformat()] = review
+
+    return reviews, errors
 
 
 def validate_views(
@@ -584,7 +599,8 @@ def validate_repository(
     errors.extend(
         validate_monitor_configuration(all_documents["areas"], repository_root)
     )
-    errors.extend(validate_source_review(all_documents["sourceReview"], repository_root))
+    all_documents["sourceReviews"], review_errors = load_source_reviews(repository_root)
+    errors.extend(review_errors)
 
     return all_documents, errors
 
