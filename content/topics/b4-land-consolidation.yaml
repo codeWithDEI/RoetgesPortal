@@ -1,0 +1,81 @@
+id: b4-land-consolidation
+title: Flurbereinigung für die B4-Ortsumgehung Rötgesbüttel
+summary: >
+  Das Amt für regionale Landesentwicklung Braunschweig hat am 26. November
+  2026 eine Erweiterung des Flurbereinigungsgebiets um drei Flurstücke in
+  Isenbüttel und Meine angeordnet. Die Flächen werden für Ausgleichsmaßnahmen
+  im Zusammenhang mit der geplanten B4-Ortsumgehung benötigt.
+status: implementation
+statusBasis:
+  scope: topic
+  summary: >
+    Die fünfte Anordnung ändert das bereits bestehende Flurbereinigungsverfahren.
+    Sie belegt einen weiteren Verfahrensschritt der Flurbereinigung,
+    nicht den Beginn der Straßenbauarbeiten.
+  sourceUrl: https://www.papenteich.de/loadDocument.phtml?FID=3716.2059.1&Ext=PDF
+latestActivity:
+  date: "2026-11-26"
+  summary: >
+    Das Amt für regionale Landesentwicklung ordnete die Erweiterung des
+    Flurbereinigungsgebiets um insgesamt rund 4,78 Hektar an.
+  sourceUrl: https://www.papenteich.de/loadDocument.phtml?FID=3716.2059.1&Ext=PDF
+visibility: published
+areas:
+  - municipality-roetgesbuettel
+  - municipality-meine
+categories:
+  - mobility
+  - environment
+  - strategic-planning
+organizations:
+  - regional-development-office-braunschweig
+  - lower-saxony-road-authority
+dates:
+  createdAt: "2026-12-25"
+  updatedAt: "2026-12-25"
+  lastVerifiedAt: "2026-12-25"
+description: |
+  Das Flurbereinigungsverfahren B4-Rötgesbüttel wurde laut den amtlichen
+  Änderungsanordnungen am 17. November 2017 beschlossen. Es soll unter
+  anderem Flächen für die geplante Ortsumgehung und zugehörige Maßnahmen
+  bereitstellen. Die Landesbehörde für Straßenbau und Verkehr ist in der
+  Gebietskarte als Trägerin des Vorhabens genannt.
+
+  Mit der vierten Anordnung vom 26. August 2024 wurde ein Flurstück in
+  Isenbüttel aus dem Gebiet ausgeschlossen. Die fünfte Anordnung vom
+  26. November 2026 zieht zwei Flurstücke in der Gemarkung Isenbüttel
+  sowie eines in der Gemarkung Meine hinzu. Das Verfahrensgebiet wächst
+  laut Anordnung von 805,6968 auf 810,4766 Hektar.
+
+  Die Begründung der fünften Anordnung nennt den Bedarf an Ersatzland für
+  eine planfestgestellte Ausgleichsmaßnahme und einen wertgleichen
+  Nutzungstausch. Die zugehörige Gebietskarte vom 17. November 2026
+  unterscheidet die Grenzen des Flurbereinigungsgebiets von der
+  geplanten Trasse der B4.
+
+  Die Anordnung belegt einen Schritt im Flurbereinigungsverfahren.
+  Sie enthält keinen Termin für den Beginn der Straßenbauarbeiten.
+  Die Nebenanlagen entlang der heutigen B4-Ortsdurchfahrt sind ein
+  gesondertes Vorhaben.
+locations: []
+milestones:
+  - date: "2024-08-26"
+    title: Vierte Anordnung zur Änderung des Flurbereinigungsgebiets
+    status: reached
+  - date: "2026-11-26"
+    title: Fünfte Anordnung erweitert das Flurbereinigungsgebiet
+    status: reached
+sources:
+  - title: Amt für regionale Landesentwicklung Braunschweig, vierte Anordnung vom 26. August 2024
+    sourceType: other
+    url: https://www.arl-bs.niedersachsen.de/download/210600/4._Anordnung_nach_8_Abs._1_FlurbG.pdf
+    accessedAt: "2026-12-25"
+  - title: Amt für regionale Landesentwicklung Braunschweig, fünfte Anordnung vom 26. November 2026
+    sourceType: other
+    url: https://www.papenteich.de/loadDocument.phtml?FID=3716.2059.1&Ext=PDF
+    accessedAt: "2026-12-25"
+  - title: Amt für regionale Landesentwicklung Braunschweig, Gebietskarte zur fünften Anordnung vom 17. November 2026
+    sourceType: planningDocument
+    url: https://www.papenteich.de/loadDocument.phtml?FID=3716.2060.1&Ext=PDF
+    accessedAt: "2026-12-25"
+positions: []

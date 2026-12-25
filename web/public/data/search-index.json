@@ -78,7 +78,7 @@
         "municipality-roetgesbuettel"
       ],
       "status": "council",
-      "summary": "Die W.i.R.-Fraktion beantragt ein Bürgerbudget von 7.500 Euro für das Haushaltsjahr 2026. Der Antrag steht am 14. Dezember auf der Tagesordnung des Gemeinderats.",
+      "summary": "Die W.i.R.-Fraktion beantragt ein Bürgerbudget von 7.500 Euro für das Haushaltsjahr 2026. Der Antrag stand am 14. Dezember auf der Tagesordnung des Gemeinderats. Ein Ergebnis der Beratung konnte anhand der öffentlichen Unterlagen noch nicht verifiziert werden.",
       "title": "Antrag auf ein Bürgerbudget für Rötgesbüttel"
     },
     {
@@ -536,6 +536,36 @@
       "status": "decided",
       "summary": "Der Samtgemeinderat hat am 7. Oktober 2026 beschlossen, Mehrkosten von 142.700 Euro für den Neubau aus Haushaltsmitteln anderer Feuerwehrprojekte zu decken. Für den Neubau in Rötgesbüttel sollen übertragene Haushaltsmittel im Jahresabschluss 2026 um 175.000 Euro reduziert werden.",
       "title": "Finanzierung der Mehrkosten für das Feuerwehrhaus Abbesbüttel"
+    },
+    {
+      "areas": [
+        "municipality-roetgesbuettel",
+        "municipality-meine"
+      ],
+      "categories": [
+        "mobility",
+        "environment",
+        "strategic-planning"
+      ],
+      "detail": "topics/b4-land-consolidation.json",
+      "id": "b4-land-consolidation",
+      "latestActivity": {
+        "date": "2026-11-26",
+        "sourceUrl": "https://www.papenteich.de/loadDocument.phtml?FID=3716.2059.1&Ext=PDF",
+        "summary": "Das Amt für regionale Landesentwicklung ordnete die Erweiterung des Flurbereinigungsgebiets um insgesamt rund 4,78 Hektar an.\n"
+      },
+      "organizations": [
+        "regional-development-office-braunschweig",
+        "lower-saxony-road-authority"
+      ],
+      "relevantAreaIds": [
+        "joint-municipality-papenteich",
+        "municipality-meine",
+        "municipality-roetgesbuettel"
+      ],
+      "status": "implementation",
+      "summary": "Das Amt für regionale Landesentwicklung Braunschweig hat am 26. November 2026 eine Erweiterung des Flurbereinigungsgebiets um drei Flurstücke in Isenbüttel und Meine angeordnet. Die Flächen werden für Ausgleichsmaßnahmen im Zusammenhang mit der geplanten B4-Ortsumgehung benötigt.",
+      "title": "Flurbereinigung für die B4-Ortsumgehung Rötgesbüttel"
     },
     {
       "areas": [
@@ -1123,7 +1153,7 @@
         "municipality-roetgesbuettel"
       ],
       "status": "open",
-      "summary": "Laut Bürgermeisterbericht vom 25. Juni 2026 hat eine Besichtigung der Sporthalle und der Duschen dringenden Handlungsbedarf ergeben. Der Rat hatte ein Gutachten und die Vorbereitung für den Haushalt 2027 beschlossen.",
+      "summary": "Laut Bürgermeisterbericht vom 25. Juni 2026 hat eine Besichtigung der Sporthalle und der Duschen dringenden Handlungsbedarf ergeben. Der Rat hatte ein Gutachten und die Vorbereitung für den Haushalt 2027 beschlossen. Ein Nachtrag zur Ratstagesordnung vom 14. Dezember nennt Anträge zum Ersatzneubau der Sporthalle und zur Sanierung der Duschen. Ein Beschluss über diese Anträge ist durch die geprüften Unterlagen nicht belegt.",
       "title": "Sanierung und Modernisierung des Gemeindesportzentrums"
     },
     {

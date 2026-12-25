@@ -73,8 +73,8 @@
       ],
       "dates": {
         "createdAt": "2026-12-09",
-        "lastVerifiedAt": "2026-12-09",
-        "updatedAt": "2026-12-09"
+        "lastVerifiedAt": "2026-12-25",
+        "updatedAt": "2026-12-25"
       },
       "detail": "../../topics/roetgesbuettel-citizens-budget-proposal.json",
       "id": "roetgesbuettel-citizens-budget-proposal",
@@ -91,13 +91,88 @@
         "municipality-roetgesbuettel"
       ],
       "status": "council",
-      "summary": "Die W.i.R.-Fraktion beantragt ein Bürgerbudget von 7.500 Euro für das Haushaltsjahr 2026. Der Antrag steht am 14. Dezember auf der Tagesordnung des Gemeinderats.",
+      "summary": "Die W.i.R.-Fraktion beantragt ein Bürgerbudget von 7.500 Euro für das Haushaltsjahr 2026. Der Antrag stand am 14. Dezember auf der Tagesordnung des Gemeinderats. Ein Ergebnis der Beratung konnte anhand der öffentlichen Unterlagen noch nicht verifiziert werden.",
       "title": "Antrag auf ein Bürgerbudget für Rötgesbüttel",
       "upcomingMilestone": {
         "date": "2026-12-14",
         "status": "planned",
         "title": "Beratung des Antrags im Gemeinderat angekündigt"
       }
+    },
+    {
+      "areas": [
+        "municipality-roetgesbuettel",
+        "municipality-meine"
+      ],
+      "categories": [
+        "mobility",
+        "environment",
+        "strategic-planning"
+      ],
+      "dates": {
+        "createdAt": "2026-12-25",
+        "lastVerifiedAt": "2026-12-25",
+        "updatedAt": "2026-12-25"
+      },
+      "detail": "../../topics/b4-land-consolidation.json",
+      "id": "b4-land-consolidation",
+      "latestActivity": {
+        "date": "2026-11-26",
+        "sourceUrl": "https://www.papenteich.de/loadDocument.phtml?FID=3716.2059.1&Ext=PDF",
+        "summary": "Das Amt für regionale Landesentwicklung ordnete die Erweiterung des Flurbereinigungsgebiets um insgesamt rund 4,78 Hektar an.\n"
+      },
+      "organizations": [
+        "regional-development-office-braunschweig",
+        "lower-saxony-road-authority"
+      ],
+      "relevantAreaIds": [
+        "joint-municipality-papenteich",
+        "municipality-meine",
+        "municipality-roetgesbuettel"
+      ],
+      "status": "implementation",
+      "summary": "Das Amt für regionale Landesentwicklung Braunschweig hat am 26. November 2026 eine Erweiterung des Flurbereinigungsgebiets um drei Flurstücke in Isenbüttel und Meine angeordnet. Die Flächen werden für Ausgleichsmaßnahmen im Zusammenhang mit der geplanten B4-Ortsumgehung benötigt.",
+      "title": "Flurbereinigung für die B4-Ortsumgehung Rötgesbüttel"
+    },
+    {
+      "areas": [
+        "municipality-roetgesbuettel"
+      ],
+      "categories": [
+        "sports",
+        "public-facilities",
+        "renovation"
+      ],
+      "dates": {
+        "createdAt": "2026-03-17",
+        "lastVerifiedAt": "2026-12-25",
+        "updatedAt": "2026-12-25"
+      },
+      "detail": "../../topics/sports-centre-modernisation.json",
+      "id": "sports-centre-modernisation",
+      "latestActivity": {
+        "date": "2026-06-25",
+        "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1007631&SILFDNR=1000325",
+        "summary": "Der Bürgermeisterbericht meldet nach einer Besichtigung der Sporthalle und des Duschbereichs dringenden Handlungsbedarf. Zunächst sollen die dringendsten Mängel beseitigt werden; das Besichtigungsdatum wird nicht genannt.\n"
+      },
+      "latestDecision": {
+        "body": "Rat der Gemeinde Rötgesbüttel",
+        "date": "2026-03-17",
+        "outcome": "adopted",
+        "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1005886&SILFDNR=1000260",
+        "summary": "Der Rat beschloss ein Gutachten für 2026 und die Berücksichtigung des Vorhabens in den Haushaltsberatungen 2027, nicht die Sanierung selbst.\n"
+      },
+      "organizations": [
+        "municipality-roetgesbuettel",
+        "vfl-roetgesbuettel"
+      ],
+      "relevantAreaIds": [
+        "joint-municipality-papenteich",
+        "municipality-roetgesbuettel"
+      ],
+      "status": "open",
+      "summary": "Laut Bürgermeisterbericht vom 25. Juni 2026 hat eine Besichtigung der Sporthalle und der Duschen dringenden Handlungsbedarf ergeben. Der Rat hatte ein Gutachten und die Vorbereitung für den Haushalt 2027 beschlossen. Ein Nachtrag zur Ratstagesordnung vom 14. Dezember nennt Anträge zum Ersatzneubau der Sporthalle und zur Sanierung der Duschen. Ein Beschluss über diese Anträge ist durch die geprüften Unterlagen nicht belegt.",
+      "title": "Sanierung und Modernisierung des Gemeindesportzentrums"
     },
     {
       "areas": [
@@ -778,46 +853,6 @@
       "status": "open",
       "summary": "Laut Bürgermeisterbericht vom 22. September 2026 haben Architekt, DRK und Kita-Leitung die Sanitärräume der Igelgruppe besichtigt. Ein Konzept wird erarbeitet; begonnene Sanierungsarbeiten sind nicht bestätigt.",
       "title": "Sanierung der Sanitärräume in der Kindertagesstätte"
-    },
-    {
-      "areas": [
-        "municipality-roetgesbuettel"
-      ],
-      "categories": [
-        "sports",
-        "public-facilities",
-        "renovation"
-      ],
-      "dates": {
-        "createdAt": "2026-03-17",
-        "lastVerifiedAt": "2026-10-10",
-        "updatedAt": "2026-10-10"
-      },
-      "detail": "../../topics/sports-centre-modernisation.json",
-      "id": "sports-centre-modernisation",
-      "latestActivity": {
-        "date": "2026-06-25",
-        "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1007631&SILFDNR=1000325",
-        "summary": "Der Bürgermeisterbericht meldet nach einer Besichtigung der Sporthalle und des Duschbereichs dringenden Handlungsbedarf. Zunächst sollen die dringendsten Mängel beseitigt werden; das Besichtigungsdatum wird nicht genannt.\n"
-      },
-      "latestDecision": {
-        "body": "Rat der Gemeinde Rötgesbüttel",
-        "date": "2026-03-17",
-        "outcome": "adopted",
-        "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1005886&SILFDNR=1000260",
-        "summary": "Der Rat beschloss ein Gutachten für 2026 und die Berücksichtigung des Vorhabens in den Haushaltsberatungen 2027, nicht die Sanierung selbst.\n"
-      },
-      "organizations": [
-        "municipality-roetgesbuettel",
-        "vfl-roetgesbuettel"
-      ],
-      "relevantAreaIds": [
-        "joint-municipality-papenteich",
-        "municipality-roetgesbuettel"
-      ],
-      "status": "open",
-      "summary": "Laut Bürgermeisterbericht vom 25. Juni 2026 hat eine Besichtigung der Sporthalle und der Duschen dringenden Handlungsbedarf ergeben. Der Rat hatte ein Gutachten und die Vorbereitung für den Haushalt 2027 beschlossen.",
-      "title": "Sanierung und Modernisierung des Gemeindesportzentrums"
     },
     {
       "areas": [
