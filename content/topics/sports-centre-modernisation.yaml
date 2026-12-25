@@ -4,6 +4,9 @@ summary: >
   Laut Bürgermeisterbericht vom 25. Juni 2026 hat eine Besichtigung
   der Sporthalle und der Duschen dringenden Handlungsbedarf ergeben.
   Der Rat hatte ein Gutachten und die Vorbereitung für den Haushalt 2027 beschlossen.
+  Ein Nachtrag zur Ratstagesordnung vom 14. Dezember nennt Anträge zum
+  Ersatzneubau der Sporthalle und zur Sanierung der Duschen. Ein Beschluss
+  über diese Anträge ist durch die geprüften Unterlagen nicht belegt.
 status: open
 statusBasis:
   scope: topic
@@ -44,8 +47,8 @@ organizations:
 
 dates:
   createdAt: "2026-03-17"
-  updatedAt: "2026-10-10"
-  lastVerifiedAt: "2026-10-10"
+  updatedAt: "2026-12-25"
+  lastVerifiedAt: "2026-12-25"
 
 description: |
   Der Rat nahm den Antrag des VfL Rötgesbüttel zur umfassenden Grundsanierung
@@ -69,6 +72,16 @@ description: |
   ausdrücklich berichtete Feststellungen und angekündigte Maßnahmen.
   Der Abschluss des Gutachtens oder der Beginn der umfassenden Sanierung
   wird damit nicht bestätigt.
+
+  Die öffentliche ALLRIS-Tagesordnung vom 14. Dezember 2026 enthält
+  unter TOP 19 einen Nachtrag: einen Antrag zur Vorbereitung eines
+  Ersatzneubaus der Sporthalle und zur Teilnahme am Bundesprogramm
+  „Sanierung kommunaler Sportstätten“ sowie eine Ergänzung des Antrags
+  des VfL zur Sanierung der Duschen im Sportheim. Die Bekanntmachung
+  vom 3. Dezember enthielt diesen Punkt noch nicht. Die geprüfte
+  Tagesordnung belegt die Anträge, nicht deren Annahme oder eine
+  Förderzusage. Eine Entscheidung über das weitere Vorgehen konnte
+  nicht verifiziert werden.
 
 locations:
   - id: sports-centre
@@ -101,5 +114,15 @@ sources:
     sourceType: minutes
     url: https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1007631&SILFDNR=1000325
     accessedAt: "2026-10-10"
+
+  - title: Öffentliche ALLRIS-Tagesordnung des Rates vom 14. Dezember 2026, TOP 19 (Nachtrag)
+    sourceType: agenda
+    url: https://www.papenteich.sitzung-online.de/public/to010?SILFDNR=1000336
+    accessedAt: "2026-12-25"
+  - title: Öffentliche Bekanntmachung der Ratssitzung am 14. Dezember 2026 vom 3. Dezember 2026
+    sourceType: agenda
+    url: https://www.roetgesbuettel.de/output/download.php?fid=3985.336.1.PDF
+    publishedAt: "2026-12-03"
+    accessedAt: "2026-12-25"
 
 positions: []

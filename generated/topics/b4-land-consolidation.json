@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 3,
+  "topic": {
+    "areas": [
+      "municipality-roetgesbuettel",
+      "municipality-meine"
+    ],
+    "categories": [
+      "mobility",
+      "environment",
+      "strategic-planning"
+    ],
+    "dates": {
+      "createdAt": "2026-12-25",
+      "lastVerifiedAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
+    },
+    "description": "Das Flurbereinigungsverfahren B4-Rötgesbüttel wurde laut den amtlichen\nÄnderungsanordnungen am 17. November 2017 beschlossen. Es soll unter\nanderem Flächen für die geplante Ortsumgehung und zugehörige Maßnahmen\nbereitstellen. Die Landesbehörde für Straßenbau und Verkehr ist in der\nGebietskarte als Trägerin des Vorhabens genannt.\n\nMit der vierten Anordnung vom 26. August 2024 wurde ein Flurstück in\nIsenbüttel aus dem Gebiet ausgeschlossen. Die fünfte Anordnung vom\n26. November 2026 zieht zwei Flurstücke in der Gemarkung Isenbüttel\nsowie eines in der Gemarkung Meine hinzu. Das Verfahrensgebiet wächst\nlaut Anordnung von 805,6968 auf 810,4766 Hektar.\n\nDie Begründung der fünften Anordnung nennt den Bedarf an Ersatzland für\neine planfestgestellte Ausgleichsmaßnahme und einen wertgleichen\nNutzungstausch. Die zugehörige Gebietskarte vom 17. November 2026\nunterscheidet die Grenzen des Flurbereinigungsgebiets von der\ngeplanten Trasse der B4.\n\nDie Anordnung belegt einen Schritt im Flurbereinigungsverfahren.\nSie enthält keinen Termin für den Beginn der Straßenbauarbeiten.\nDie Nebenanlagen entlang der heutigen B4-Ortsdurchfahrt sind ein\ngesondertes Vorhaben.\n",
+    "id": "b4-land-consolidation",
+    "latestActivity": {
+      "date": "2026-11-26",
+      "sourceUrl": "https://www.papenteich.de/loadDocument.phtml?FID=3716.2059.1&Ext=PDF",
+      "summary": "Das Amt für regionale Landesentwicklung ordnete die Erweiterung des Flurbereinigungsgebiets um insgesamt rund 4,78 Hektar an.\n"
+    },
+    "locations": [],
+    "milestones": [
+      {
+        "date": "2024-08-26",
+        "status": "reached",
+        "title": "Vierte Anordnung zur Änderung des Flurbereinigungsgebiets"
+      },
+      {
+        "date": "2026-11-26",
+        "status": "reached",
+        "title": "Fünfte Anordnung erweitert das Flurbereinigungsgebiet"
+      }
+    ],
+    "organizations": [
+      "regional-development-office-braunschweig",
+      "lower-saxony-road-authority"
+    ],
+    "positions": [],
+    "relevantAreaIds": [
+      "joint-municipality-papenteich",
+      "municipality-meine",
+      "municipality-roetgesbuettel"
+    ],
+    "sources": [
+      {
+        "accessedAt": "2026-12-25",
+        "sourceType": "other",
+        "title": "Amt für regionale Landesentwicklung Braunschweig, vierte Anordnung vom 26. August 2024",
+        "url": "https://www.arl-bs.niedersachsen.de/download/210600/4._Anordnung_nach_8_Abs._1_FlurbG.pdf"
+      },
+      {
+        "accessedAt": "2026-12-25",
+        "sourceType": "other",
+        "title": "Amt für regionale Landesentwicklung Braunschweig, fünfte Anordnung vom 26. November 2026",
+        "url": "https://www.papenteich.de/loadDocument.phtml?FID=3716.2059.1&Ext=PDF"
+      },
+      {
+        "accessedAt": "2026-12-25",
+        "sourceType": "planningDocument",
+        "title": "Amt für regionale Landesentwicklung Braunschweig, Gebietskarte zur fünften Anordnung vom 17. November 2026",
+        "url": "https://www.papenteich.de/loadDocument.phtml?FID=3716.2060.1&Ext=PDF"
+      }
+    ],
+    "status": "implementation",
+    "statusBasis": {
+      "scope": "topic",
+      "sourceUrl": "https://www.papenteich.de/loadDocument.phtml?FID=3716.2059.1&Ext=PDF",
+      "summary": "Die fünfte Anordnung ändert das bereits bestehende Flurbereinigungsverfahren. Sie belegt einen weiteren Verfahrensschritt der Flurbereinigung, nicht den Beginn der Straßenbauarbeiten.\n"
+    },
+    "summary": "Das Amt für regionale Landesentwicklung Braunschweig hat am 26. November 2026 eine Erweiterung des Flurbereinigungsgebiets um drei Flurstücke in Isenbüttel und Meine angeordnet. Die Flächen werden für Ausgleichsmaßnahmen im Zusammenhang mit der geplanten B4-Ortsumgehung benötigt.\n",
+    "title": "Flurbereinigung für die B4-Ortsumgehung Rötgesbüttel",
+    "visibility": "published"
+  }
+}

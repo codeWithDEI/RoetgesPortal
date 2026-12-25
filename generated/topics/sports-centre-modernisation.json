@@ -11,10 +11,10 @@
     ],
     "dates": {
       "createdAt": "2026-03-17",
-      "lastVerifiedAt": "2026-10-10",
-      "updatedAt": "2026-10-10"
+      "lastVerifiedAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
     },
-    "description": "Der Rat nahm den Antrag des VfL Rötgesbüttel zur umfassenden Grundsanierung\nund Modernisierung des Gemeindesportzentrums zur Kenntnis. Einstimmig wurde\nbeschlossen, 2026 ein Gutachten erstellen zu lassen und das Vorhaben für die\nHaushaltsberatungen 2027 vorzusehen.\n\nDamit sind vorbereitende Schritte beschlossen, nicht die Sanierung selbst.\nEin Beginn oder Ergebnis des Gutachtens sowie eine Freigabe von Bauarbeiten\ngehen aus dem verlinkten Beschluss nicht hervor.\n\nDer Bürgermeisterbericht vom 17. März 2026 meldet bereits durch die\nSportler installierte neue Duschköpfe sowie weiteren Bedarf an Fliesen\nund Silikonfugen. Diese einzelne Sofortmaßnahme ist keine\nGrundsanierung des Gemeindesportzentrums.\n\nLaut Bürgermeisterbericht vom 25. Juni 2026 ergab eine Besichtigung\nder Sporthalle und des Kellers mit den Duschen dringenden Handlungsbedarf.\nZunächst sollen die dringendsten Mängel beseitigt werden; eine\ngrundlegende Sanierung werde als notwendig angesehen. Dies sind\nausdrücklich berichtete Feststellungen und angekündigte Maßnahmen.\nDer Abschluss des Gutachtens oder der Beginn der umfassenden Sanierung\nwird damit nicht bestätigt.\n",
+    "description": "Der Rat nahm den Antrag des VfL Rötgesbüttel zur umfassenden Grundsanierung\nund Modernisierung des Gemeindesportzentrums zur Kenntnis. Einstimmig wurde\nbeschlossen, 2026 ein Gutachten erstellen zu lassen und das Vorhaben für die\nHaushaltsberatungen 2027 vorzusehen.\n\nDamit sind vorbereitende Schritte beschlossen, nicht die Sanierung selbst.\nEin Beginn oder Ergebnis des Gutachtens sowie eine Freigabe von Bauarbeiten\ngehen aus dem verlinkten Beschluss nicht hervor.\n\nDer Bürgermeisterbericht vom 17. März 2026 meldet bereits durch die\nSportler installierte neue Duschköpfe sowie weiteren Bedarf an Fliesen\nund Silikonfugen. Diese einzelne Sofortmaßnahme ist keine\nGrundsanierung des Gemeindesportzentrums.\n\nLaut Bürgermeisterbericht vom 25. Juni 2026 ergab eine Besichtigung\nder Sporthalle und des Kellers mit den Duschen dringenden Handlungsbedarf.\nZunächst sollen die dringendsten Mängel beseitigt werden; eine\ngrundlegende Sanierung werde als notwendig angesehen. Dies sind\nausdrücklich berichtete Feststellungen und angekündigte Maßnahmen.\nDer Abschluss des Gutachtens oder der Beginn der umfassenden Sanierung\nwird damit nicht bestätigt.\n\nDie öffentliche ALLRIS-Tagesordnung vom 14. Dezember 2026 enthält\nunter TOP 19 einen Nachtrag: einen Antrag zur Vorbereitung eines\nErsatzneubaus der Sporthalle und zur Teilnahme am Bundesprogramm\n„Sanierung kommunaler Sportstätten“ sowie eine Ergänzung des Antrags\ndes VfL zur Sanierung der Duschen im Sportheim. Die Bekanntmachung\nvom 3. Dezember enthielt diesen Punkt noch nicht. Die geprüfte\nTagesordnung belegt die Anträge, nicht deren Annahme oder eine\nFörderzusage. Eine Entscheidung über das weitere Vorgehen konnte\nnicht verifiziert werden.\n",
     "id": "sports-centre-modernisation",
     "latestActivity": {
       "date": "2026-06-25",
@@ -76,6 +76,19 @@
         "sourceType": "minutes",
         "title": "Bürgermeisterbericht vom 25. Juni 2026 (Rat, TOP 4), Abschnitt Sporthalle und Duschen",
         "url": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1007631&SILFDNR=1000325"
+      },
+      {
+        "accessedAt": "2026-12-25",
+        "sourceType": "agenda",
+        "title": "Öffentliche ALLRIS-Tagesordnung des Rates vom 14. Dezember 2026, TOP 19 (Nachtrag)",
+        "url": "https://www.papenteich.sitzung-online.de/public/to010?SILFDNR=1000336"
+      },
+      {
+        "accessedAt": "2026-12-25",
+        "publishedAt": "2026-12-03",
+        "sourceType": "agenda",
+        "title": "Öffentliche Bekanntmachung der Ratssitzung am 14. Dezember 2026 vom 3. Dezember 2026",
+        "url": "https://www.roetgesbuettel.de/output/download.php?fid=3985.336.1.PDF"
       }
     ],
     "status": "open",
@@ -84,7 +97,7 @@
       "sourceUrl": "https://www.papenteich.sitzung-online.de/public/to020?TOLFDNR=1007631&SILFDNR=1000325",
       "summary": "Beschlossen sind ein Gutachten und die Vorbereitung der Haushaltsberatung. Der Bürgermeisterbericht vom 25. Juni 2026 meldet dringenden Handlungsbedarf nach einer Besichtigung und kündigt die Beseitigung der dringendsten Mängel an. Eine Freigabe oder ein Beginn der umfassenden Sanierung sind damit nicht belegt.\n"
     },
-    "summary": "Laut Bürgermeisterbericht vom 25. Juni 2026 hat eine Besichtigung der Sporthalle und der Duschen dringenden Handlungsbedarf ergeben. Der Rat hatte ein Gutachten und die Vorbereitung für den Haushalt 2027 beschlossen.\n",
+    "summary": "Laut Bürgermeisterbericht vom 25. Juni 2026 hat eine Besichtigung der Sporthalle und der Duschen dringenden Handlungsbedarf ergeben. Der Rat hatte ein Gutachten und die Vorbereitung für den Haushalt 2027 beschlossen. Ein Nachtrag zur Ratstagesordnung vom 14. Dezember nennt Anträge zum Ersatzneubau der Sporthalle und zur Sanierung der Duschen. Ein Beschluss über diese Anträge ist durch die geprüften Unterlagen nicht belegt.\n",
     "title": "Sanierung und Modernisierung des Gemeindesportzentrums",
     "visibility": "published"
   }
